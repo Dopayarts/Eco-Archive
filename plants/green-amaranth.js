@@ -1,0 +1,28 @@
+EA.addSpecies('green-amaranth', {
+  name: "GREEN AMARANTH", short: "GREEN AMAR", latin: "Amaranthus viridis", family: "Amaranthaceae (amaranth family)",
+  origin: "East Asia; a common weed across Nigeria and also cultivated",
+  local: "EWE TETE (YORUBA)",
+  added: '2026-11-29',
+  kind: 'annual',
+  summary: "A much-branched annual herb with an upright light green stem 60-80 cm tall, sometimes nearly 1 m. Oval leaves 3-6 cm sit on long stalks. Small green flowers grow in thin terminal panicles and give clusters of small edible seeds.",
+  facts: ["ANNUAL HERB", "OVAL LEAVES", "LONG STALKS", "GREEN PANICLES", "EDIBLE SEEDS"],
+  uses: [
+    ["FOOD", "Among the weedy amaranths of Nigeria it is the most eaten; leaves are boiled as a green."],
+    ["MEDICINE", "In Nigeria a whole-plant infusion is used to purify the blood and for eye complaints."],
+    ["FODDER", "Livestock eat it."],
+    ["CAUTION", "Amaranths can build up nitrates in their leaves on rich soils."],
+  ],
+  history: "Also called slender amaranth and African spinach. Its seeds are eaten as snacks or porridge in some countries.",
+  leaf: { shape: 'oval', len: 1, wid: 0.65, note: 'LONG STALK' },
+  form: { type: 'herb', height: 0.7, branches: 7, nodes: 6, arrange: 'alternate', leafSize: 0.8, droop: 0.2, flower: { type: 'plume', size: 0.6, color: 1 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "First oval leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Stems branch." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Green flower panicles." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Seeds ripen." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1214 }],
+});

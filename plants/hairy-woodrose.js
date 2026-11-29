@@ -1,0 +1,27 @@
+EA.addSpecies('hairy-woodrose', {
+  name: "HAIRY WOODROSE", short: "WOODROSE", latin: "Merremia aegyptia", family: "Convolvulaceae (morning glory family)",
+  origin: "Many tropical African countries; used in Nigeria",
+  added: '2026-11-29',
+  kind: 'annual',
+  summary: "An annual twining climber up to 6 m with slender, long-haired stems. Each leaf is hand-shaped with 5 hairy leaflets 2.5-12 cm. White funnel flowers up to 3.5 cm grow in cymes on stalks up to 22 cm, followed by round pale brown capsules 1.2-1.5 cm with up to 4 seeds.",
+  facts: ["ANNUAL CLIMBER", "HAIRY STEMS", "5 LEAFLETS", "WHITE FUNNELS", "ROUND CAPSULES"],
+  uses: [
+    ["MEDICINE", "In Nigeria the dried leaves are used as a dressing for burns."],
+    ["CRAFT", "In Ghana the stems are used for binding, such as house frames."],
+    ["FODDER", "Stock graze it."],
+    ["CAUTION", "Small stock get diarrhoea when they eat large amounts, and it spreads as a weed."],
+  ],
+  history: "In Benin it flowers in July and again from October to December.",
+  leaf: { shape: 'oval', len: 1, wid: 0.35, compound: 'palmate', note: '5 HAIRY LEAFLETS' },
+  form: { type: 'vine', height: 1.3, nodes: 12, leafSize: 1.2, droop: 0.3, flower: { type: 'single', size: 0.8, color: 'white' }, fruit: { type: 'berry', size: 0.7, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "First hairy leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Stems start to twine." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "White funnel flowers." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Round capsules." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1212 }],
+});

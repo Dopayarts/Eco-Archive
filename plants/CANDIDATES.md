@@ -334,7 +334,7 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Cyperus articulatus (jointed flatsedge) (skipped 2026-11-06: could not confirm it is grown in Nigeria)
 - [x] Nymphaea lotus (white Egyptian lotus)
 - [x] Bidens pilosa (black-jack)
-- [ ] Emilia coccinea (tassel flower) (skipped 2026-11-06: could not confirm it is grown in Nigeria)
+- [x] Emilia coccinea (tassel flower) (skipped 2026-11-06: could not confirm it is grown in Nigeria)
 - [x] Acanthospermum hispidum (starbur)
 - [x] Portulaca oleracea (purslane)
 - [x] Amaranthus spinosus (spiny amaranth)
@@ -448,7 +448,7 @@ Peace can add, remove or reorder lines at any time.
 - [x] Hexalobus crispiflorus
 - [x] Rothmannia longiflora
 - [x] Crossopteryx febrifuga
-- [ ] Pavetta crassipes (skipped 2026-11-14: could not find two reliable sources)
+- [x] Pavetta crassipes (skipped 2026-11-14: could not find two reliable sources)
 - [x] Mitragyna inermis
 - [x] Rourea coccinea (Byrsocarpus coccineus)
 - [x] Spigelia anthelmia
@@ -573,7 +573,7 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Mitragyna ciliata
 - [x] Symphonia globulifera
 - [x] Anthocleista vogelii
-- [ ] Crinum jagus
+- [x] Crinum jagus
 - [ ] Pancratium trianthum
 - [x] Drimia indica (Urginea indica)
 - [x] Tacca leontopetaloides (Polynesian arrowroot)
@@ -660,16 +660,28 @@ Peace can add, remove or reorder lines at any time.
 
 ## Next batch (suggested 2026-11-28, edit freely): leafy greens, wetland plants, grasses and small legumes
 - [x] Gynandropsis gynandra (spider plant)
-- [ ] Emilia coccinea
+- [x] Emilia coccinea
 - [x] Neptunia oleracea (water mimosa)
 - [x] Leersia hexandra
 - [ ] Kyllinga erecta
 - [x] Fimbristylis littoralis
 - [ ] Chloris pilosa
-- [ ] Setaria barbata
+- [x] Setaria barbata
 - [x] Eragrostis tremula
 - [ ] Panicum repens (torpedo grass)
 - [x] Alysicarpus ovalifolius
 - [x] Chamaecrista mimosoides
 - [x] Abutilon mauritianum
 - [ ] Pavonia urens
+
+## Next batch (suggested 2026-11-29, edit freely): weeds, vines, lilies and savanna shrubs
+- [x] Passiflora foetida (stinking passion flower)
+- [x] Amaranthus viridis (slender amaranth)
+- [x] Commelina diffusa
+- [ ] Aneilema beniniense
+- [x] Crinum jagus
+- [x] Merremia aegyptia
+- [x] Pavetta crassipes
+- [x] Chlorophytum macrophyllum
+- [x] Curculigo pilosa
+- [ ] Ipomoea triloba

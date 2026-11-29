@@ -1,0 +1,25 @@
+EA.addSpecies('foxtail-grass', {
+  name: "FOXTAIL GRASS", short: "FOXTAIL", latin: "Setaria barbata", family: "Poaceae (grass family)",
+  origin: "Tropical Africa and Asia; native in Nigeria",
+  added: '2026-11-29',
+  kind: 'annual',
+  summary: "A tufted annual grass 10-150 cm tall, sometimes rooting at its lower nodes. Its dark green blades are pleated, 5-30 cm long and up to 2 cm wide. An open panicle 3-25 cm carries small spikelets set with bristles 1-15 mm long.",
+  facts: ["ANNUAL GRASS", "PLEATED BLADES", "OPEN PANICLE", "BRISTLY SPIKELETS", "TO 1.5 M"],
+  uses: [
+    ["FODDER", "It is grazed as forage."],
+    ["CAUTION", "It also grows as a weed of farms."],
+  ],
+  history: "Also called bristly foxtail grass, corn grass, Mary grass and East Indian bristlegrass.",
+  leaf: { shape: 'blade', len: 1.2, wid: 0.12, note: 'PLEATED BLADE' },
+  form: { type: 'grass', height: 0.9, count: 20, stems: 5, droop: 0.4, flower: { type: 'plume', size: 0.8, color: 2 }, fruit: { type: 'berry', size: 1.2, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "A single grass blade." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Pleated blades." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "The tuft fills out." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Bristly panicles." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Grain ripens." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1210 }],
+});

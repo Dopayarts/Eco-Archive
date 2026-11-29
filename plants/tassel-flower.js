@@ -1,0 +1,26 @@
+EA.addSpecies('tassel-flower', {
+  name: "TASSEL FLOWER", short: "TASSEL", latin: "Emilia coccinea", family: "Asteraceae (daisy family)",
+  origin: "Tropical Africa; collected in Abia State and used in southern Nigeria",
+  added: '2026-11-29',
+  kind: 'annual',
+  summary: "An erect annual herb up to 120 cm. Alternate leaves are spoon-shaped to lance-shaped, up to 20 cm, the upper ones without stalks. Orange to red or yellow tassel-like flower heads sit 1-6 together at the top, followed by small hairy seeds with a fluffy pappus.",
+  facts: ["ANNUAL HERB", "SPOON LEAVES", "ORANGE HEADS", "TASSEL FLOWERS", "FLUFFY SEEDS"],
+  uses: [
+    ["MEDICINE", "In southern Nigeria the leaves are used for birth control; in Tanzania for eye inflammation and sores."],
+    ["FOOD", "In Tanzania the leaves are chopped and cooked."],
+    ["CAUTION", "A leaf extract had antifertility effects in mice, and toxic pyrrolizidine alkaloids occur in related Emilia species."],
+  ],
+  history: "Also called Cupid's paintbrush and red thistle. It grows on roadsides and fallow land and is often confused with other Emilia species.",
+  leaf: { shape: 'paddle', len: 1, wid: 0.4, note: 'SPOON-SHAPED' },
+  form: { type: 'herb', height: 0.8, branches: 4, nodes: 5, arrange: 'alternate', leafSize: 0.8, droop: 0.15, flower: { type: 'head', size: 0.6, color: 3 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "First spoon leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Stem grows upright." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Orange tassel heads." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Fluffy seeds." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1211 }],
+});
