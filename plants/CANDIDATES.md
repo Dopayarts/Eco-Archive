@@ -685,3 +685,15 @@ Peace can add, remove or reorder lines at any time.
 - [x] Chlorophytum macrophyllum
 - [x] Curculigo pilosa
 - [ ] Ipomoea triloba
+
+## Next batch (suggested 2026-11-29, edit freely): savanna grasses, legumes and field weeds
+- [ ] Sesbania pachycarpa
+- [ ] Tephrosia bracteolata
+- [ ] Striga gesnerioides (cowpea witchweed)
+- [ ] Digitaria horizontalis
+- [ ] Brachiaria lata
+- [ ] Loudetia togoensis
+- [ ] Pennisetum pedicellatum
+- [ ] Ipomoea eriocarpa
+- [ ] Croton lobatus
+- [ ] Mollugo nudicaulis
