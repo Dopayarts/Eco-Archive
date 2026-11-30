@@ -1,0 +1,27 @@
+EA.addSpecies('lobed-croton', {
+  name: "LOBED CROTON", short: "CROTON", latin: "Croton lobatus", family: "Euphorbiaceae (spurge family)",
+  origin: "Senegal east to Eritrea and Ethiopia; collected near Zaria",
+  local: "GADSAYAR (HAUSA), OKULE-ONE (IGBO), AJEOFOLE (YORUBA)",
+  added: '2026-11-30',
+  kind: 'annual',
+  summary: "A branched annual herb up to 1 m with a long taproot and star-haired branches. Alternate leaves 2.5-10 cm across are deeply cut into 3-5 toothed lobes on stalks up to 10 cm. Slender spikes up to 12.5 cm carry small yellowish-green flowers, males above females, followed by round hairy capsules about 7 mm with 3 warty seeds.",
+  facts: ["ANNUAL HERB", "LOBED LEAVES", "STAR HAIRS", "GREEN FLOWERS", "3-SEEDED CAPSULE"],
+  uses: [
+    ["MEDICINE", "In Nigeria the leaf sap is put on scorpion stings, and it is used for rashes and rheumatism."],
+    ["MEDICINE", "Across West Africa a leaf decoction is drunk as a strong purgative."],
+    ["CAUTION", "It is very poisonous and has been used as an arrow poison."],
+  ],
+  history: "In mice and rats, a leaf extract eased pain and swelling.",
+  leaf: { shape: 'round', len: 1, wid: 1, note: '3-5 TOOTHED LOBES' },
+  form: { type: 'herb', height: 0.7, branches: 6, nodes: 6, arrange: 'alternate', leafSize: 0.8, droop: 0.2, flower: { type: 'spike', size: 0.5, color: 1 }, fruit: { type: 'berry', size: 0.4, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "First lobed leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Stems branch." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Green flower spikes." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Hairy capsules." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1238 }],
+});

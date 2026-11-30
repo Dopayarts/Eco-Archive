@@ -1,0 +1,25 @@
+EA.addSpecies('momordica', {
+  name: "MOMORDICA", latin: "Momordica foetida", family: "Cucurbitaceae (gourd family)",
+  origin: "Tropical Africa; native in Nigeria",
+  added: '2026-11-30',
+  kind: 'perennial',
+  summary: "A perennial trailing or climbing herb with tendrils, tuberous roots and stems up to 4.5 m that turn woody with age. Heart-shaped leaves up to 17 cm wide smell foul when crushed. White to orange-yellow flowers give bright orange, softly spiny fruits up to 7.5 cm that split in three to show seeds in sweet, sticky red pulp.",
+  facts: ["PERENNIAL CLIMBER", "HEART LEAVES", "FOUL SMELL", "ORANGE FRUIT", "RED SEED PULP"],
+  uses: [
+    ["MEDICINE", "In Nigeria the leaf juice is drunk for intestinal disorders."],
+    ["FOOD", "Its leaves are boiled as a vegetable and the fruit pulp is eaten in several African countries."],
+    ["FODDER", "In Kenya and Tanzania the leaves are fed to livestock."],
+    ["CAUTION", "The roots are said to be poisonous, and Kenyan cattle avoid it."],
+  ],
+  history: "The name foetida means bad-smelling. In Tanzania the fruit pulp is used as an insect repellent.",
+  leaf: { shape: 'heart', len: 1, wid: 1, note: 'FOUL WHEN CRUSHED' },
+  form: { type: 'vine', height: 1.2, nodes: 12, leafSize: 1.2, droop: 0.3, flower: { type: 'single', size: 0.6, color: 'yellow' }, fruit: { type: 'big', size: 0.7, color: 3 } },
+  seasons: [
+    { id: 'regrowth', label: "REGROWTH", from: 180, to: 210, g: [0.5, 0.7], desc: "Shoots rise from the tuber." },
+    { id: 'vegetative', label: "LEAFY GROWTH", from: 210, to: 260, g: [0.7, 1], desc: "Vines climb." },
+    { id: 'bloom', label: "IN FLOWER", from: 260, to: 300, g: [1, 1], desc: "Yellow flowers." },
+    { id: 'fruiting', label: "FRUITING", from: 300, to: 360, g: [1, 1], desc: "Spiny orange fruits." },
+    { id: 'dormant', label: "DRY REST", from: 0, to: 180, g: [1, 0.4], desc: "Vines die back to the tuber." },
+  ],
+  beds: [{ plantedDay: -400 }],
+});

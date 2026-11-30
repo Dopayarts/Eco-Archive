@@ -1,0 +1,26 @@
+EA.addSpecies('nigeria-grass', {
+  name: "NIGERIA GRASS", short: "KYASUWA", latin: "Pennisetum pedicellatum", family: "Poaceae (grass family)",
+  origin: "West Africa; grows on rangeland in Sokoto State",
+  added: '2026-11-30',
+  kind: 'annual',
+  summary: "A leafy, many-branched annual grass up to 1-1.5 m with smooth, jointed stems and a massive root system. Flat hairless leaves are 15-25 cm long and up to 1 cm wide. Dense cylindrical panicles are pink to purple.",
+  facts: ["ANNUAL GRASS", "TO 1.5 M", "FLAT LEAVES", "PINK-PURPLE HEADS", "DEEP ROOTS"],
+  uses: [
+    ["FODDER", "Fed fresh, as hay or silage; a Sokoto study recommends it as animal feed."],
+    ["SOIL", "In Ethiopia it is planted in strips to hold soil."],
+    ["CAUTION", "It is listed as a noxious weed in West Africa, the USA and Australia."],
+  ],
+  history: "Also called annual kyasuwa grass, deenanath grass and desho grass, and now often named Cenchrus pedicellatus. About half the plants flower 120-125 days after sowing.",
+  leaf: { shape: 'blade', len: 1.2, wid: 0.12, note: 'FLAT, HAIRLESS' },
+  form: { type: 'grass', height: 1.0, count: 22, stems: 6, droop: 0.4, flower: { type: 'plume', size: 0.9, color: 3 }, fruit: { type: 'berry', size: 1.2, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "A single grass blade." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Flat blades." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Stems branch." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Pink-purple heads." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Grain ripens." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1235 }],
+});

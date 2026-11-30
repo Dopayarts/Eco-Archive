@@ -689,11 +689,28 @@ Peace can add, remove or reorder lines at any time.
 ## Next batch (suggested 2026-11-29, edit freely): savanna grasses, legumes and field weeds
 - [ ] Sesbania pachycarpa
 - [ ] Tephrosia bracteolata
-- [ ] Striga gesnerioides (cowpea witchweed)
+- [x] Striga gesnerioides (cowpea witchweed)
 - [ ] Digitaria horizontalis
-- [ ] Brachiaria lata
-- [ ] Loudetia togoensis
-- [ ] Pennisetum pedicellatum
-- [ ] Ipomoea eriocarpa
-- [ ] Croton lobatus
+- [x] Brachiaria lata
+- [x] Loudetia togoensis
+- [x] Pennisetum pedicellatum
+- [x] Ipomoea eriocarpa
+- [x] Croton lobatus
 - [ ] Mollugo nudicaulis
+
+## Extra plants researched 2026-11-30 (added from outside the list)
+- [x] Cryptolepis sanguinolenta
+- [x] Momordica foetida
+- [x] Adenia lobata
+- [x] Secamone afzelii
+
+## Next batch (suggested 2026-11-30, edit freely): climbers and savanna shrubs
+- [ ] Hildegardia barteri (researched 2026-11-30: Nigeria confirmed, needs leaf and flower description)
+- [ ] Cissus aralioides (researched 2026-11-30: Nigeria confirmed, needs flower description)
+- [ ] Cyphostemma adenocaule
+- [ ] Ampelocissus africana
+- [ ] Psophocarpus palustris
+- [ ] Vigna racemosa
+- [ ] Ziziphus mucronata
+- [ ] Grewia flavescens
+- [ ] Baissea multiflora

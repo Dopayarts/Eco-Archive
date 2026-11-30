@@ -1,0 +1,25 @@
+EA.addSpecies('brachiaria', {
+  name: "BRACHIARIA", latin: "Brachiaria lata", family: "Poaceae (grass family)",
+  origin: "The Sahel from Mauritania to Nigeria",
+  added: '2026-11-30',
+  kind: 'annual',
+  summary: "A tufted annual grass 30-150 cm tall, upright or bent at the base, that can root from its lower nodes. Lance-shaped blades 6-12 cm long and up to 2.4 cm wide have rounded or heart-shaped bases. A central axis carries 5-30 one-sided racemes 2-8 cm long of small oblong spikelets.",
+  facts: ["ANNUAL GRASS", "TO 1.5 M", "BROAD BLADES", "ONE-SIDED RACEMES", "EARLY SEASON"],
+  uses: [
+    ["FOOD", "Its seeds are eaten in Nigeria, and in Burkina Faso they are a famine food."],
+    ["FODDER", "It is fed to cattle, sheep, goats and horses, and cut and sold as hay in West African markets."],
+  ],
+  history: "In North-East Nigeria it is one of the earliest grasses of the season. Farmers in Niger read it as a sign of soil fertility.",
+  leaf: { shape: 'lance', len: 1.1, wid: 0.25, note: 'HEART-SHAPED BASE' },
+  form: { type: 'grass', height: 0.9, count: 18, stems: 5, droop: 0.4, flower: { type: 'spike', size: 0.7, color: 2 }, fruit: { type: 'berry', size: 1.2, color: 'yellow' } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "A single grass blade." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Broad blades." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "The tuft fills out." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "One-sided racemes." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Grain ripens." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1234 }],
+});

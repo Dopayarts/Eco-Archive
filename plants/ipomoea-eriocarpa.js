@@ -1,0 +1,27 @@
+EA.addSpecies('ipomoea-eriocarpa', {
+  name: "IPOMOEA", latin: "Ipomoea eriocarpa", family: "Convolvulaceae (morning glory family)",
+  origin: "Native in Nigeria, where it is occasionally grown in the north",
+  added: '2026-11-30',
+  kind: 'annual',
+  summary: "A slender annual herb whose hairy stems twine or trail 1-2 m. Alternate leaves 2-10 cm are heart-shaped to narrow on stalks up to 6 cm. Small funnel flowers up to 1 cm, purple, pink or white with a purple centre, grow in clusters at the leaf bases and give round capsules about 6 mm with up to 4 black seeds.",
+  facts: ["ANNUAL TWINER", "HAIRY STEMS", "HEART LEAVES", "SMALL PINK FUNNELS", "BLACK SEEDS"],
+  uses: [
+    ["FOOD", "The leaves are cooked as a vegetable in West Africa and India."],
+    ["MEDICINE", "In Uganda a root decoction is drunk for menstrual pain and helps the drink kwete ferment."],
+    ["FODDER", "In India it is used as fodder."],
+    ["CAUTION", "The seeds contain an irritant purgative resin."],
+  ],
+  history: "It is also used as a soil binder that smothers weeds.",
+  leaf: { shape: 'heart', len: 1, wid: 0.7, note: 'HAIRY' },
+  form: { type: 'vine', height: 1.0, nodes: 10, leafSize: 0.9, droop: 0.3, flower: { type: 'single', size: 0.5, color: 3 }, fruit: { type: 'berry', size: 0.4, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "First heart leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Stems start to twine." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Small pink funnels." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Round capsules." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1237 }],
+});
