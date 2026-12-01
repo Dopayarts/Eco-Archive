@@ -707,10 +707,30 @@ Peace can add, remove or reorder lines at any time.
 ## Next batch (suggested 2026-11-30, edit freely): climbers and savanna shrubs
 - [ ] Hildegardia barteri (researched 2026-11-30: Nigeria confirmed, needs leaf and flower description)
 - [ ] Cissus aralioides (researched 2026-11-30: Nigeria confirmed, needs flower description)
-- [ ] Cyphostemma adenocaule
-- [ ] Ampelocissus africana
-- [ ] Psophocarpus palustris
-- [ ] Vigna racemosa
-- [ ] Ziziphus mucronata
-- [ ] Grewia flavescens
-- [ ] Baissea multiflora
+- [x] Cyphostemma adenocaule
+- [ ] Ampelocissus africana (skipped 2026-12-01: no description found)
+- [x] Psophocarpus palustris (added 2026-12-01 as Psophocarpus scandens, the species most farm records under this name refer to)
+- [x] Vigna racemosa
+- [x] Ziziphus mucronata
+- [ ] Grewia flavescens (skipped 2026-12-01: could not confirm it grows in Nigeria)
+- [ ] Baissea multiflora (skipped 2026-12-01: no leaf or fruit description found)
+
+## Extra plants researched 2026-12-01 (added from outside the list)
+- [x] Acacia sieberiana
+- [x] Steganotaenia araliacea
+- [x] Philenoptera laxiflora (Lonchocarpus laxiflorus)
+- [x] Combretum collinum
+- [x] Cadaba farinosa
+- [x] Capparis tomentosa
+
+## Next batch (suggested 2026-12-01, edit freely): forest climbers and shrubs
+- [ ] Albizia chevalieri
+- [ ] Pteleopsis suberosa
+- [ ] Acacia polyacantha
+- [ ] Opilia celtidifolia
+- [ ] Jateorhiza macrantha
+- [ ] Tiliacora warneckei
+- [ ] Ancistrocladus abbreviatus
+- [ ] Dichapetalum madagascariense
+- [ ] Agelaea pentagyna
+- [ ] Salacia senegalensis

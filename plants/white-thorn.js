@@ -1,0 +1,25 @@
+EA.addSpecies('white-thorn', {
+  name: "WHITE THORN", short: "FARA KAYA", latin: "Acacia sieberiana", family: "Fabaceae (pea family)",
+  origin: "Senegal to Nigeria, east to Ethiopia and south to South Africa",
+  local: "FARA KAYA (HAUSA), ALUKI (YORUBA), GIE (FULA)",
+  added: '2026-12-01',
+  kind: 'perennial',
+  summary: "A flat-crowned tree 3-25 m tall with rough, yellowish bark flaking in small grey-brown scales. Straight white spines up to 12 cm grow in pairs. Feathery twice-pinnate leaves carry many tiny leaflets. Cream to pale yellow flowers form round heads about 1.3 cm, and shiny brown pods 9-21 cm hold about 12 seeds.",
+  facts: ["UMBRELLA TREE", "WHITE SPINES", "FEATHERY LEAVES", "CREAM BALL FLOWERS", "BROWN PODS"],
+  uses: [
+    ["MEDICINE", "In parts of Northern Nigeria it is a remedy for stomach aches and ulcers."],
+    ["FODDER", "Pods, shoots and leaves are fed to livestock."],
+    ["WOOD", "Used for fuel, charcoal, furniture and tool handles; its gum makes ink."],
+    ["CAUTION", "Wilted leaves can hold much prussic acid and have killed cattle."],
+  ],
+  history: "Also called umbrella thorn and paperbark thorn. Its pods form at the start of the dry season, and it flowers at the end of it.",
+  leaf: { shape: 'oval', len: 1, wid: 0.3, compound: 'bipinnate', note: 'TINY LEAFLETS' },
+  form: { type: 'tree', height: 1.4, trunk: 0.5, branches: 9, nodes: 5, spread: 0.5, stemW: 0.08, leafSize: 1.0, arrange: 'alternate', droop: 0.1, flower: { type: 'head', size: 0.6, color: 'white' }, fruit: { type: 'pod', size: 1.0, color: 2 } },
+  seasons: [
+    { id: 'fruiting', label: "PODDING", from: 0, to: 60, g: [1, 1], desc: "Brown pods form." },
+    { id: 'rest', label: "DRY REST", from: 60, to: 120, g: [1, 0.8], desc: "Dry season." },
+    { id: 'bloom', label: "IN FLOWER", from: 120, to: 180, g: [0.8, 1], desc: "Cream ball flowers." },
+    { id: 'vegetative', label: "LEAFY GROWTH", from: 180, to: 360, g: [1, 1], desc: "Full feathery crown." },
+  ],
+  beds: [{ plantedDay: -3500 }],
+});

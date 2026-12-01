@@ -1,0 +1,25 @@
+EA.addSpecies('vigna-racemosa', {
+  name: "VIGNA RACEMOSA", short: "VIGNA", latin: "Vigna racemosa", family: "Fabaceae (pea family)",
+  origin: "West tropical Africa; native in Nigeria",
+  added: '2026-12-01',
+  kind: 'annual',
+  summary: "A wild relative of the cowpea that creeps and twines. Its leaves have three leaflets, the end one oval and finely hairy. Deep blue flowers grow in sprays under the leaves, and black pods burst open when ripe to scatter small, smooth dark brown seeds.",
+  facts: ["WILD COWPEA KIN", "TWINING", "3 LEAFLETS", "DEEP BLUE FLOWERS", "BLACK PODS"],
+  uses: [
+    ["FARM", "Wild Vigna species like this one could be used for food, cover crops and fodder."],
+    ["STUDY", "Seeds kept at IITA Ibadan were grown in trials at Ota."],
+  ],
+  history: "In a 2013 trial at Ota it took about 95 days to flower, later than the other Vigna species tested.",
+  leaf: { shape: 'oval', len: 1, wid: 0.6, compound: 'trifoliate', note: 'FINELY HAIRY' },
+  form: { type: 'vine', height: 0.7, nodes: 9, leafSize: 0.8, droop: 0.4, flower: { type: 'cluster', size: 0.5, color: 3 }, fruit: { type: 'pod', size: 0.4, color: 3 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "First three-part leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Stems creep and twine." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Deep blue flowers." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Black pods burst." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1258 }],
+});
