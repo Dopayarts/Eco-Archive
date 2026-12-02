@@ -1,0 +1,26 @@
+EA.addSpecies('purple-cleome', {
+  name: "PURPLE CLEOME", short: "CLEOME", latin: "Cleome rutidosperma", family: "Cleomaceae (spider flower family)",
+  origin: "West Africa; a weed of rice fields in Nigeria",
+  added: '2026-12-02',
+  kind: 'annual',
+  summary: "An upright annual herb usually up to 50-70 cm, branching from the base, with finely hairy green-purplish stems. Leaves have 3 oval leaflets 1-6 cm on long stalks. Small four-petalled flowers, usually white and sometimes pinkish, grow in loose sprays, followed by slim pods 3-6 cm that split to release tiny seeds.",
+  facts: ["ANNUAL HERB", "3 LEAFLETS", "WHITE-PINK FLOWERS", "SLIM PODS", "RICE FIELD WEED"],
+  uses: [
+    ["MEDICINE", "In Nigeria a leaf extract is used to treat convulsions; in Ghana, Gabon and DR Congo leaf sap is put in the ear for earache."],
+    ["FOOD", "The bitter, mustard-tasting leaves are cooked as a vegetable or added to soup."],
+    ["CAUTION", "It is a weed of crop fields."],
+  ],
+  history: "Also called fringed spider flower. It flowers and fruits all year, most of all in the rainy season, and ants carry off its seeds.",
+  leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'trifoliate', note: 'LONG STALK' },
+  form: { type: 'herb', height: 0.5, branches: 6, nodes: 6, arrange: 'alternate', leafSize: 0.6, droop: 0.2, flower: { type: 'spike', size: 0.5, color: 'white' }, fruit: { type: 'pod', size: 0.5, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "First three-part leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Stems branch from the base." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "White to pink flowers." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Slim pods split." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1282 }],
+});

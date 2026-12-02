@@ -724,13 +724,30 @@ Peace can add, remove or reorder lines at any time.
 - [x] Capparis tomentosa
 
 ## Next batch (suggested 2026-12-01, edit freely): forest climbers and shrubs
-- [ ] Albizia chevalieri
-- [ ] Pteleopsis suberosa
-- [ ] Acacia polyacantha
-- [ ] Opilia celtidifolia
-- [ ] Jateorhiza macrantha
-- [ ] Tiliacora warneckei
-- [ ] Ancistrocladus abbreviatus
-- [ ] Dichapetalum madagascariense
-- [ ] Agelaea pentagyna
-- [ ] Salacia senegalensis
+- [x] Albizia chevalieri
+- [ ] Pteleopsis suberosa (skipped 2026-12-02: no leaf or flower description found)
+- [ ] Acacia polyacantha (skipped 2026-12-02: no leaf or flower description found)
+- [ ] Opilia celtidifolia (skipped 2026-12-02: description too thin)
+- [x] Jateorhiza macrantha
+- [ ] Tiliacora warneckei (skipped 2026-12-02: no sources found)
+- [x] Ancistrocladus abbreviatus
+- [ ] Dichapetalum madagascariense (skipped 2026-12-02: no description found)
+- [x] Agelaea pentagyna
+- [ ] Salacia senegalensis (skipped 2026-12-02: no readable sources)
+
+## Extra plants researched 2026-12-02 (added from outside the list)
+- [x] Connarus africanus
+- [x] Loeseneriella africana (Hippocratea africana)
+- [x] Poga oleosa
+- [x] Brachystegia nigerica
+- [x] Cleome rutidosperma
+- [x] Combretum aculeatum
+
+## Next batch (suggested 2026-12-02, edit freely): forest trees, climbers and capers
+- [ ] Alafia barteri (researched 2026-12-02: Nigeria use and PROTA description found, ready to add)
+- [ ] Albizia glaberrima
+- [ ] Boscia salicifolia
+- [ ] Capparis sepiaria
+- [ ] Antrocaryon micraster
+- [ ] Hippocratea myriantha
+- [ ] Ritchiea capparoides
