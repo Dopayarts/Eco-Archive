@@ -1,0 +1,26 @@
+EA.addSpecies('painted-uraria', {
+  name: "PAINTED URARIA", short: "URARIA", latin: "Uraria picta", family: "Fabaceae (pea family)",
+  origin: "Tropical Africa and Asia to Queensland; in Nigeria from southwest savanna to the north Guinea savanna",
+  local: "ALUPAYIDA (YORUBA)",
+  added: '2026-12-03',
+  kind: 'annual',
+  summary: "An erect herb or subshrub 0.5-2 m with a woody base, rough-haired stems and a long wiry taproot. Lower leaves have 1-3 oval leaflets; upper leaves carry 5-9 narrow leaflets 7-25 cm, often marked with pale patterns. Small pink to purplish flowers form long spikes up to 70 cm, giving small jointed pods of 3-6 segments.",
+  facts: ["ERECT HERB", "PATTERNED LEAVES", "PINK SPIKES", "JOINTED PODS", "WIRY TAPROOT"],
+  uses: [
+    ["MEDICINE", "In Nigeria the leaves are used for child malaria and as an antiseptic, and leaf juice hardens skin against cuts."],
+    ["CAUTION", "In Nigeria the dried leaf powder is used to bring on uterine contractions leading to abortion; avoid in pregnancy."],
+  ],
+  history: "Its Hausa names include kaskaifi and dakushe. It is known as the wizardry or sleight-of-hand herb, and is used in charms.",
+  leaf: { shape: 'lance', len: 1.3, wid: 0.25, compound: 'pinnate', note: 'PATTERNED' },
+  form: { type: 'herb', height: 0.9, branches: 4, nodes: 7, arrange: 'alternate', leafSize: 0.9, droop: 0.15, flower: { type: 'spike', size: 0.8, color: 3 }, fruit: { type: 'pod', size: 0.4, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Simple first leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Pinnate leaves form." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Pink flower spikes." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Jointed pods." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1306 }],
+});

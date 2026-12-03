@@ -744,10 +744,18 @@ Peace can add, remove or reorder lines at any time.
 - [x] Combretum aculeatum
 
 ## Next batch (suggested 2026-12-02, edit freely): forest trees, climbers and capers
-- [ ] Alafia barteri (researched 2026-12-02: Nigeria use and PROTA description found, ready to add)
-- [ ] Albizia glaberrima
-- [ ] Boscia salicifolia
-- [ ] Capparis sepiaria
-- [ ] Antrocaryon micraster
-- [ ] Hippocratea myriantha
-- [ ] Ritchiea capparoides
+- [x] Alafia barteri
+- [x] Albizia glaberrima
+- [x] Boscia salicifolia
+- [x] Capparis sepiaria
+- [x] Antrocaryon micraster
+- [x] Hippocratea myriantha
+- [ ] Ritchiea capparoides (skipped 2026-12-03: no species-level description found)
+
+## Extra plants researched 2026-12-03 (added from outside the list)
+- [x] Caesalpinia bonduc
+- [x] Vangueria madagascariensis
+- [x] Cuscuta australis
+- [x] Uraria picta
+- [ ] Saba comorensis (skipped 2026-12-03: Nigeria not confirmed)
+- [ ] Pleiocarpa pycnantha (skipped 2026-12-03: Nigeria not confirmed)

@@ -1,0 +1,26 @@
+EA.addSpecies('dodder', {
+  name: "DODDER", latin: "Cuscuta australis", family: "Convolvulaceae (morning glory family)",
+  origin: "West Tropical Africa including Nigeria; collected at Abeokuta",
+  local: "OMOONIGELEGELE (YORUBA)",
+  added: '2026-12-03',
+  kind: 'annual',
+  summary: "An annual parasitic vine that twines around other plants. Small white to cream-yellow flowers with 5 parts grow in compact clusters on very short stalks.",
+  facts: ["PARASITIC VINE", "TWINES ON HOSTS", "TINY FLOWERS", "COMPACT CLUSTERS", "ANNUAL"],
+  uses: [
+    ["MEDICINE", "In Nigeria its seeds and stems are taken as a dietary supplement for infertility."],
+    ["CAUTION", "It is a parasite of crops and wild plants. In a rat study its extract lowered fertility hormones and needed caution with poor nutrition."],
+  ],
+  history: "Also called Australian dodder. It parasitises both native and exotic plants.",
+  leaf: { shape: 'thread', len: 0.4, wid: 0.1, note: 'TWINING STEMS' },
+  form: { type: 'vine', height: 0.7, nodes: 10, leafSize: 0.3, droop: 0.4, arrange: 'spiral', flower: { type: 'cluster', size: 0.5, color: 'white' }, fruit: { type: 'pod', size: 0.3, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Thin shoot." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Shoot twines." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Stems spread over hosts." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Cream flower clusters." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Small fruits." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1306 }],
+});
