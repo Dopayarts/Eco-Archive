@@ -1,0 +1,27 @@
+EA.addSpecies('natal-indigo', {
+  name: "NATAL INDIGO", short: "NATALINDGO", latin: "Indigofera arrecta", family: "Fabaceae (pea family)",
+  origin: "Almost throughout tropical Africa; native in Nigeria",
+  added: '2026-12-04',
+  kind: 'annual',
+  summary: "An erect, much-branched herb or subshrub up to 2-3 m with ridged, hairy stems and deep roots. Pinnate leaves carry 7-21 narrow leaflets up to 2 cm. Small pinkish or reddish pea flowers grow in short sprays at the leaf bases, followed by thin straight brown pods 12-17 mm with 4-6 seeds.",
+  facts: ["INDIGO DYE", "ERECT SUBSHRUB", "SMALL LEAFLETS", "PINK FLOWERS", "THIN PODS"],
+  uses: [
+    ["DYE", "It is a main source of blue indigo dye; Yoruba and Hausa dyers work with indigo."],
+    ["FOOD", "In Malawi the young leaves are eaten."],
+    ["FARM", "It is grazed by stock and grown as green manure in tea, coffee and rubber plantations."],
+    ["MEDICINE", "In Ghana a leaf extract is given for diabetes. A study there found it may affect the immune system."],
+  ],
+  history: "Also called Bengal indigo and Java indigo. Plants can flower 3 months after sowing.",
+  leaf: { shape: 'oval', len: 0.6, wid: 0.3, compound: 'pinnate', note: '7-21 LEAFLETS' },
+  form: { type: 'shrub', height: 0.9, branches: 7, nodes: 6, trunk: 0.2, spread: 0.35, arrange: 'spiral', leafSize: 0.6, flower: { type: 'spike', size: 0.4, color: 3 }, fruit: { type: 'pod', size: 0.4, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "First leaflets." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Stems branch." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Pink pea flowers." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Thin brown pods." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1330 }],
+});

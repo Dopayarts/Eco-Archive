@@ -1,0 +1,25 @@
+EA.addSpecies('marble-vine', {
+  name: "MARBLE VINE", short: "MARBLEVINE", latin: "Dioclea reflexa", family: "Fabaceae (pea family)",
+  origin: "Tropical Africa from Guinea-Bissau to Cameroon and Angola; known in central and eastern Nigeria",
+  local: "AGBA-ARIN (YORUBA)",
+  added: '2026-12-04',
+  kind: 'perennial',
+  summary: "A vigorous evergreen climber up to 15 m with twining woody stems that grow up to 5 cm thick. Its pods are 10-15 cm long and about 5 cm wide, holding several round, slightly flattened reddish-brown seeds about 2.7 cm across.",
+  facts: ["WOODY CLIMBER", "TWINING STEMS", "BIG PODS", "MARBLE SEEDS", "SOUP THICKENER"],
+  uses: [
+    ["FOOD", "Its seeds are a traditional soup thickener in Nigeria."],
+    ["TOY", "In Nigeria the seeds are used as marbles in children's games."],
+    ["MEDICINE", "A root decoction is used for chest pain, and leaves for aches, rashes and sores."],
+    ["CAUTION", "Seeds in its genus can hold anti-nutrients, so do not eat them raw or in quantity."],
+  ],
+  history: "Igbo call it ukpo or ebba. Also called sea bean and horse-eye; the seeds become necklace pendants.",
+  leaf: { shape: 'oval', len: 1, wid: 0.6 },
+  form: { type: 'vine', height: 1.4, nodes: 12, leafSize: 1.0, droop: 0.3, arrange: 'alternate', flower: { type: 'spike', size: 0.6, color: 3 }, fruit: { type: 'pod', size: 1.0, color: 2 } },
+  seasons: [
+    { id: 'vegetative', label: "LEAFY GROWTH", from: 150, to: 240, g: [1, 1], desc: "Stems twine." },
+    { id: 'bloom', label: "IN FLOWER", from: 240, to: 300, g: [1, 1], desc: "Flowers." },
+    { id: 'fruiting', label: "PODDING", from: 300, to: 90, g: [1, 1], desc: "Big pods with marble seeds." },
+    { id: 'rest', label: "DRY REST", from: 90, to: 150, g: [1, 1], desc: "Evergreen." },
+  ],
+  beds: [{ plantedDay: -2000 }],
+});

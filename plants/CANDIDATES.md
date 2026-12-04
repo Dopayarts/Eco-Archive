@@ -298,7 +298,7 @@ Peace can add, remove or reorder lines at any time.
 - [x] Cochlospermum planchonii
 - [x] Waltheria indica
 - [x] Leptadenia hastata
-- [ ] Indigofera arrecta (skipped 2026-11-03: could not find two reliable sources)
+- [x] Indigofera arrecta (skipped 2026-11-03: could not find two reliable sources)
 - [x] Phoenix reclinata (wild date palm)
 - [ ] Struchium sparganophora (skipped 2026-11-03: could not find two reliable sources)
 - [x] Pterocarpus santalinoides
@@ -455,7 +455,7 @@ Peace can add, remove or reorder lines at any time.
 - [x] Synedrella nodiflora
 - [ ] Emilia sonchifolia (skipped 2026-11-14: could not confirm it is grown in Nigeria from two sources)
 - [x] Mitracarpus hirtus (skipped 2026-11-17: sources mixed it up with Mitracarpus scaber)
-- [ ] Oldenlandia corymbosa
+- [ ] Oldenlandia corymbosa (skipped 2026-12-04: Nigeria confirmed but no leaf or flower description found)
 - [x] Phyllanthus muellerianus
 - [x] Ludwigia decurrens
 
@@ -478,7 +478,7 @@ Peace can add, remove or reorder lines at any time.
 - [x] Pseudocedrela kotschyi
 - [x] Stereospermum kunthianum
 - [x] Tabernaemontana pachysiphon
-- [ ] Indigofera arrecta
+- [x] Indigofera arrecta
 - [x] Afzelia bipindensis
 - [x] Baillonella toxisperma
 - [x] Staudtia kamerunensis
@@ -487,9 +487,9 @@ Peace can add, remove or reorder lines at any time.
 - [x] Culcasia scandens
 - [x] Smilax anceps
 - [x] Icacina oliviformis
-- [ ] Barteria nigritana
+- [ ] Barteria nigritana (skipped 2026-12-04: no readable sources)
 - [x] Carpolobia lutea
-- [ ] Glyphaea brevis
+- [x] Glyphaea brevis
 
 ## Next batch (suggested 2026-11-16, edit freely)
 - [x] Zanthoxylum zanthoxyloides (Senegal prickly-ash, ata)
@@ -498,7 +498,7 @@ Peace can add, remove or reorder lines at any time.
 - [x] Physostigma venenosum (Calabar bean)
 - [x] Mondia whitei
 - [x] Strophanthus gratus
-- [ ] Psorospermum febrifugum
+- [ ] Psorospermum febrifugum (skipped 2026-12-04: Nigeria not confirmed and no description found)
 - [x] Syzygium guineense
 - [x] Lannea microcarpa
 - [x] Bauhinia rufescens
@@ -508,19 +508,19 @@ Peace can add, remove or reorder lines at any time.
 - [x] Polyalthia longifolia (masquerade tree)
 - [x] Cassia fistula (golden shower)
 - [x] Scoparia dulcis
-- [ ] Sida rhombifolia
+- [ ] Sida rhombifolia (skipped 2026-12-04: no source names Nigeria)
 - [x] Pergularia daemia
 - [x] Hyptis spicigera
-- [ ] Dioclea reflexa
-- [ ] Afrostyrax lepidophyllus
-- [ ] Scorodophloeus zenkeri
+- [x] Dioclea reflexa
+- [ ] Afrostyrax lepidophyllus (skipped 2026-12-04: Nigeria not confirmed and no description found)
+- [ ] Scorodophloeus zenkeri (skipped 2026-12-04: Nigeria not confirmed and no description found)
 - [x] Laportea aestuans
-- [ ] Palisota hirsuta
+- [ ] Palisota hirsuta (skipped 2026-12-04: no plant description found)
 - [x] Costus lucanusianus
 - [ ] Drepanocarpus lunatus
 - [x] Ipomoea pes-caprae
 - [x] Typha domingensis
-- [ ] Maesopsis eminii
+- [x] Maesopsis eminii
 - [x] Chasmanthera dependens
 
 ## Next batch (suggested 2026-11-20, edit freely)
@@ -529,19 +529,19 @@ Peace can add, remove or reorder lines at any time.
 - [x] Cardiospermum halicacabum (balloon vine)
 - [x] Ocimum americanum (hoary basil)
 - [x] Terminalia macroptera
-- [ ] Cussonia arborea
+- [x] Cussonia arborea
 - [x] Carapa procera
 - [x] Strychnos innocua
 - [x] Swartzia madagascariensis
 - [x] Gardenia erubescens
 - [x] Eleusine coracana (finger millet)
 - [x] Oryza longistaminata (wild rice)
-- [ ] Cymbopogon giganteus
+- [x] Cymbopogon giganteus
 - [x] Indigofera tinctoria (true indigo)
 - [x] Euphorbia kamerunica
 - [x] Margaritaria discoidea
 - [x] Allophylus africanus
-- [ ] Vismia guineensis
+- [ ] Vismia guineensis (skipped 2026-12-04: Nigeria not confirmed)
 - [ ] Rhaphiostylis beninensis
 - [x] Triclisia subcordata
 - [x] Cissampelos owariensis
@@ -552,11 +552,11 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Lygodium smithianum
 - [ ] Selaginella myosurus
 - [x] Cyathea manniana (tree fern)
-- [ ] Ozoroa insignis
+- [x] Ozoroa insignis
 - [x] Lannea barteri
 - [x] Maytenus senegalensis
 - [x] Justicia flava
-- [ ] Ficus lutea
+- [x] Ficus lutea
 - [x] Raphia sudanica
 - [x] Eremospatha macrocarpa
 
@@ -564,9 +564,9 @@ Peace can add, remove or reorder lines at any time.
 - [x] Laguncularia racemosa (white mangrove)
 - [x] Conocarpus erectus (button mangrove)
 - [x] Acrostichum aureum (mangrove fern)
-- [ ] Hibiscus tiliaceus (sea hibiscus)
+- [x] Hibiscus tiliaceus (sea hibiscus)
 - [x] Paspalum vaginatum (seashore paspalum)
-- [ ] Sesuvium portulacastrum (sea purslane)
+- [x] Sesuvium portulacastrum (sea purslane)
 - [x] Canavalia rosea (beach bean)
 - [ ] Barringtonia racemosa
 - [x] Raphia vinifera
@@ -638,11 +638,11 @@ Peace can add, remove or reorder lines at any time.
 
 ## Next batch (suggested 2026-11-26, edit freely): weeds, grasses, cover legumes and forest herbs
 - [x] Pupalia lappacea
-- [ ] Palisota hirsuta
+- [ ] Palisota hirsuta (skipped 2026-12-04: no plant description found)
 - [ ] Aframomum sceptrum
 - [ ] Dalbergia saxatilis
 - [x] Mitracarpus hirtus
-- [ ] Oldenlandia corymbosa
+- [ ] Oldenlandia corymbosa (skipped 2026-12-04: Nigeria confirmed but no leaf or flower description found)
 - [x] Ceratotheca sesamoides
 - [x] Dactyloctenium aegyptium (crowfoot grass)
 - [x] Cyperus rotundus (nut grass)
@@ -651,7 +651,7 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Sporobolus pyramidalis
 - [x] Physalis angulata
 - [x] Corchorus aestuans
-- [ ] Sida rhombifolia
+- [ ] Sida rhombifolia (skipped 2026-12-04: no source names Nigeria)
 - [ ] Senna hirsuta
 - [x] Centrosema pubescens
 - [x] Calopogonium mucunoides
