@@ -1,0 +1,27 @@
+EA.addSpecies('hairy-indigo', {
+  name: "HAIRY INDIGO", short: "HAIRYINDGO", latin: "Indigofera hirsuta", family: "Fabaceae (pea family)",
+  origin: "Tropics of Africa, Asia and Australia; native in Nigeria",
+  added: '2026-12-05',
+  kind: 'annual',
+  summary: "An annual erect or spreading shrublet 0.3-1.5 m whose striped stems turn woody and are covered in conspicuous rusty-brown hairs. Pinnate leaves 2.5-10 cm carry 5-9 hairy oval leaflets about 4 cm. Small red to pink pea flowers crowd long spikes 20-30 cm, followed by dense hanging chains of hairy pods 1-2 cm with 6-9 cube-shaped seeds.",
+  facts: ["RUSTY HAIRS", "PINNATE LEAVES", "PINK FLOWER SPIKES", "HANGING PODS", "CUBE SEEDS"],
+  uses: [
+    ["FODDER", "In Benue State farmers feed it fresh to their rabbits; it is annual fodder in Florida and Brazil."],
+    ["FARM", "It is a green manure and cover crop in coffee, tea and rubber plantations, and controls erosion."],
+    ["DYE", "It is used as a dye in West Africa."],
+    ["CAUTION", "It can become an invasive weed, and its high tannin levels can be too much for cattle and sheep."],
+  ],
+  history: "Also called rough hairy indigo. A dry season helps it flower and set seed.",
+  leaf: { shape: 'oval', len: 0.8, wid: 0.45, compound: 'pinnate', note: '5-9 LEAFLETS' },
+  form: { type: 'shrub', height: 0.7, branches: 7, nodes: 6, trunk: 0.15, spread: 0.45, arrange: 'alternate', leafSize: 0.7, droop: 0.2, flower: { type: 'spike', size: 0.8, color: 3 }, fruit: { type: 'pod', size: 0.4, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "First leaflets." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Hairy stems branch." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Pink flower spikes." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Chains of hairy pods." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1354 }],
+});

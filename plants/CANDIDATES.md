@@ -517,7 +517,7 @@ Peace can add, remove or reorder lines at any time.
 - [x] Laportea aestuans
 - [ ] Palisota hirsuta (skipped 2026-12-04: no plant description found)
 - [x] Costus lucanusianus
-- [ ] Drepanocarpus lunatus
+- [ ] Drepanocarpus lunatus (skipped 2026-12-05: no description or Nigeria record found)
 - [x] Ipomoea pes-caprae
 - [x] Typha domingensis
 - [x] Maesopsis eminii
@@ -542,15 +542,15 @@ Peace can add, remove or reorder lines at any time.
 - [x] Margaritaria discoidea
 - [x] Allophylus africanus
 - [ ] Vismia guineensis (skipped 2026-12-04: Nigeria not confirmed)
-- [ ] Rhaphiostylis beninensis
+- [x] Rhaphiostylis beninensis
 - [x] Triclisia subcordata
 - [x] Cissampelos owariensis
 - [x] Dracaena mannii
-- [ ] Cyrtosperma senegalense
-- [ ] Nymphaea micrantha
-- [ ] Platycerium stemaria (staghorn fern)
-- [ ] Lygodium smithianum
-- [ ] Selaginella myosurus
+- [ ] Cyrtosperma senegalense (skipped 2026-12-05: search found no usable description pages)
+- [x] Nymphaea micrantha
+- [ ] Platycerium stemaria (staghorn fern) (skipped 2026-12-05: search found no usable description pages)
+- [ ] Lygodium smithianum (skipped 2026-12-05: no species description found)
+- [ ] Selaginella myosurus (skipped 2026-12-05: no species description found)
 - [x] Cyathea manniana (tree fern)
 - [x] Ozoroa insignis
 - [x] Lannea barteri
@@ -568,13 +568,13 @@ Peace can add, remove or reorder lines at any time.
 - [x] Paspalum vaginatum (seashore paspalum)
 - [x] Sesuvium portulacastrum (sea purslane)
 - [x] Canavalia rosea (beach bean)
-- [ ] Barringtonia racemosa
+- [ ] Barringtonia racemosa (skipped 2026-12-05: no source names Nigeria)
 - [x] Raphia vinifera
-- [ ] Mitragyna ciliata
+- [x] Mitragyna ciliata
 - [x] Symphonia globulifera
 - [x] Anthocleista vogelii
 - [x] Crinum jagus
-- [ ] Pancratium trianthum
+- [ ] Pancratium trianthum (skipped 2026-12-05: search found no usable description pages)
 - [x] Drimia indica (Urginea indica)
 - [x] Tacca leontopetaloides (Polynesian arrowroot)
 - [x] Cnidoscolus aconitifolius (chaya)
@@ -582,7 +582,7 @@ Peace can add, remove or reorder lines at any time.
 - [x] Cissus quadrangularis
 - [x] Citrullus colocynthis (bitter apple)
 - [x] Coccinia grandis (ivy gourd)
-- [ ] Ficus trichopoda
+- [ ] Ficus trichopoda (skipped 2026-12-05: no source names Nigeria)
 - [x] Grewia venusta (treated as a synonym of Grewia mollis, already archived as GREWIA)
 - [x] Feretia apodanthera
 - [x] Pterocarpus lucens
@@ -593,15 +593,15 @@ Peace can add, remove or reorder lines at any time.
 - [x] Phragmites australis (common reed)
 - [x] Vossia cuspidata (hippo grass)
 - [x] Ceratophyllum demersum (hornwort)
-- [ ] Nymphoides indica (water snowflake)
+- [ ] Nymphoides indica (water snowflake) (skipped 2026-12-05: no source names Nigeria)
 - [x] Persicaria senegalensis
-- [ ] Ipomoea involucrata
+- [ ] Ipomoea involucrata (skipped 2026-12-05: no plant description found)
 - [x] Cassytha filiformis (love vine)
-- [ ] Spermacoce verticillata
-- [ ] Stylosanthes erecta
+- [ ] Spermacoce verticillata (skipped 2026-12-05: no source names Nigeria)
+- [ ] Stylosanthes erecta (skipped 2026-12-05: no plant description found)
 - [x] Aeschynomene indica
 - [x] Desmodium velutinum
-- [ ] Indigofera hirsuta (hairy indigo)
+- [x] Indigofera hirsuta (hairy indigo)
 - [x] Millettia thonningii
 - [x] Combretum racemosum
 - [x] Dioscorea praehensilis (bush yam)
@@ -611,19 +611,19 @@ Peace can add, remove or reorder lines at any time.
 - [x] Petersianthus macrocarpus
 - [x] Zanha golungensis
 - [x] Deinbollia pinnata
-- [ ] Amorphophallus abyssinicus
+- [x] Amorphophallus abyssinicus
 - [x] Gomphrena celosioides
 
 ## Next batch (suggested 2026-11-25, edit freely): farm weeds, herbs and forest trees
 - [x] Hibiscus asper
 - [x] Corchorus tridens (wild jute)
-- [ ] Melanthera scandens
+- [x] Melanthera scandens
 - [x] Vernonia cinerea (little ironweed)
 - [x] Eclipta prostrata (false daisy)
 - [ ] Centella asiatica (gotu kola)
-- [ ] Acmella oleracea (toothache plant)
+- [ ] Acmella oleracea (toothache plant) (skipped 2026-12-05: no source names Nigeria)
 - [x] Striga hermonthica (witchweed)
-- [ ] Vitex grandifolia
+- [x] Vitex grandifolia
 - [ ] Mikania cordata
 - [ ] Annona glauca
 - [x] Hibiscus surattensis
@@ -631,16 +631,16 @@ Peace can add, remove or reorder lines at any time.
 - [x] Scoparia dulcis (sweet broom) (already archived as SWEET BROOM)
 - [x] Thunbergia alata (black-eyed Susan vine)
 - [x] Hydrocotyle bonariensis
-- [ ] Christiana africana
+- [ ] Christiana africana (skipped 2026-12-05: no source names Nigeria)
 - [ ] Dombeya buettneri
-- [ ] Klainedoxa gabonensis
+- [ ] Klainedoxa gabonensis (skipped 2026-12-05: no source names Nigeria)
 - [x] Parinari excelsa
 
 ## Next batch (suggested 2026-11-26, edit freely): weeds, grasses, cover legumes and forest herbs
 - [x] Pupalia lappacea
 - [ ] Palisota hirsuta (skipped 2026-12-04: no plant description found)
 - [ ] Aframomum sceptrum
-- [ ] Dalbergia saxatilis
+- [ ] Dalbergia saxatilis (skipped 2026-12-05: Nigeria confirmed but no plant description found)
 - [x] Mitracarpus hirtus
 - [ ] Oldenlandia corymbosa (skipped 2026-12-04: Nigeria confirmed but no leaf or flower description found)
 - [x] Ceratotheca sesamoides
@@ -652,11 +652,11 @@ Peace can add, remove or reorder lines at any time.
 - [x] Physalis angulata
 - [x] Corchorus aestuans
 - [ ] Sida rhombifolia (skipped 2026-12-04: no source names Nigeria)
-- [ ] Senna hirsuta
+- [ ] Senna hirsuta (skipped 2026-12-05: no source names Nigeria)
 - [x] Centrosema pubescens
 - [x] Calopogonium mucunoides
 - [x] Schwenckia americana
-- [ ] Zornia glochidiata
+- [x] Zornia glochidiata
 
 ## Next batch (suggested 2026-11-28, edit freely): leafy greens, wetland plants, grasses and small legumes
 - [x] Gynandropsis gynandra (spider plant)

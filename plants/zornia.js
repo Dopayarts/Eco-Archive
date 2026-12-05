@@ -1,0 +1,28 @@
+EA.addSpecies('zornia', {
+  name: "ZORNIA", latin: "Zornia glochidiata", family: "Fabaceae (pea family)",
+  origin: "Sub-Saharan Africa from Senegal to Eritrea and South Africa; native in Nigeria",
+  local: "MARKOU (ZARMA)",
+  added: '2026-12-05',
+  kind: 'annual',
+  summary: "A much-branched annual herb with erect or sprawling stems up to 45 cm and nitrogen-fixing root nodules. Each leaf has just 2 narrow leaflets up to 4.5 cm, with spurred stipules. Small yellow, pink or crimson pea flowers, often red-veined, peep from paired bracts along spikes up to 20 cm, giving bristly jointed pods up to 2 cm.",
+  facts: ["SANDY-SOIL HERB", "TWO LEAFLETS", "RED-VEINED FLOWERS", "BRISTLY PODS", "SAHEL FODDER"],
+  uses: [
+    ["FODDER", "It is a good fodder, especially in the Sahel, and dried plants are sold in the dry season."],
+    ["FOOD", "Its leaves are cooked in sauces with rice or couscous."],
+    ["FARM", "It binds soil on paddy bunds."],
+    ["CAUTION", "Raw plants may cause bloat in cattle; dried ones are safer fodder."],
+  ],
+  history: "Its French name is herbe mouton. Plants wilt after the rainy season and break down quickly.",
+  leaf: { shape: 'lance', len: 0.8, wid: 0.3, note: '2 LEAFLETS' },
+  form: { type: 'herb', height: 0.45, branches: 7, nodes: 5, arrange: 'alternate', leafSize: 0.6, droop: 0.3, flower: { type: 'spike', size: 0.5, color: 'yellow' }, fruit: { type: 'pod', size: 0.3, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Paired leaflets." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Stems branch and sprawl." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Red-veined flowers." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Bristly jointed pods." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1354 }],
+});
