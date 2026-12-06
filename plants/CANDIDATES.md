@@ -607,7 +607,7 @@ Peace can add, remove or reorder lines at any time.
 - [x] Dioscorea praehensilis (bush yam)
 - [x] Trichilia monadelpha
 - [x] Ekebergia senegalensis
-- [ ] Turraea vogelii
+- [ ] Turraea vogelii (skipped 2026-12-06: Nigeria not confirmed and no leaf description found)
 - [x] Petersianthus macrocarpus
 - [x] Zanha golungensis
 - [x] Deinbollia pinnata
@@ -620,26 +620,26 @@ Peace can add, remove or reorder lines at any time.
 - [x] Melanthera scandens
 - [x] Vernonia cinerea (little ironweed)
 - [x] Eclipta prostrata (false daisy)
-- [ ] Centella asiatica (gotu kola)
+- [x] Centella asiatica (gotu kola)
 - [ ] Acmella oleracea (toothache plant) (skipped 2026-12-05: no source names Nigeria)
 - [x] Striga hermonthica (witchweed)
 - [x] Vitex grandifolia
-- [ ] Mikania cordata
-- [ ] Annona glauca
+- [ ] Mikania cordata (skipped 2026-12-06: no source names Nigeria)
+- [ ] Annona glauca (skipped 2026-12-06: no species pages found)
 - [x] Hibiscus surattensis
-- [ ] Physalis micrantha
+- [x] Physalis micrantha
 - [x] Scoparia dulcis (sweet broom) (already archived as SWEET BROOM)
 - [x] Thunbergia alata (black-eyed Susan vine)
 - [x] Hydrocotyle bonariensis
 - [ ] Christiana africana (skipped 2026-12-05: no source names Nigeria)
-- [ ] Dombeya buettneri
+- [ ] Dombeya buettneri (skipped 2026-12-06: no source names Nigeria)
 - [ ] Klainedoxa gabonensis (skipped 2026-12-05: no source names Nigeria)
 - [x] Parinari excelsa
 
 ## Next batch (suggested 2026-11-26, edit freely): weeds, grasses, cover legumes and forest herbs
 - [x] Pupalia lappacea
 - [ ] Palisota hirsuta (skipped 2026-12-04: no plant description found)
-- [ ] Aframomum sceptrum
+- [ ] Aframomum sceptrum (skipped 2026-12-06: Nigeria use found but no plant description)
 - [ ] Dalbergia saxatilis (skipped 2026-12-05: Nigeria confirmed but no plant description found)
 - [x] Mitracarpus hirtus
 - [ ] Oldenlandia corymbosa (skipped 2026-12-04: Nigeria confirmed but no leaf or flower description found)
@@ -648,7 +648,7 @@ Peace can add, remove or reorder lines at any time.
 - [x] Cyperus rotundus (nut grass)
 - [x] Cynodon dactylon (Bermuda grass)
 - [x] Rottboellia cochinchinensis (itch grass)
-- [ ] Sporobolus pyramidalis
+- [ ] Sporobolus pyramidalis (skipped 2026-12-06: no species description found)
 - [x] Physalis angulata
 - [x] Corchorus aestuans
 - [ ] Sida rhombifolia (skipped 2026-12-04: no source names Nigeria)
@@ -663,40 +663,40 @@ Peace can add, remove or reorder lines at any time.
 - [x] Emilia coccinea
 - [x] Neptunia oleracea (water mimosa)
 - [x] Leersia hexandra
-- [ ] Kyllinga erecta
+- [ ] Kyllinga erecta (skipped 2026-12-06: no species pages found)
 - [x] Fimbristylis littoralis
 - [ ] Chloris pilosa
 - [x] Setaria barbata
 - [x] Eragrostis tremula
-- [ ] Panicum repens (torpedo grass)
+- [x] Panicum repens (torpedo grass)
 - [x] Alysicarpus ovalifolius
 - [x] Chamaecrista mimosoides
 - [x] Abutilon mauritianum
-- [ ] Pavonia urens
+- [ ] Pavonia urens (skipped 2026-12-06: no source names Nigeria)
 
 ## Next batch (suggested 2026-11-29, edit freely): weeds, vines, lilies and savanna shrubs
 - [x] Passiflora foetida (stinking passion flower)
 - [x] Amaranthus viridis (slender amaranth)
 - [x] Commelina diffusa
-- [ ] Aneilema beniniense
+- [ ] Aneilema beniniense (skipped 2026-12-06: no species pages found)
 - [x] Crinum jagus
 - [x] Merremia aegyptia
 - [x] Pavetta crassipes
 - [x] Chlorophytum macrophyllum
 - [x] Curculigo pilosa
-- [ ] Ipomoea triloba
+- [ ] Ipomoea triloba (skipped 2026-12-06: no source names Nigeria)
 
 ## Next batch (suggested 2026-11-29, edit freely): savanna grasses, legumes and field weeds
-- [ ] Sesbania pachycarpa
-- [ ] Tephrosia bracteolata
+- [ ] Sesbania pachycarpa (skipped 2026-12-06: Nigeria confirmed but no description found)
+- [ ] Tephrosia bracteolata (skipped 2026-12-06: no source names Nigeria and no description)
 - [x] Striga gesnerioides (cowpea witchweed)
-- [ ] Digitaria horizontalis
+- [x] Digitaria horizontalis
 - [x] Brachiaria lata
 - [x] Loudetia togoensis
 - [x] Pennisetum pedicellatum
 - [x] Ipomoea eriocarpa
 - [x] Croton lobatus
-- [ ] Mollugo nudicaulis
+- [ ] Mollugo nudicaulis (skipped 2026-12-06: no source names Nigeria)
 
 ## Extra plants researched 2026-11-30 (added from outside the list)
 - [x] Cryptolepis sanguinolenta
@@ -759,3 +759,15 @@ Peace can add, remove or reorder lines at any time.
 - [x] Uraria picta
 - [ ] Saba comorensis (skipped 2026-12-03: Nigeria not confirmed)
 - [ ] Pleiocarpa pycnantha (skipped 2026-12-03: Nigeria not confirmed)
+
+## Extra plants researched 2026-12-06 (added from outside the list)
+- [x] Shirakiopsis elliptica (Sapium ellipticum)
+- [x] Croton gratissimus
+- [ ] Hilleria latifolia (skipped 2026-12-06: Nigeria use found, no plant description)
+- [ ] Maesobotrya barteri (skipped 2026-12-06: only one source found)
+
+## Next batch (suggested 2026-12-06, edit freely): the list above is nearly used up
+- [ ] Maesobotrya barteri (needs a second source)
+- [ ] Hilleria latifolia (forest spinach; needs a description)
+- [ ] Aframomum sceptrum (needs a description)
+- [ ] Dombeya ledermannii (critically endangered on the Jos and Mambilla Plateaus; needs a description)
