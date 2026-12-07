@@ -665,7 +665,7 @@ Peace can add, remove or reorder lines at any time.
 - [x] Leersia hexandra
 - [ ] Kyllinga erecta (skipped 2026-12-06: no species pages found)
 - [x] Fimbristylis littoralis
-- [ ] Chloris pilosa
+- [ ] Chloris pilosa (skipped 2026-12-07: only a one-line description found)
 - [x] Setaria barbata
 - [x] Eragrostis tremula
 - [x] Panicum repens (torpedo grass)
@@ -705,8 +705,8 @@ Peace can add, remove or reorder lines at any time.
 - [x] Secamone afzelii
 
 ## Next batch (suggested 2026-11-30, edit freely): climbers and savanna shrubs
-- [ ] Hildegardia barteri (researched 2026-11-30: Nigeria confirmed, needs leaf and flower description)
-- [ ] Cissus aralioides (researched 2026-11-30: Nigeria confirmed, needs flower description)
+- [ ] Hildegardia barteri (researched 2026-11-30: Nigeria confirmed, needs leaf and flower description; skipped again 2026-12-07)
+- [x] Cissus aralioides
 - [x] Cyphostemma adenocaule
 - [ ] Ampelocissus africana (skipped 2026-12-01: no description found)
 - [x] Psophocarpus palustris (added 2026-12-01 as Psophocarpus scandens, the species most farm records under this name refer to)
@@ -764,10 +764,24 @@ Peace can add, remove or reorder lines at any time.
 - [x] Shirakiopsis elliptica (Sapium ellipticum)
 - [x] Croton gratissimus
 - [ ] Hilleria latifolia (skipped 2026-12-06: Nigeria use found, no plant description)
-- [ ] Maesobotrya barteri (skipped 2026-12-06: only one source found)
+- [x] Maesobotrya barteri (second source found 2026-12-07)
 
 ## Next batch (suggested 2026-12-06, edit freely): the list above is nearly used up
-- [ ] Maesobotrya barteri (needs a second source)
-- [ ] Hilleria latifolia (forest spinach; needs a description)
-- [ ] Aframomum sceptrum (needs a description)
-- [ ] Dombeya ledermannii (critically endangered on the Jos and Mambilla Plateaus; needs a description)
+- [x] Maesobotrya barteri
+- [ ] Hilleria latifolia (forest spinach; skipped 2026-12-07: still no description)
+- [ ] Aframomum sceptrum (skipped 2026-12-07: still no description)
+- [ ] Dombeya ledermannii (critically endangered on the Jos and Mambilla Plateaus; skipped 2026-12-07: still no description)
+
+## Extra plants researched 2026-12-07 (added from outside the list)
+- [x] Trichilia emetica
+- [x] Ziziphus spina-christi
+- [x] Combretum glutinosum
+
+## Next batch (suggested 2026-12-07, edit freely): the list has run out, these are unchecked ideas
+- [ ] Terminalia laxiflora
+- [ ] Senna singueana
+- [ ] Ficus abutilifolia
+- [ ] Crotalaria ochroleuca
+- [ ] Maranthes polyandra
+- [ ] Psorospermum senegalense
+- [ ] Ozoroa pulcherrima
