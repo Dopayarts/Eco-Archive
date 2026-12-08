@@ -1,0 +1,27 @@
+EA.addSpecies('crotalaria-ochroleuca', {
+  name: "CROTALARIA", latin: "Crotalaria ochroleuca", family: "Fabaceae (pea family)",
+  origin: "Tropical Africa; used as a wild or cultivated vegetable in Nigeria",
+  added: '2026-12-08',
+  kind: 'annual',
+  summary: "An erect, much-branched annual or short-lived herb, usually 0.5-1.5 m and up to 2.5 m. Each leaf has three narrow leaflets up to 13 cm, with short flat hairs below. Long spikes of creamy or pale yellow flowers with purple-veined petals give fat, blunt pods up to 7 cm that turn black when dry, holding many small yellow to orange seeds.",
+  facts: ["TALL HERB", "3 NARROW LEAFLETS", "PALE YELLOW FLOWERS", "FAT PODS", "FIXES NITROGEN"],
+  uses: [
+    ["FOOD", "Its young leaves and shoots are eaten as a vegetable, and young pods and flowers go into soups."],
+    ["MEDICINE", "The Tiv people of Nigeria use its leaves against yellow fever."],
+    ["FARM", "It is grown as green manure and to suppress Striga and root-knot nematodes."],
+    ["CAUTION", "Its seeds contain alkaloids that may damage the liver and lungs, and eating many flowers causes drowsiness."],
+  ],
+  history: "Also called rattlepod or rattlebox. It is a popular leafy vegetable in Kenya, Tanzania and Uganda.",
+  leaf: { shape: 'lance', len: 1, wid: 0.25, compound: 'trifoliate', leaflets: 3, note: 'NARROW LEAFLETS' },
+  form: { type: 'herb', height: 0.9, branches: 8, nodes: 7, arrange: 'alternate', leafSize: 0.8, droop: 0.2, flower: { type: 'spike', size: 0.7, color: 'yellow' }, fruit: { type: 'pod', size: 0.6, color: 3 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Three-part leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Branching stems." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Pale yellow spikes." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Fat black pods." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1426 }],
+});

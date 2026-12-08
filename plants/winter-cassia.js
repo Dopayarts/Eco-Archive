@@ -1,0 +1,25 @@
+EA.addSpecies('winter-cassia', {
+  name: "WINTER CASSIA", short: "W CASSIA", latin: "Senna singueana", family: "Fabaceae (pea family)",
+  origin: "Tropical Africa, including Nigeria",
+  local: "RUMFU (HAUSA)",
+  added: '2026-12-08',
+  kind: 'perennial',
+  summary: "A deciduous shrub or small tree, usually 2-6 m and sometimes 15 m, with thick, scaly, fissured bark and an open crown. Compound leaves have 4-10 pairs of oval leaflets 2.5-5 cm, with a gland between each pair. Fragrant deep yellow flowers grow in sprays up to 15 cm, often while the tree is leafless, followed by narrow pods 5-26 cm that turn yellowish.",
+  facts: ["SMALL TREE", "PAIRED LEAFLETS", "DEEP YELLOW FLOWERS", "LONG PODS", "DRY SEASON BLOOM"],
+  uses: [
+    ["FOOD", "Its pods are eaten raw or cooked for their sweet pulp, and its leaves are eaten as a vegetable."],
+    ["FODDER", "Leaves, pods and seeds feed livestock."],
+    ["MEDICINE", "Leaf infusions are used as medicine, and root bark in Tanzania."],
+    ["CAUTION", "It is known to be toxic, and its leaves are considered poisonous in some places."],
+  ],
+  history: "Also called scrambled egg for its yellow flowers. A 2022 study at Kaduna State University and ABU Zaria examined its leaves; it flowers before the rains begin.",
+  leaf: { shape: 'oval', len: 1, wid: 0.5, compound: 'pinnate', leaflets: 14, note: 'GLAND BETWEEN PAIRS' },
+  form: { type: 'tree', height: 0.8, trunk: 0.4, branches: 8, nodes: 5, spread: 0.5, stemW: 0.07, leafSize: 0.9, arrange: 'alternate', droop: 0.3, flower: { type: 'cluster', size: 0.6, color: 'yellow' }, fruit: { type: 'pod', size: 0.7, color: 'yellow' } },
+  seasons: [
+    { id: 'dormant', label: "LEAF FALL", from: 30, to: 90, g: [1, 0.7], desc: "Leaves drop." },
+    { id: 'bloom', label: "IN FLOWER", from: 90, to: 180, g: [0.7, 1], desc: "Yellow flowers on bare twigs." },
+    { id: 'fruiting', label: "FRUITING", from: 180, to: 300, g: [1, 1], desc: "Long pods ripen." },
+    { id: 'vegetative', label: "LEAFY GROWTH", from: 300, to: 30, g: [1, 1], desc: "Open leafy crown." },
+  ],
+  beds: [{ plantedDay: -2500 }],
+});

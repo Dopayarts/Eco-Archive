@@ -778,10 +778,10 @@ Peace can add, remove or reorder lines at any time.
 - [x] Combretum glutinosum
 
 ## Next batch (suggested 2026-12-07, edit freely): the list has run out, these are unchecked ideas
-- [ ] Terminalia laxiflora
-- [ ] Senna singueana
-- [ ] Ficus abutilifolia
-- [ ] Crotalaria ochroleuca
-- [ ] Maranthes polyandra
-- [ ] Psorospermum senegalense
-- [ ] Ozoroa pulcherrima
+- [ ] Terminalia laxiflora (skipped 2026-12-08: only a leaf-surface study found, no plant description)
+- [x] Senna singueana
+- [ ] Ficus abutilifolia (skipped 2026-12-08: Nigeria not in its stated range)
+- [x] Crotalaria ochroleuca
+- [ ] Maranthes polyandra (skipped 2026-12-08: no leaf or fruit description found)
+- [ ] Psorospermum senegalense (skipped 2026-12-08: Nigeria not in its stated range)
+- [ ] Ozoroa pulcherrima (skipped 2026-12-08: Nigeria confirmed, no description found)
