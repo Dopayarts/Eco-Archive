@@ -1,0 +1,25 @@
+EA.addSpecies('spiny-monkey-orange', {
+  name: "KWOKWA", latin: "Strychnos spinosa", family: "Loganiaceae (strychnos family)",
+  origin: "Tropical and subtropical Africa, from Senegal to South Africa; used by the Tiv people of Nigeria",
+  local: "KWOKWA, KOKIYA (HAUSA)",
+  added: '2026-12-09',
+  kind: 'perennial',
+  summary: "A spiny deciduous shrub or small tree up to 10 m with dark green, glossy leaves that turn yellow before they fall. Greenish-white flowers grow in dense heads at the ends of branches. Its large, smooth, hard fruit ripens from green to yellow, and its seeds sit in a fleshy, brown, edible pulp.",
+  facts: ["SPINY TREE", "GLOSSY LEAVES", "GREEN-WHITE FLOWERS", "HARD ROUND FRUIT", "EDIBLE PULP"],
+  uses: [
+    ["FOOD", "The brown pulp around the seeds is eaten."],
+    ["MEDICINE", "The Tiv people of Nigeria use it for snakebite, venereal disease and to increase breast milk."],
+    ["CRAFT", "Its wood is carved and used for hut poles, and dried fruits make marimba sound boxes."],
+    ["CAUTION", "Its seeds are poisonous, and the unripe fruit is considered poisonous; it is related to the deadly strychnine tree."],
+  ],
+  history: "Also called spiny monkey orange. Its fruits tend to appear only after good rains. Leaf extracts from Zaria have been tested for antimicrobial activity.",
+  leaf: { shape: 'oval', len: 0.8, wid: 0.5, note: 'GLOSSY' },
+  form: { type: 'tree', height: 0.85, trunk: 0.4, branches: 8, nodes: 5, spread: 0.4, stemW: 0.07, leafSize: 0.8, arrange: 'opposite', droop: 0.2, flower: { type: 'cluster', size: 0.4, color: 'white' }, fruit: { type: 'big', size: 0.8, color: 'yellow' } },
+  seasons: [
+    { id: 'dormant', label: "LEAF FALL", from: 60, to: 150, g: [1, 0.6], desc: "Leaves yellow and drop." },
+    { id: 'bloom', label: "IN FLOWER", from: 150, to: 210, g: [0.7, 1], desc: "Green-white flower heads." },
+    { id: 'vegetative', label: "LEAFY GROWTH", from: 210, to: 300, g: [1, 1], desc: "Glossy leaves." },
+    { id: 'fruiting', label: "FRUITING", from: 300, to: 60, g: [1, 1], desc: "Hard fruits ripen yellow." },
+  ],
+  beds: [{ plantedDay: -3000 }],
+});

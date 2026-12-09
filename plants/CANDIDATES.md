@@ -785,3 +785,9 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Maranthes polyandra (skipped 2026-12-08: no leaf or fruit description found)
 - [ ] Psorospermum senegalense (skipped 2026-12-08: Nigeria not in its stated range)
 - [ ] Ozoroa pulcherrima (skipped 2026-12-08: Nigeria confirmed, no description found)
+
+## Extra plants researched 2026-12-09 (added from outside the list)
+- [x] Strychnos spinosa
+- [x] Spermacoce verticillata (Borreria verticillata)
+- [ ] Lecaniodiscus cupanioides (skipped 2026-12-09: only one source, no leaf or fruit description)
+- [ ] Cola gigantea (skipped 2026-12-09: no description found)
