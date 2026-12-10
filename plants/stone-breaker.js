@@ -1,0 +1,27 @@
+EA.addSpecies('stone-breaker', {
+  name: "STONE BREAKER", short: "STONEBREAK", latin: "Phyllanthus amarus", family: "Phyllanthaceae (leaf-flower family)",
+  origin: "Tropical Africa and beyond; widespread in Nigeria",
+  local: "IYIN OLOBE (YORUBA), EBEBENIZO (BINI)",
+  added: '2026-12-10',
+  kind: 'annual',
+  summary: "An erect, hairless annual herb up to 60 cm with reddish stems. Tiny oblong leaves 7-12 mm sit in two neat rows along the branchlets, like a small fern. One or two tiny pale green flowers, often flushed red, hang under each leaf, giving smooth 3-lobed capsules about 2 mm with six seeds.",
+  facts: ["SMALL HERB", "LEAVES IN ROWS", "FLOWERS UNDER LEAVES", "TINY CAPSULES", "FIELD WEED"],
+  uses: [
+    ["MEDICINE", "It is widely used for diarrhoea, dysentery, jaundice and urinary problems."],
+    ["MEDICINE", "The ripe fruit is eaten to expel worms."],
+    ["CAUTION", "High doses damaged the kidneys of rats, and leaves from Nigeria held minerals high enough to threaten animals. It is also a troublesome weed of crops."],
+  ],
+  history: "Also called black catnip. In West Africa it is used in medico-magical ceremonies. Its Efik name is Oyomokeisoamankedem.",
+  leaf: { shape: 'oval', len: 0.5, wid: 0.3, note: 'TINY, IN TWO ROWS' },
+  form: { type: 'herb', height: 0.45, branches: 7, nodes: 8, arrange: 'alternate', leafSize: 0.35, droop: 0.15, flower: { type: 'single', size: 0.2, color: 2 }, fruit: { type: 'berry', size: 0.15, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Tiny leaves in rows." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Reddish stems branch." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Flowers under leaves." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Tiny capsules." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1474 }],
+});

@@ -791,3 +791,13 @@ Peace can add, remove or reorder lines at any time.
 - [x] Spermacoce verticillata (Borreria verticillata)
 - [ ] Lecaniodiscus cupanioides (skipped 2026-12-09: only one source, no leaf or fruit description)
 - [ ] Cola gigantea (skipped 2026-12-09: no description found)
+
+## Extra plants researched 2026-12-10 (added from outside the list)
+- [x] Phyllanthus amarus
+- [x] Afraegle paniculata
+- [x] Garcinia livingstonei
+- [ ] Cola lateritia (skipped 2026-12-10: only one source with a description)
+- [ ] Struchium sparganophora (skipped 2026-12-10: Yoruba soup vegetable, but no plant description found)
+- [ ] Icacina trichantha (skipped 2026-12-10: no leaf or flower description found)
+- [ ] Drepanocarpus lunatus (skipped 2026-12-10: only listed as a Niger Delta mangrove associate)
+- [ ] Dalbergia ecastaphyllum (skipped 2026-12-10: Nigeria confirmed, no description found)
