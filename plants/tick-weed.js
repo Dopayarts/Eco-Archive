@@ -1,0 +1,27 @@
+EA.addSpecies('tick-weed', {
+  name: "TICK WEED", latin: "Cleome viscosa", family: "Cleomaceae (spider-flower family)",
+  origin: "Tropical Asia, Africa and Australia; native in Nigeria",
+  added: '2026-12-11',
+  kind: 'annual',
+  summary: "A sticky annual herb 30-100 cm, covered in glandular hairs. Its leaves have leaflets 2-6 cm, oval to narrowly elliptic, with smooth edges and sticky hairs on both sides. Bright yellow flowers, sometimes purple at the base, grow in spikes 5-10 cm, followed by long, thin, hairy capsules 3-10 cm holding light brown seeds.",
+  facts: ["STICKY HERB", "HAIRY LEAFLETS", "YELLOW FLOWERS", "LONG THIN PODS", "SPICE SEEDS"],
+  uses: [
+    ["MEDICINE", "Its leaves are put on wounds and ulcers, and the seeds are used to expel worms."],
+    ["FOOD", "In northern India its seeds are a cooking spice."],
+    ["FARM", "Its crushed leaves have been tested against cowpea weevils."],
+    ["CAUTION", "It is considered an invasive weed."],
+  ],
+  history: "Also called Asian spiderflower. Leaves collected in Damaturu, Yobe State, were studied for their antioxidant and antibacterial activity.",
+  leaf: { shape: 'oval', len: 0.7, wid: 0.35, compound: 'palmate', leaflets: 5, note: 'STICKY HAIRS' },
+  form: { type: 'herb', height: 0.6, branches: 6, nodes: 6, arrange: 'alternate', leafSize: 0.6, droop: 0.2, flower: { type: 'spike', size: 0.5, color: 'yellow' }, fruit: { type: 'pod', size: 0.6, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Sticky leaflets." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Hairy stems." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Yellow flowers." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Long thin pods." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1498 }],
+});

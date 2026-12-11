@@ -801,3 +801,12 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Icacina trichantha (skipped 2026-12-10: no leaf or flower description found)
 - [ ] Drepanocarpus lunatus (skipped 2026-12-10: only listed as a Niger Delta mangrove associate)
 - [ ] Dalbergia ecastaphyllum (skipped 2026-12-10: Nigeria confirmed, no description found)
+
+## Extra plants researched 2026-12-11 (added from outside the list)
+- [x] Cleome viscosa
+- [x] Asparagus africanus
+- [ ] Triumfetta rhomboidea (skipped 2026-12-11: Nigeria uses found, but only one source)
+- [ ] Emilia sonchifolia (skipped 2026-12-11: Nigeria not confirmed)
+- [ ] Azolla africana (skipped 2026-12-11: Nigeria confirmed, no species description)
+- [ ] Ceratopteris cornuta (skipped 2026-12-11: Nigeria confirmed, no species description)
+- [ ] Ipomoea involucrata (skipped 2026-12-11: no description found)
