@@ -11,6 +11,11 @@ EA.addSpecies('pepper-fruit', {
     ["CUSTOM", "Served to guests with kola nut, garden egg and palm wine."],
     ["MEDICINE", "Leaves and seeds are used in remedies for fever, cough and toothache."],
   ],
+  treats: ['FEVER', 'COUGH & COLDS', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['FEVER', 'COUGH & COLDS', 'TOOTHACHE & MOUTH'], part: 'LEAF / SEED', method: '', note: 'Leaves and seeds are used in remedies for fever, cough and toothache.' },
+  ],
+  properties: ['FEVER-REDUCING', 'COUGH-EASING', 'CLEANS TEETH AND MOUTH'],
   history: "Pepper fruit is found in Nigeria, Ivory Coast and Cameroon and plays a part in Igbo hospitality and ceremonies.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'GLOSSY OBLONG LEAF, SPICY SMELL WHEN CRUSHED' },
   form: { type: 'tree', height: 1.15, trunk: 0.35, branches: 10, nodes: 5, spread: 0.32, stemW: 0.05, leafSize: 2.0, arrange: 'alternate', flower: { type: 'single', size: 0.8, color: 3 }, fruit: { type: 'berry', size: 2.2, color: 2 } },

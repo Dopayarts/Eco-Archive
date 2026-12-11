@@ -11,6 +11,13 @@ EA.addSpecies('scent-leaf', {
     ['TRADITIONAL', 'Leaf infusions are taken for stomach upsets, colds and fever, and the juice is dropped into the eyes or ears in folk practice. Lab studies report antibacterial activity from its oils.'],
     ['CAUTION', 'Strong preparations can irritate. Eye and ear use is not advised without a health worker.'],
   ],
+  treats: ['FEVER', 'STOMACH UPSET', 'COUGH & COLDS', 'EYE PROBLEMS', 'EAR PROBLEMS', 'INFECTIONS'],
+  preparation: [
+    { for: ['FEVER', 'STOMACH UPSET', 'COUGH & COLDS'], part: 'LEAF', method: 'INFUSION', note: 'Leaf infusions are taken for stomach upsets, colds and fever, and the juice is dropped into the eyes or ears in folk practice.' },
+    { for: ['EYE PROBLEMS', 'EAR PROBLEMS'], part: 'LEAF', method: 'JUICE', note: 'Leaf infusions are taken for stomach upsets, colds and fever, and the juice is dropped into the eyes or ears in folk practice.' },
+    { for: ['INFECTIONS'], part: '', method: 'LAB STUDY', note: 'Lab studies report antibacterial activity from its oils.' },
+  ],
+  properties: ['FEVER-REDUCING', 'DIGESTIVE', 'COUGH-EASING', 'ANTIBACTERIAL'],
   history: 'Scent leaf has travelled with people across the tropics for centuries; it is native to both Africa and South Asia. In Nigeria it is one of the most common compound herbs, planted by the kitchen door and passed between neighbours as cuttings.',
   leaf: { shape: 'oval', len: 1, wid: 0.55, serr: 0.18, note: 'SIMPLE ELLIPTIC LEAF, TOOTHED EDGE, SOFT AND HAIRY' },
   form: { type: 'herb', height: 1.05, stems: 3, nodes: 7, branches: 2, arrange: 'opposite', leafSize: 0.75, flower: { type: 'spike', size: 0.8, color: 3 } },

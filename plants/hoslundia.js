@@ -10,6 +10,11 @@ EA.addSpecies('hoslundia', {
     ["MEDICINE", "In Nigeria it is used for stomach pain, mouth sores, sore throat, epilepsy and malaria."],
     ["FOOD", "The fruit is edible and loved by birds."],
   ],
+  treats: ['MALARIA', 'STOMACH UPSET', 'WOUNDS', 'COUGH & COLDS', 'TOOTHACHE & MOUTH', 'EPILEPSY & CONVULSIONS'],
+  preparation: [
+    { for: ['MALARIA', 'STOMACH UPSET', 'WOUNDS', 'COUGH & COLDS', 'TOOTHACHE & MOUTH', 'EPILEPSY & CONVULSIONS'], part: '', method: '', note: 'In Nigeria it is used for stomach pain, mouth sores, sore throat, epilepsy and malaria.' },
+  ],
+  properties: ['ANTIMALARIAL', 'DIGESTIVE', 'WOUND-HEALING', 'COUGH-EASING', 'CLEANS TEETH AND MOUTH', 'ANTICONVULSANT'],
   history: "It often regrows and flowers after bush fires. Its leaf and fruit oils were studied from plants in Ilorin.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'VELVETY TOOTHED LEAF' },
   form: { type: 'shrub', height: 0.75, branches: 6, nodes: 6, trunk: 0.2, spread: 0.38, arrange: 'opposite', leafSize: 0.7, droop: 0.2, flower: { type: 'spike', size: 0.6, color: 3 }, fruit: { type: 'berry', size: 0.5, color: 1 } },

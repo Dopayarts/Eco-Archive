@@ -11,6 +11,11 @@ EA.addSpecies('scented-thorn', {
     ["FODDER", "Pods and leaves feed goats and camels in the dry season."],
     ["MEDICINE", "Bark and pods are used in remedies for coughs and stomach ailments."],
   ],
+  treats: ['STOMACH UPSET', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'COUGH & COLDS'], part: 'BARK / FRUIT', method: '', note: 'Bark and pods are used in remedies for coughs and stomach ailments.' },
+  ],
+  properties: ['DIGESTIVE', 'COUGH-EASING'],
   history: "Bagaruwa pods are the traditional tanning agent behind the famous red-brown leather of Kano and Sokoto.",
   leaf: { shape: 'oval', len: 0.8, wid: 0.45, compound: 'bipinnate', note: 'FEATHERY TWICE-PINNATE LEAF, PAIRED SPINES' },
   form: { type: 'tree', height: 1.15, trunk: 0.4, branches: 9, nodes: 4, spread: 0.42, stemW: 0.06, leafSize: 1.4, arrange: 'alternate', flower: { type: 'head', size: 1.3, color: 3 }, fruit: { type: 'pod', size: 1.3, hang: true, color: 2 } },

@@ -10,6 +10,11 @@ EA.addSpecies('koto', {
     ["LEAVES", "The leaves serve as temporary thatch and for wrapping food."],
     ["TIMBER", "The wood is used for veneer and plywood."],
   ],
+  treats: ['STOMACH UPSET', 'URINARY & KIDNEY'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'URINARY & KIDNEY'], part: 'LEAF', method: 'DECOCTION', note: 'In Nigeria a leaf brew is drunk for stomach, bladder and urinary problems.' },
+  ],
+  properties: ['DIGESTIVE', 'DIURETIC'],
   history: "It is rated Vulnerable and threatened by habitat loss.",
   leaf: { shape: 'heart', len: 1, wid: 0.6, note: 'BROAD SIMPLE LEAF' },
   form: { type: 'tree', height: 1.3, trunk: 0.6, branches: 8, nodes: 5, spread: 0.3, stemW: 0.08, leafSize: 1.3, arrange: 'alternate', droop: 0.15, flower: { type: 'cluster', size: 0.6, color: 2 }, fruit: { type: 'pod', size: 1.0, color: 1 } },

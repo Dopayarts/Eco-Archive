@@ -10,6 +10,11 @@ EA.addSpecies('white-mangrove', {
     ["DYE", "Bark is rich in tannin and gives a reddish dye."],
     ["BEES", "Flowers are good nectar for honey bees."],
   ],
+  treats: ['PILES'],
+  preparation: [
+    { for: ['PILES'], part: '', method: '', note: 'Used for boats, wharves, piles and firewood, and to smoke fish.' },
+  ],
+  properties: [],
   history: "In Nigeria white mangrove dominates on the less acid, calcium-rich mud, often beside spreading nipa palm, and suffers from oil pollution.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, note: 'LEATHERY LEAF, POWDERY WHITE UNDERSIDE, SALT CRYSTALS' },
   form: { type: 'tree', height: 1.25, trunk: 0.35, branches: 11, nodes: 5, spread: 0.36, stemW: 0.07, leafSize: 2.1, arrange: 'opposite', flower: { type: 'cluster', size: 1.0, color: 3 }, fruit: { type: 'big', size: 0.6, color: 2 } },

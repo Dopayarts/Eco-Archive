@@ -10,6 +10,11 @@ EA.addSpecies('livingstone-potato', {
     ["FOOD", "Tubers are boiled or roasted like potatoes; stems sweeten gruel and leaves go into sauces."],
     ["MEDICINE", "Used in traditional remedies for stomach ache and worms."],
   ],
+  treats: ['STOMACH UPSET', 'WORMS'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'WORMS'], part: '', method: '', note: 'Used in traditional remedies for stomach ache and worms.' },
+  ],
+  properties: ['DIGESTIVE', 'ANTHELMINTIC (EXPELS WORMS)'],
   history: "Rizga was first cultivated in Hausaland. It has declined as cassava spread across Africa. Note: older lists swap its English name with the Hausa potato.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, serr: 0.15, note: 'FLESHY OVAL LEAF, TOOTHED, OPPOSITE' },
   form: { type: 'herb', height: 0.85, stems: 2, nodes: 6, branches: 3, arrange: 'opposite', leafSize: 0.95, droop: 0.3, flower: { type: 'spike', size: 0.8, color: 3 } },

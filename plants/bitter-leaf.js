@@ -12,6 +12,12 @@ EA.addSpecies('bitter-leaf', {
     ['ANIMALS', 'Wild chimpanzees with parasites have been seen chewing its pith, an early clue in the study of animal self-medication.'],
     ['CAUTION', 'Large amounts may lower blood sugar too far in people on diabetes medicine.'],
   ],
+  treats: ['FEVER', 'STOMACH UPSET', 'DIABETES'],
+  preparation: [
+    { for: ['FEVER', 'STOMACH UPSET', 'DIABETES'], part: 'LEAF', method: 'INFUSION', note: 'Leaf juice and infusions are widely taken for fever, stomach complaints and to manage blood sugar.' },
+    { for: ['DIABETES'], part: '', method: 'LAB STUDY', note: 'Some animal studies support blood-sugar effects' },
+  ],
+  properties: ['FEVER-REDUCING', 'DIGESTIVE', 'BLOOD-SUGAR LOWERING'],
   history: 'Bitter leaf is one of West Africa\'s defining soup vegetables and has been grown at homesteads for generations. Its use by sick chimpanzees in Tanzania, reported in the late 1980s, brought it worldwide scientific attention.',
   leaf: { shape: 'lance', len: 1, wid: 0.42, serr: 0.08, note: 'SIMPLE ELLIPTIC LEAF, FINELY TOOTHED, DARK GREEN' },
   form: { type: 'shrub', height: 1.25, branches: 6, nodes: 7, trunk: 0.3, spread: 0.32, arrange: 'alternate', leafSize: 1.1, flower: { type: 'cluster', size: 1, color: 3 } },

@@ -10,6 +10,11 @@ EA.addSpecies('umbrella-tree', {
     ["MEDICINE", "Bark is used in remedies for chest ailments and coughs."],
     ["FARMING", "Shades coffee and enriches soil with its leaf litter."],
   ],
+  treats: ['COUGH & COLDS'],
+  preparation: [
+    { for: ['COUGH & COLDS'], part: 'BARK', method: '', note: 'Bark is used in remedies for chest ailments and coughs.' },
+  ],
+  properties: ['COUGH-EASING'],
   history: "The umbrella tree is the first tree to fill a gap in the rainforest, shading the ground so slower forest trees can grow back beneath it.",
   leaf: { shape: 'lance', len: 1, wid: 0.22, compound: 'palmate', leaflets: 13, note: 'HUGE HAND-LIKE LEAF, 12-15 NARROW SEGMENTS, GREY BELOW' },
   form: { type: 'tree', height: 1.45, trunk: 0.65, branches: 8, nodes: 3, spread: 0.36, stemW: 0.07, leafSize: 2.2, arrange: 'alternate', droop: 0.2, flower: { type: 'cluster', size: 0.9, color: 2 }, fruit: { type: 'big', size: 0.9, color: 2 } },

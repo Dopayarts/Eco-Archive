@@ -11,6 +11,11 @@ EA.addSpecies('bush-apple', {
     ["TOOLS", "The hard yet flexible wood makes tool handles."],
     ["RESEARCH", "Leaf extracts have been studied against malaria parasites and for effects on blood pressure enzymes."],
   ],
+  treats: ['MALARIA', 'HIGH BLOOD PRESSURE'],
+  preparation: [
+    { for: ['MALARIA', 'HIGH BLOOD PRESSURE'], part: 'LEAF', method: '', note: 'Leaf extracts have been studied against malaria parasites and for effects on blood pressure enzymes.' },
+  ],
+  properties: ['ANTIMALARIAL', 'BLOOD-PRESSURE LOWERING'],
   history: "It was first described as a Gardenia and later moved to Heinsia. In Nigeria it is counted among the neglected leafy vegetables.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'SIMPLE LEAF IN PAIRS' },
   form: { type: 'shrub', height: 0.8, branches: 6, nodes: 5, trunk: 0.2, spread: 0.4, arrange: 'opposite', leafSize: 1.1, droop: 0.3, flower: { type: 'single', size: 0.9, color: 3 }, fruit: { type: 'berry', size: 0.8, color: 2 } },

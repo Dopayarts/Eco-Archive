@@ -10,6 +10,12 @@ EA.addSpecies('pignut', {
     ["MEDICINE", "Leaf juice is put on boils and used for headache; leaves are used for malaria."],
     ["DRINK", "In Mexico the seeds are soaked or roasted to make a drink."],
   ],
+  treats: ['SKIN PROBLEMS', 'HEADACHE', 'MALARIA'],
+  preparation: [
+    { for: ['SKIN PROBLEMS', 'HEADACHE'], part: 'LEAF', method: 'DECOCTION', note: 'Leaf juice is put on boils and used for headache' },
+    { for: ['MALARIA'], part: 'LEAF', method: '', note: 'leaves are used for malaria.' },
+  ],
+  properties: ['SKIN-HEALING', 'PAIN-RELIEVING', 'ANTIMALARIAL'],
   history: "In Nigeria it is also called bush tea, and its essential oil has been studied.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, serr: 0.25, note: 'TOOTHED MINTY LEAF' },
   form: { type: 'herb', height: 0.85, stems: 4, nodes: 7, branches: 4, arrange: 'opposite', leafSize: 1.1, droop: 0.2, flower: { type: 'cluster', size: 0.7, color: 2 } },

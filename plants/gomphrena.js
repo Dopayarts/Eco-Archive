@@ -9,6 +9,12 @@ EA.addSpecies('gomphrena', {
     ["MEDICINE", "In Nigeria the whole plant treats skin diseases and a leaf paste is used for malaria; an Awka study found it active against bacteria."],
     ["CAUTION", "It is used to cause abortion, and horses that eat it lose their coordination."],
   ],
+  treats: ['MALARIA', 'SKIN PROBLEMS', 'INFECTIONS'],
+  preparation: [
+    { for: ['MALARIA', 'SKIN PROBLEMS'], part: 'LEAF / WHOLE PLANT', method: 'POULTICE', note: 'In Nigeria the whole plant treats skin diseases and a leaf paste is used for malaria' },
+    { for: ['INFECTIONS'], part: '', method: 'LAB STUDY', note: 'an Awka study found it active against bacteria.' },
+  ],
+  properties: ['ANTIMALARIAL', 'SKIN-HEALING', 'ANTIMICROBIAL'],
   history: "Ants carry off its seeds. It flowers soon after sprouting.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'HAIRY, OPPOSITE' },
   form: { type: 'herb', height: 0.35, branches: 6, nodes: 5, arrange: 'opposite', leafSize: 0.6, droop: 0.25, flower: { type: 'head', size: 0.5, color: 3 }, fruit: { type: 'berry', size: 0.2, color: 1 } },

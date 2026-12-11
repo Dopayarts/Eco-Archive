@@ -11,6 +11,12 @@ EA.addSpecies('stool-wood', {
     ["WOOD", "Light wood for stools, carvings and Yoruba drum sound boxes."],
     ["CAUTION", "The latex harms the eyes and can cause blindness."],
   ],
+  treats: ['MALARIA', 'FEVER', 'WOUNDS'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER'], part: 'BARK', method: 'INFUSION', note: 'Bark tea is a well-known fever and malaria remedy' },
+    { for: ['WOUNDS'], part: 'BARK', method: '', note: 'in Nigeria the bark is used on sores.' },
+  ],
+  properties: ['ANTIMALARIAL', 'FEVER-REDUCING', 'WOUND-HEALING'],
   history: "Its light wood is carved into the Asante stools of Ghana.",
   leaf: { shape: 'paddle', len: 1, wid: 0.38, note: 'LEAVES IN WHORLS OF 4-8, BROAD AT THE TIP' },
   form: { type: 'tree', height: 1.5, trunk: 0.6, branches: 8, nodes: 4, spread: 0.36, stemW: 0.09, leafSize: 1.9, arrange: 'whorl', flower: { type: 'cluster', size: 0.9, color: 3 }, fruit: { type: 'pod', size: 1.6, hang: true, color: 2 } },

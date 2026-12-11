@@ -11,6 +11,12 @@ EA.addSpecies('tick-weed', {
     ["FARM", "Its crushed leaves have been tested against cowpea weevils."],
     ["CAUTION", "It is considered an invasive weed."],
   ],
+  treats: ['ULCERS', 'WORMS', 'WOUNDS'],
+  preparation: [
+    { for: ['ULCERS', 'WOUNDS'], part: 'LEAF', method: 'POULTICE', note: 'Its leaves are put on wounds and ulcers, and the seeds are used to expel worms.' },
+    { for: ['WORMS'], part: 'SEED', method: '', note: 'Its leaves are put on wounds and ulcers, and the seeds are used to expel worms.' },
+  ],
+  properties: ['ULCER-HEALING', 'ANTHELMINTIC (EXPELS WORMS)', 'WOUND-HEALING'],
   history: "Also called Asian spiderflower. Leaves collected in Damaturu, Yobe State, were studied for their antioxidant and antibacterial activity.",
   leaf: { shape: 'oval', len: 0.7, wid: 0.35, compound: 'palmate', leaflets: 5, note: 'STICKY HAIRS' },
   form: { type: 'herb', height: 0.6, branches: 6, nodes: 6, arrange: 'alternate', leafSize: 0.6, droop: 0.2, flower: { type: 'spike', size: 0.5, color: 'yellow' }, fruit: { type: 'pod', size: 0.6, color: 2 } },

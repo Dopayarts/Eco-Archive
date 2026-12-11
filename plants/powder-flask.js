@@ -11,6 +11,11 @@ EA.addSpecies('powder-flask', {
     ["MEDICINE", "It is used for stomach disorders, skin diseases and arthritis."],
     ["FARM", "It is used as a rootstock for the bael fruit."],
   ],
+  treats: ['STOMACH UPSET', 'SKIN PROBLEMS', 'RHEUMATISM & ARTHRITIS'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'SKIN PROBLEMS', 'RHEUMATISM & ARTHRITIS'], part: '', method: '', note: 'It is used for stomach disorders, skin diseases and arthritis.' },
+  ],
+  properties: ['DIGESTIVE', 'SKIN-HEALING', 'ANTI-INFLAMMATORY'],
   history: "Also called Nigerian powder-flask; in French, citron de l’éléphant. It flowers in June and July and fruits from August to December.",
   leaf: { shape: 'oval', len: 0.8, wid: 0.45 },
   form: { type: 'tree', height: 1.0, trunk: 0.4, branches: 8, nodes: 5, spread: 0.55, stemW: 0.08, leafSize: 0.8, arrange: 'alternate', droop: 0.25, flower: { type: 'cluster', size: 0.35, color: 'white' }, fruit: { type: 'big', size: 0.8, color: 2 } },

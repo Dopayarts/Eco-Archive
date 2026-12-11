@@ -9,6 +9,11 @@ EA.addSpecies('blue-snakeweed', {
     ["MEDICINE", "In southern Nigeria it is widely accepted as a malaria remedy; leaves are sold at Uyo market."],
     ["TEA", "Its leaves are brewed as a tea, so it is also called Brazilian tea."],
   ],
+  treats: ['MALARIA'],
+  preparation: [
+    { for: ['MALARIA'], part: '', method: '', note: 'In southern Nigeria it is widely accepted as a malaria remedy' },
+  ],
+  properties: ['ANTIMALARIAL'],
   history: "It is named after Cayenne in French Guiana. Other names include bluetop, rattail and false vervain.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'ROUGH TOOTHED LEAF' },
   form: { type: 'shrub', height: 0.7, branches: 5, nodes: 6, trunk: 0.2, spread: 0.35, arrange: 'opposite', leafSize: 0.8, droop: 0.15, flower: { type: 'spike', size: 1.1, color: 2 }, fruit: { type: 'berry', size: 0.3, color: 1 } },

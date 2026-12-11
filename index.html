@@ -12,8 +12,9 @@
 <div id="app">
   <main id="stage"><canvas id="garden" width="240" height="160" aria-label="Eco-Archive garden. Click a plant to inspect it."></canvas>
     <div id="plots" role="group" aria-label="Plots">
-      <button data-plot="-1" title="Previous plot">[&lt;]</button><span id="plot">PLOT 1/1</span><button data-plot="1" title="Next plot">[&gt;]</button>
+      <button data-plot="-1" title="Previous plot">[&lt;]</button><span id="plot">PLOT 1/1</span><button data-plot="1" title="Next plot">[&gt;]</button><button id="browse-btn" type="button" title="Browse plants by use: treatment, cooking, dyeing and more">[BROWSE USES]</button>
     </div>
+    <section id="browse" hidden aria-label="Browse plants"></section>
     <div id="scenes" role="group" aria-label="Preview a season">
       <button data-scene="rainy" title="See the last rainy season for 5 seconds">[LAST RAINY]</button>
       <button data-scene="dry" title="See the last dry season for 5 seconds">[LAST DRY]</button>
@@ -33,15 +34,16 @@
       </div>
     </div>
     <nav id="tabs" hidden>
-      <button data-tab="info">[INFO]</button><button data-tab="uses">[USES]</button><button data-tab="history">[HISTORY]</button><button data-tab="cycle">[CYCLE]</button>
+      <button data-tab="info">[INFO]</button><button data-tab="uses">[USES]</button><button data-tab="remedy" hidden title="Illnesses it is used for, preparation and properties">[REMEDY]</button><button data-tab="history">[HISTORY]</button><button data-tab="cycle">[CYCLE]</button>
     </nav>
     <div id="out" aria-live="polite"></div>
-    <form id="cmd" autocomplete="off"><label for="in">&gt;</label><input id="in" spellcheck="false" placeholder="type help or search a plant"><button type="button" id="find" onclick="const i=document.getElementById('in');i.value='search ';i.focus()" title="Search plants by name, use or illness">[SEARCH]</button><button type="button" id="scan" onclick="EA.panel.run('scan')" title="Name a plant from a photo, offline">[SCAN]</button></form>
+    <form id="cmd" autocomplete="off"><label for="in">&gt;</label><input id="in" spellcheck="false" placeholder="type help, a plant, or an illness"><button type="button" id="find" onclick="const i=document.getElementById('in');i.value='search ';i.focus()" title="Search plants by name, use or illness">[SEARCH]</button><button type="button" id="scan" onclick="EA.panel.run('scan')" title="Name a plant from a photo, offline">[SCAN]</button></form>
   </aside>
 </div>
 <div id="admin" hidden role="dialog" aria-label="Eco-Archive admin"></div>
 <script src="js/core.js"></script>
 <script src="js/species.js"></script>
+<script src="js/remedies.js"></script>
 <script src="vendor/three.min.js"></script>
 <script src="vendor/GLTFLoader.js"></script>
 <script src="js/archive.js"></script>
@@ -53,6 +55,7 @@
 <script src="js/birds.js"></script>
 <script src="js/panel.js"></script>
 <script src="js/identify.js"></script>
+<script src="js/browse.js"></script>
 <script src="js/admin.js"></script>
 <script src="js/main.js"></script>
 <script src="js/access.js"></script>

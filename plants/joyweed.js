@@ -10,6 +10,12 @@ EA.addSpecies('joyweed', {
     ["MEDICINE", "In Nigeria the pounded plant is used for headache and dizziness; leaf sap is sniffed for nerve pain."],
     ["CAUTION", "It contains oxalates, so cook it before eating much."],
   ],
+  treats: ['HEADACHE', 'PAIN'],
+  preparation: [
+    { for: ['HEADACHE'], part: '', method: 'POULTICE', note: 'In Nigeria the pounded plant is used for headache and dizziness' },
+    { for: ['PAIN'], part: 'LEAF / SAP', method: 'SAP', note: 'leaf sap is sniffed for nerve pain.' },
+  ],
+  properties: ['PAIN-RELIEVING'],
   history: "Also called sessile joyweed, dwarf copperleaf and Brazilian spinach. It flowers and fruits all year.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, note: 'OPPOSITE LEAF' },
   form: { type: 'herb', height: 0.4, branches: 5, nodes: 6, arrange: 'opposite', leafSize: 0.7, droop: 0.2, flower: { type: 'head', size: 0.3, color: 3 }, fruit: { type: 'berry', size: 0.2, color: 1 } },

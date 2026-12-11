@@ -11,6 +11,11 @@ EA.addSpecies('giyayya', {
     ["FAMINE FOOD", "In Kano State it is recorded as a famine food."],
     ["CRAFT", "The wood makes writing boards, prayer slates and tools; branches are woven into baskets."],
   ],
+  treats: ['MALARIA', 'FEVER', 'DYSENTERY'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER', 'DYSENTERY'], part: 'LEAF / BARK', method: '', note: 'Leaves and bark are used against fever and malaria, and for dysentery.' },
+  ],
+  properties: ['ANTIMALARIAL', 'FEVER-REDUCING', 'ANTI-DIARRHOEAL'],
   history: "It is valued far more as a medicine than for its wood; it is also used for epilepsy.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'LEAVES IN OPPOSITE PAIRS' },
   form: { type: 'tree', height: 1.0, trunk: 0.35, branches: 8, nodes: 5, spread: 0.35, stemW: 0.07, leafSize: 1.0, arrange: 'opposite', droop: 0.15, flower: { type: 'head', size: 0.7, color: 3 }, fruit: { type: 'berry', size: 0.6, color: 1 } },

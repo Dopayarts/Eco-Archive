@@ -11,6 +11,11 @@ EA.addSpecies('achi', {
     ["WOOD", "Used locally for building, furniture and flooring."],
     ["MEDICINE", "Igbo people use the plant against worms."],
   ],
+  treats: ['WORMS'],
+  preparation: [
+    { for: ['WORMS'], part: '', method: '', note: 'Igbo people use the plant against worms.' },
+  ],
+  properties: ['ANTHELMINTIC (EXPELS WORMS)'],
   history: "Achi is found almost only in Nigeria and western Cameroon, mostly along forest rivers. Its seeds are sold for soup.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, compound: 'pinnate', leaflets: 10, note: 'PINNATE LEAF, LOPSIDED LEATHERY LEAFLETS' },
   form: { type: 'tree', height: 1.45, trunk: 0.45, branches: 10, nodes: 5, spread: 0.42, stemW: 0.08, leafSize: 1.9, arrange: 'alternate', flower: { type: 'cluster', size: 0.9, color: 3 }, fruit: { type: 'pod', size: 1.2, color: 2 } },

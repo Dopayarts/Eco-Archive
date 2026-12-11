@@ -10,6 +10,11 @@ EA.addSpecies('meni-oil-tree', {
     ["BEES", "The scented flowers are a honey source in Nigeria."],
     ["WOOD", "Hard wood for building, tools and charcoal."],
   ],
+  treats: ['SKIN PROBLEMS'],
+  preparation: [
+    { for: ['SKIN PROBLEMS'], part: 'SEED', method: 'JUICE', note: 'The seeds are pressed for meni oil, used for cooking, soap and skin care.' },
+  ],
+  properties: ['SKIN-HEALING'],
   history: "Meni oil tree is the savanna cousin of ekki, the rainforest ironwood. Its red new leaves make it easy to spot.",
   leaf: { shape: 'lance', len: 1, wid: 0.26, note: 'LONG NARROW LEAF, BUNCHED AT TWIG TIPS' },
   form: { type: 'tree', height: 1.25, trunk: 0.45, branches: 11, nodes: 5, spread: 0.32, stemW: 0.06, leafSize: 2.4, arrange: 'alternate', flower: { type: 'cluster', size: 1.1, color: 3 }, fruit: { type: 'big', size: 0.7, color: 2 } },

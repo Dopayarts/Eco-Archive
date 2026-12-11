@@ -11,6 +11,11 @@ EA.addSpecies('petersianthus', {
     ["TIMBER", "It is cut for wood."],
     ["CAUTION", "Strong bark extracts act on the heart and womb and may interfere with pregnancy."],
   ],
+  treats: ['MALARIA', 'FEVER', 'SKIN PROBLEMS', 'PAIN', 'INFECTIONS'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER', 'SKIN PROBLEMS', 'PAIN', 'INFECTIONS'], part: 'BARK', method: '', note: 'In southeastern Nigeria the bark is used for pain, malaria fever and skin infections.' },
+  ],
+  properties: ['ANTIMALARIAL', 'FEVER-REDUCING', 'SKIN-HEALING', 'PAIN-RELIEVING', 'ANTIMICROBIAL'],
   history: "Its bark killed the Loa loa eye worm in lab tests.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'SIMPLE LEAF' },
   form: { type: 'tree', height: 1.6, trunk: 0.6, branches: 8, nodes: 5, spread: 0.22, stemW: 0.1, leafSize: 1.1, arrange: 'alternate', droop: 0.15, flower: { type: 'cluster', size: 0.4, color: 3 }, fruit: { type: 'big', size: 0.9, color: 1 } },

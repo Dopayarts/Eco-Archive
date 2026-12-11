@@ -11,6 +11,11 @@ EA.addSpecies('ebolo', {
     ['TRADITIONAL', 'Used in folk remedies for indigestion and wounds; evidence is weak.'],
     ['CAUTION', 'Contains pyrrolizidine alkaloids, which can harm the liver when eaten often and in quantity.'],
   ],
+  treats: ['STOMACH UPSET', 'WOUNDS'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'WOUNDS'], part: '', method: '', note: 'Used in folk remedies for indigestion and wounds' },
+  ],
+  properties: ['DIGESTIVE', 'WOUND-HEALING'],
   history: 'Ebolo is a pioneer plant: it appears in burnt or cleared land and abandoned farms. Long eaten as a gathered green in south-western Nigeria, it has now spread as a weed across tropical Asia and the Pacific.',
   leaf: { shape: 'oval', len: 1, wid: 0.4, serr: 0.25, note: 'SIMPLE ELLIPTIC LEAF, COARSELY TOOTHED, SOMETIMES LOBED' },
   form: { type: 'herb', height: 0.85, stems: 1, nodes: 7, branches: 2, arrange: 'alternate', leafSize: 1.15, flower: { type: 'head', size: 0.9, color: 2 } },

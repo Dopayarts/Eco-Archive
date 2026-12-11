@@ -12,6 +12,11 @@ EA.addSpecies('trichilia-emetica', {
     ["MEDICINE", "The bark is used as an emetic or enema."],
     ["CAUTION", "The seed coat is extremely poisonous, and the fruit causes vomiting."],
   ],
+  treats: ['CONSTIPATION'],
+  preparation: [
+    { for: ['CONSTIPATION'], part: 'BARK', method: '', note: 'The bark is used as an emetic or enema.' },
+  ],
+  properties: ['EMETIC (CAUSES VOMITING)', 'LAXATIVE'],
   history: "Its name emetica points to its emetic fruit.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'pinnate', leaflets: 9, note: 'GLOSSY, HAIRY BELOW' },
   form: { type: 'tree', height: 1.3, trunk: 0.45, branches: 9, nodes: 5, spread: 0.55, stemW: 0.09, leafSize: 1.0, arrange: 'alternate', droop: 0.3, flower: { type: 'cluster', size: 0.4, color: 'white' }, fruit: { type: 'pod', size: 0.5, color: 3 } },

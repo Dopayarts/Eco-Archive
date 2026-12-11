@@ -10,6 +10,11 @@ EA.addSpecies('lagos-mahogany', {
     ["SHADE", "In Nigeria it is planted to shade cocoa."],
     ["MEDICINE", "The bark, rich in tannin, is used for cough and fever."],
   ],
+  treats: ['FEVER', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['FEVER', 'COUGH & COLDS'], part: 'BARK', method: '', note: 'The bark, rich in tannin, is used for cough and fever.' },
+  ],
+  properties: ['FEVER-REDUCING', 'COUGH-EASING'],
   history: "Also called red mahogany and Nigerian mahogany. The first plantation was set up in Ivory Coast in 1927. It is rated Vulnerable.",
   leaf: { shape: 'oval', len: 1, wid: 0.4, compound: 'pinnate', leaflets: 6, note: 'PINNATE LEAF, 4-7 PAIRS' },
   form: { type: 'tree', height: 1.5, trunk: 0.6, branches: 9, nodes: 5, spread: 0.3, stemW: 0.09, leafSize: 1.1, arrange: 'alternate', droop: 0.15, flower: { type: 'cluster', size: 0.6, color: 3 }, fruit: { type: 'big', size: 0.8, color: 1 } },

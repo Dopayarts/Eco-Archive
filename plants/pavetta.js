@@ -10,6 +10,11 @@ EA.addSpecies('pavetta', {
     ["FODDER", "It is used as fodder and bee forage."],
     ["FOOD", "In Kenya the leaves are eaten."],
   ],
+  treats: ['STOMACH UPSET', 'INFECTIONS'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'INFECTIONS'], part: 'LEAF', method: '', note: 'In Nigeria the leaves are used for respiratory infections and stomach disorders.' },
+  ],
+  properties: ['DIGESTIVE', 'ANTIMICROBIAL'],
   history: "Also known by the synonym Pavetta barteri. It flowers on bare branches.",
   leaf: { shape: 'lance', len: 1.2, wid: 0.35, note: 'LEATHERY' },
   form: { type: 'shrub', height: 1.2, branches: 5, nodes: 4, trunk: 0.35, spread: 0.3, arrange: 'whorl', leafSize: 1.2, flower: { type: 'cluster', size: 1, color: 'white' }, fruit: { type: 'berry', size: 0.6, color: 3 } },

@@ -9,6 +9,11 @@ EA.addSpecies('nodeweed', {
     ["WOUNDS", "In Nigeria it is best known for treating rotting wounds."],
     ["WEED", "A common weed of farms and roadsides."],
   ],
+  treats: ['WOUNDS'],
+  preparation: [
+    { for: ['WOUNDS'], part: '', method: '', note: 'In Nigeria it is best known for treating rotting wounds.' },
+  ],
+  properties: ['WOUND-HEALING'],
   history: "Also called Cinderella weed. It has spread from the Americas to Asia, Australia and Africa.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'HAIRY LEAF, UP TO 9 CM' },
   form: { type: 'herb', height: 0.45, branches: 4, nodes: 6, arrange: 'opposite', leafSize: 1.1, droop: 0.15, flower: { type: 'head', size: 0.5, color: 3 }, fruit: { type: 'berry', size: 0.3, color: 3 } },

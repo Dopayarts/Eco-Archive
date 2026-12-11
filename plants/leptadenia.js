@@ -11,6 +11,11 @@ EA.addSpecies('leptadenia', {
     ["FODDER", "Important feed for camels, goats and cattle."],
     ["MEDICINE", "The latex is put on wounds."],
   ],
+  treats: ['WOUNDS'],
+  preparation: [
+    { for: ['WOUNDS'], part: 'SAP', method: 'POULTICE', note: 'The latex is put on wounds.' },
+  ],
+  properties: ['WOUND-HEALING'],
   history: "Leptadenia is a famine food of the Sahel that is also eaten in normal times.",
   leaf: { shape: 'heart', len: 1, wid: 0.6, note: 'OVATE LEAF, HEART-SHAPED BASE' },
   form: { type: 'vine', height: 1.05, nodes: 12, leafSize: 1.5, droop: 0.35, flower: { type: 'umbel', size: 1.1, color: 3 }, fruit: { type: 'pod', size: 1.0, hang: true, color: 1 } },

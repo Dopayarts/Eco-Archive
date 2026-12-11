@@ -11,6 +11,11 @@ EA.addSpecies('sea-purslane', {
     ["MEDICINE", "In Senegal it is used to stop bleeding and as an antidote for venomous fish stings."],
     ["FARM", "Sheep and goats graze it, and it holds dunes against erosion."],
   ],
+  treats: ['SNAKEBITE & STINGS', 'BLEEDING'],
+  preparation: [
+    { for: ['SNAKEBITE & STINGS', 'BLEEDING'], part: '', method: '', note: 'In Senegal it is used to stop bleeding and as an antidote for venomous fish stings.' },
+  ],
+  properties: ['ANTIDOTE', 'STOPS BLEEDING'],
   history: "Also called seaside purslane. It flowers and fruits all year round.",
   leaf: { shape: 'lance', len: 0.8, wid: 0.2, note: 'FLESHY' },
   form: { type: 'herb', height: 0.35, branches: 6, nodes: 7, arrange: 'opposite', leafSize: 0.6, droop: 0.6, flower: { type: 'single', size: 0.5, color: 3 }, fruit: { type: 'pod', size: 0.3, color: 2 } },

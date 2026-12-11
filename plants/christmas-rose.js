@@ -9,6 +9,12 @@ EA.addSpecies('christmas-rose', {
     ["MEDICINE", "Used for ulcers, worms, infections and sleeping sickness; an Enugu study found its leaves active against trypanosomes."],
     ["CAUTION", "It contains cardiac glycosides and saponins; high doses made mice weak for a while."],
   ],
+  treats: ['ULCERS', 'WORMS', 'INFECTIONS', 'SLEEPING SICKNESS'],
+  preparation: [
+    { for: ['ULCERS', 'WORMS', 'INFECTIONS', 'SLEEPING SICKNESS'], part: '', method: '', note: 'Used for ulcers, worms, infections and sleeping sickness' },
+    { for: ['SLEEPING SICKNESS'], part: 'LEAF', method: 'LAB STUDY', note: 'an Enugu study found its leaves active against trypanosomes.' },
+  ],
+  properties: ['ULCER-HEALING', 'ANTHELMINTIC (EXPELS WORMS)', 'ANTIMICROBIAL', 'ANTIPARASITIC'],
   history: "Called Christmas rose in southern Nigeria.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'SIMPLE LEAF' },
   form: { type: 'shrub', height: 1.0, branches: 7, nodes: 6, arrange: 'opposite', leafSize: 0.7, droop: 0.35, flower: { type: 'cluster', size: 0.8, color: 1 }, fruit: { type: 'pod', size: 0.4, color: 2 } },

@@ -10,6 +10,11 @@ EA.addSpecies('mimosa', {
     ['TRADITIONAL', 'Used for sleep problems, wounds and stomach complaints; evidence is weak.'],
     ['FARMING', 'Fixes nitrogen, but is a thorny weed of pasture.'],
   ],
+  treats: ['STOMACH UPSET', 'WOUNDS', 'SLEEP & NERVES'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'WOUNDS', 'SLEEP & NERVES'], part: '', method: '', note: 'Used for sleep problems, wounds and stomach complaints' },
+  ],
+  properties: ['DIGESTIVE', 'WOUND-HEALING', 'CALMING'],
   history: 'From the Americas, touch-me-not now grows across the tropics. Children everywhere it grows play at making the leaves close.',
   leaf: { shape: 'oval', len: 1, wid: 0.3, compound: 'bipinnate', leaflets: 8, note: 'BIPINNATE LEAF, MANY TINY LEAFLETS THAT FOLD ON TOUCH' },
   form: { type: 'vine', trailing: true, stems: 5, leafSize: 1.2, flower: { type: 'head', size: 1, color: 3 } },

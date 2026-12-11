@@ -10,6 +10,11 @@ EA.addSpecies('true-indigo', {
     ["SOIL", "It fixes nitrogen and enriches the soil."],
     ["MEDICINE", "Traditionally used for bronchitis, ulcers and skin disorders."],
   ],
+  treats: ['ULCERS', 'SKIN PROBLEMS', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['ULCERS', 'SKIN PROBLEMS', 'COUGH & COLDS'], part: '', method: '', note: 'Traditionally used for bronchitis, ulcers and skin disorders.' },
+  ],
+  properties: ['ULCER-HEALING', 'SKIN-HEALING', 'COUGH-EASING'],
   history: "The Yoruba of Nigeria are known for their skill with indigo. Also called Indian indigo.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, compound: 'pinnate', note: 'PINNATE, 5-15 PAIRS' },
   form: { type: 'shrub', height: 0.8, branches: 6, nodes: 6, arrange: 'alternate', leafSize: 0.6, droop: 0.1, flower: { type: 'spike', size: 0.5, color: 2 }, fruit: { type: 'pod', size: 0.5, color: 1 } },

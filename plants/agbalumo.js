@@ -10,6 +10,11 @@ EA.addSpecies('agbalumo', {
     ["FOOD", "Eaten fresh in huge quantities in season; children chew the skin like gum."],
     ["TRADITIONAL", "Bark and leaves are used for fever and diabetes; evidence is limited."],
   ],
+  treats: ['FEVER', 'DIABETES'],
+  preparation: [
+    { for: ['FEVER', 'DIABETES'], part: 'LEAF / BARK', method: '', note: 'Bark and leaves are used for fever and diabetes' },
+  ],
+  properties: ['FEVER-REDUCING', 'BLOOD-SUGAR LOWERING'],
   history: "Agbalumo season is one of the markers of the Nigerian dry season, when the fruit floods markets and social media. Most fruit still comes from forest and farm trees, not orchards.",
   leaf: { shape: 'oval', len: 1, wid: 0.4, note: 'SIMPLE OBLONG LEAF, GLOSSY ABOVE, SILVERY-BROWN BELOW' },
   form: { type: 'tree', height: 1.45, trunk: 0.5, branches: 6, nodes: 4, spread: 0.26, stemW: 0.05, leafSize: 1.8, arrange: 'alternate', flower: { type: 'cluster', size: 0.6, color: 3 }, fruit: { type: 'big', size: 0.8, hang: true, color: 2 } },

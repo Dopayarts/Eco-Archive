@@ -10,6 +10,11 @@ EA.addSpecies('tassel-flower', {
     ["FOOD", "In Tanzania the leaves are chopped and cooked."],
     ["CAUTION", "A leaf extract had antifertility effects in mice, and toxic pyrrolizidine alkaloids occur in related Emilia species."],
   ],
+  treats: ['WOUNDS', 'INFLAMMATION & SWELLING', 'EYE PROBLEMS'],
+  preparation: [
+    { for: ['WOUNDS', 'INFLAMMATION & SWELLING', 'EYE PROBLEMS'], part: '', method: '', note: 'in Tanzania for eye inflammation and sores.' },
+  ],
+  properties: ['WOUND-HEALING', 'ANTI-INFLAMMATORY'],
   history: "Also called Cupid's paintbrush and red thistle. It grows on roadsides and fallow land and is often confused with other Emilia species.",
   leaf: { shape: 'paddle', len: 1, wid: 0.4, note: 'SPOON-SHAPED' },
   form: { type: 'herb', height: 0.8, branches: 4, nodes: 5, arrange: 'alternate', leafSize: 0.8, droop: 0.15, flower: { type: 'head', size: 0.6, color: 3 } },

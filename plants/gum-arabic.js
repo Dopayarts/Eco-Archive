@@ -11,6 +11,11 @@ EA.addSpecies('gum-arabic', {
     ['ENVIRONMENT', 'Planted to hold back the desert and enrich poor soil.'],
     ['ANIMALS', 'Leaves and pods are browsed by goats and camels.'],
   ],
+  treats: ['TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['TOOTHACHE & MOUTH'], part: 'SAP', method: 'SAP', note: 'Gum arabic is exported for soft drinks, sweets, medicines and printing' },
+  ],
+  properties: ['CLEANS TEETH AND MOUTH'],
   history: 'Gum from Sahel acacias has been traded for over 4,000 years; ancient Egyptians used it in paints and for mummies. Its name comes from Arab traders who shipped it to Europe.',
   leaf: { shape: 'round', len: 1, wid: 0.5, compound: 'bipinnate', leaflets: 5, note: 'SMALL BIPINNATE LEAF, TINY GREY-GREEN LEAFLETS' },
   form: { type: 'tree', height: 1.15, trunk: 0.4, branches: 6, nodes: 3, spread: 0.32, stemW: 0.04, leafSize: 1.0, arrange: 'alternate', flower: { type: 'spike', size: 1, color: 3 }, fruit: { type: 'pod', size: 1, hang: true, color: 2 } },

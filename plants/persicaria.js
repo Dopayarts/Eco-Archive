@@ -10,6 +10,12 @@ EA.addSpecies('persicaria', {
     ["FOOD", "Tender leaves are cooked as a vegetable, and livestock graze it in drought."],
     ["CAUTION", "The roots are said to be toxic, and the leaves are rich in saponins that kill snails."],
   ],
+  treats: ['WOUNDS', 'SKIN PROBLEMS', 'INFLAMMATION & SWELLING', 'RHEUMATISM & ARTHRITIS'],
+  preparation: [
+    { for: ['WOUNDS', 'SKIN PROBLEMS', 'INFLAMMATION & SWELLING'], part: 'LEAF', method: 'POULTICE', note: 'In Nigeria pounded leaves are put on swellings, sores and skin problems' },
+    { for: ['RHEUMATISM & ARTHRITIS'], part: '', method: 'POULTICE', note: 'with potash they are rubbed on rheumatic limbs.' },
+  ],
+  properties: ['WOUND-HEALING', 'SKIN-HEALING', 'ANTI-INFLAMMATORY'],
   history: "Also called silver snake root.",
   leaf: { shape: 'lance', len: 1, wid: 0.25, note: 'LANCE LEAF TO 30 CM' },
   form: { type: 'herb', height: 1.0, branches: 4, nodes: 7, arrange: 'alternate', leafSize: 1.0, droop: 0.2, flower: { type: 'spike', size: 0.6, color: 3 }, fruit: { type: 'berry', size: 0.2, color: 1 } },

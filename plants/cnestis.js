@@ -10,6 +10,12 @@ EA.addSpecies('cnestis', {
     ["MEDICINE", "In Nigeria the leaves are used as a laxative, and fruit extract is put on snakebites."],
     ["MOUTH CARE", "The fruit is chewed to clean the mouth; fruit extracts act against some bacteria in lab tests."],
   ],
+  treats: ['CONSTIPATION', 'SNAKEBITE & STINGS'],
+  preparation: [
+    { for: ['CONSTIPATION'], part: 'LEAF', method: '', note: 'In Nigeria the leaves are used as a laxative, and fruit extract is put on snakebites.' },
+    { for: ['SNAKEBITE & STINGS'], part: 'FRUIT', method: 'POULTICE', note: 'In Nigeria the leaves are used as a laxative, and fruit extract is put on snakebites.' },
+  ],
+  properties: ['LAXATIVE', 'ANTIDOTE'],
   history: "Cnestis is one of the plants in Aju Mbaise, a well-known Igbo herbal mixture from Imo State.",
   leaf: { shape: 'oval', len: 1, wid: 0.4, compound: 'pinnate', leaflets: 9, note: 'HAIRY LEAFLETS IN PAIRS' },
   form: { type: 'shrub', height: 0.85, trunk: 0.1, branches: 8, nodes: 6, spread: 0.34, stemW: 0.03, leafSize: 1.6, arrange: 'alternate', flower: { type: 'cluster', size: 0.7, color: 3 }, fruit: { type: 'berry', size: 0.9, color: 1 } },

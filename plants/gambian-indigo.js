@@ -10,6 +10,12 @@ EA.addSpecies('gambian-indigo', {
     ["MEDICINE", "In Nigeria the leaves are a poultice for ulcers, and leaves and bark treat scabies and ringworm."],
     ["FODDER", "Goats eat it."],
   ],
+  treats: ['ULCERS', 'WORMS', 'SKIN PROBLEMS'],
+  preparation: [
+    { for: ['ULCERS'], part: 'LEAF', method: 'POULTICE', note: 'In Nigeria the leaves are a poultice for ulcers, and leaves and bark treat scabies and ringworm.' },
+    { for: ['WORMS', 'SKIN PROBLEMS'], part: 'LEAF / BARK', method: '', note: 'In Nigeria the leaves are a poultice for ulcers, and leaves and bark treat scabies and ringworm.' },
+  ],
+  properties: ['ULCER-HEALING', 'ANTHELMINTIC (EXPELS WORMS)', 'SKIN-HEALING'],
   history: "Also known as Lonchocarpus laxiflorus. It flowers before or with its new leaves at the start of the rains.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'pinnate', note: '2-3 PAIRS' },
   form: { type: 'tree', height: 1.2, trunk: 0.5, branches: 8, nodes: 5, spread: 0.35, stemW: 0.08, leafSize: 1.1, arrange: 'alternate', droop: 0.2, flower: { type: 'plume', size: 1.0, color: 3 }, fruit: { type: 'pod', size: 0.8, color: 2 } },

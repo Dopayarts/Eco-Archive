@@ -11,6 +11,11 @@ EA.addSpecies('wild-mangosteen', {
     ["MEDICINE", "A root infusion is used for pain in pregnancy."],
     ["CAUTION", "Its sticky yellow sap is used as arrow poison."],
   ],
+  treats: ['PAIN', 'WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['PAIN', 'WOMEN\'S HEALTH'], part: 'ROOT', method: 'INFUSION', note: 'A root infusion is used for pain in pregnancy.' },
+  ],
+  properties: ['PAIN-RELIEVING'],
   history: "Also called wild mangosteen. In South Africa it is umPhimbi in isiZulu.",
   leaf: { shape: 'oval', len: 0.9, wid: 0.45, note: 'LEATHERY, IN THREES' },
   form: { type: 'tree', height: 0.9, trunk: 0.4, branches: 8, nodes: 5, spread: 0.4, stemW: 0.07, leafSize: 0.8, arrange: 'whorl', droop: 0.2, flower: { type: 'cluster', size: 0.3, color: 'white' }, fruit: { type: 'berry', size: 0.5, color: 'yellow' } },

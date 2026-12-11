@@ -11,6 +11,12 @@ EA.addSpecies('confetti-tree', {
     ["MALARIA", "In Sudan the root is used for malaria."],
     ["CAUTION", "It contains cardiac glycosides, and the stem bark extract is toxic at low doses in tests."],
   ],
+  treats: ['DIARRHOEA', 'PAIN', 'INFLAMMATION & SWELLING', 'MALARIA'],
+  preparation: [
+    { for: ['DIARRHOEA', 'PAIN', 'INFLAMMATION & SWELLING'], part: '', method: '', note: 'Among the Hausa it is a well-used remedy for pain, inflammation and diarrhoea.' },
+    { for: ['MALARIA'], part: 'ROOT', method: '', note: 'In Sudan the root is used for malaria.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'PAIN-RELIEVING', 'ANTI-INFLAMMATORY', 'ANTIMALARIAL'],
   history: "Also called thorny staff tree.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'GREY TOOTHED LEAF' },
   form: { type: 'shrub', height: 1.0, branches: 7, nodes: 5, arrange: 'alternate', leafSize: 0.7, droop: 0.1, flower: { type: 'cluster', size: 0.4, color: 3 }, fruit: { type: 'berry', size: 0.3, color: 2 } },

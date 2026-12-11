@@ -10,6 +10,11 @@ EA.addSpecies('desmodium', {
     ["FODDER", "Fed to cattle; in northern Nigeria it gave up to 10 t of dry fodder per hectare in 6 months."],
     ["CAUTION", "Its pods stick to animals and spread it, so it can become a weed."],
   ],
+  treats: ['PAIN'],
+  preparation: [
+    { for: ['PAIN'], part: '', method: '', note: 'In Lokoja, Kogi State, herbalists use it for pain.' },
+  ],
+  properties: ['PAIN-RELIEVING'],
   history: "Also called velvet-leaf desmodium. It flowers on and off over a long season.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'VELVETY SINGLE LEAF' },
   form: { type: 'shrub', height: 1.0, branches: 6, nodes: 6, arrange: 'alternate', leafSize: 0.8, droop: 0.2, flower: { type: 'spike', size: 0.6, color: 2 }, fruit: { type: 'pod', size: 0.4, color: 3 } },

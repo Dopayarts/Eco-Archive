@@ -12,6 +12,11 @@ EA.addSpecies('justicia-flava', {
     ["FOOD", "In Guinea the leaves are cooked in soups and stews."],
     ["CAUTION", "Large doses of leaf extract caused mild damage to organs in mice, and the leaves can cause vomiting."],
   ],
+  treats: ['FEVER', 'DIARRHOEA', 'DYSENTERY', 'WORMS'],
+  preparation: [
+    { for: ['FEVER', 'DIARRHOEA', 'DYSENTERY', 'WORMS'], part: '', method: '', note: 'Used for dysentery, fevers, diarrhoea in children and hookworm.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTI-DIARRHOEAL', 'ANTHELMINTIC (EXPELS WORMS)'],
   history: "Also called yellow justicia, after its yellow flowers.",
   leaf: { shape: 'lance', len: 1, wid: 0.4, note: 'OPPOSITE LEAF TO 8 CM' },
   form: { type: 'herb', height: 0.6, branches: 4, nodes: 6, arrange: 'opposite', leafSize: 0.8, droop: 0.15, flower: { type: 'spike', size: 0.8, color: 3 }, fruit: { type: 'pod', size: 0.3, color: 2 } },

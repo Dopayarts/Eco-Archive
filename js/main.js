@@ -18,6 +18,7 @@
   document.getElementById('plots').addEventListener('click', e => {
     const b = e.target.closest('button[data-plot]');
     if (b) { EA.garden.setPlot(EA.garden.plot + +b.dataset.plot); EA.panel.select(null); }
+    if (e.target.id === 'browse-btn') EA.browse.home();
   });
 
   function toCanvas(e) {
@@ -36,7 +37,7 @@
     EA.panel.select(p);
   });
   addEventListener('keydown', e => {
-    if (e.key === 'Escape') EA.panel.select(null);
+    if (e.key === 'Escape') { if (!EA.selected && EA.browse.open) EA.browse.back(); else EA.panel.select(null); }
     else if (document.activeElement !== document.getElementById('in') && !(document.activeElement && document.activeElement.tagName === 'BUTTON') && e.key.length === 1 && e.key !== ' ' && !e.metaKey && !e.ctrlKey) document.getElementById('in').focus();
   });
 

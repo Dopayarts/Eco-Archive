@@ -12,6 +12,11 @@ EA.addSpecies('green-amaranth', {
     ["FODDER", "Livestock eat it."],
     ["CAUTION", "Amaranths can build up nitrates in their leaves on rich soils."],
   ],
+  treats: ['EYE PROBLEMS'],
+  preparation: [
+    { for: ['EYE PROBLEMS'], part: '', method: 'INFUSION', note: 'In Nigeria a whole-plant infusion is used to purify the blood and for eye complaints.' },
+  ],
+  properties: [],
   history: "Also called slender amaranth and African spinach. Its seeds are eaten as snacks or porridge in some countries.",
   leaf: { shape: 'oval', len: 1, wid: 0.65, note: 'LONG STALK' },
   form: { type: 'herb', height: 0.7, branches: 7, nodes: 6, arrange: 'alternate', leafSize: 0.8, droop: 0.2, flower: { type: 'plume', size: 0.6, color: 1 } },

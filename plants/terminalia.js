@@ -10,6 +10,12 @@ EA.addSpecies('terminalia', {
     ["CHEWSTICK", "Roots make chewsticks, bows and walking sticks in Nigeria."],
     ["DYE", "Roots and leaves give a yellow dye."],
   ],
+  treats: ['WOUNDS', 'SKIN PROBLEMS', 'INFECTIONS', 'TOOTHACHE & MOUTH', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['WOUNDS', 'SKIN PROBLEMS', 'INFECTIONS', 'TOOTHACHE & MOUTH'], part: 'ROOT', method: '', note: 'Roots are used for wounds, skin infections and toothache' },
+    { for: ['COUGH & COLDS'], part: 'LEAF', method: 'CHEWED', note: 'leaves are chewed for cough.' },
+  ],
+  properties: ['WOUND-HEALING', 'SKIN-HEALING', 'ANTIMICROBIAL', 'CLEANS TEETH AND MOUTH', 'COUGH-EASING'],
   history: "This terminalia grows on sandy savanna soils. Its root bark has been studied in Zaria for its plant chemicals.",
   leaf: { shape: 'lance', len: 1, wid: 0.38, note: 'NARROW OVAL LEAF, VELVETY GREY BENEATH' },
   form: { type: 'tree', height: 1.1, trunk: 0.3, branches: 11, nodes: 6, spread: 0.36, stemW: 0.06, leafSize: 2.2, arrange: 'alternate', flower: { type: 'spike', size: 1.0, color: 2 }, fruit: { type: 'big', size: 0.6, color: 3 } },

@@ -10,6 +10,13 @@ EA.addSpecies('trichilia', {
     ["MEDICINE", "Bark is used for cough, worms, wounds and skin sores; in Ghana for pain, epilepsy and inflammation."],
     ["CAUTION", "Its sawdust can irritate the airways, and bark decoctions are said to cause abortion."],
   ],
+  treats: ['PILES', 'WORMS', 'WOUNDS', 'SKIN PROBLEMS', 'COUGH & COLDS', 'PAIN', 'INFLAMMATION & SWELLING', 'EPILEPSY & CONVULSIONS'],
+  preparation: [
+    { for: ['PILES'], part: 'STEM', method: '', note: 'Its wood is used for house piles, carving, furniture, firewood and charcoal.' },
+    { for: ['WORMS', 'WOUNDS', 'SKIN PROBLEMS', 'COUGH & COLDS'], part: 'BARK', method: '', note: 'Bark is used for cough, worms, wounds and skin sores' },
+    { for: ['PAIN', 'INFLAMMATION & SWELLING', 'EPILEPSY & CONVULSIONS'], part: '', method: '', note: 'in Ghana for pain, epilepsy and inflammation.' },
+  ],
+  properties: ['ANTHELMINTIC (EXPELS WORMS)', 'WOUND-HEALING', 'SKIN-HEALING', 'COUGH-EASING', 'PAIN-RELIEVING', 'ANTI-INFLAMMATORY', 'ANTICONVULSANT'],
   history: "The seed oil is sometimes used in cooking.",
   leaf: { shape: 'oval', len: 1, wid: 0.4, compound: 'pinnate', note: '3-7 PAIRS OF LEAFLETS' },
   form: { type: 'tree', height: 1.3, trunk: 0.5, branches: 8, nodes: 5, spread: 0.22, stemW: 0.08, leafSize: 1.1, arrange: 'alternate', droop: 0.15, flower: { type: 'cluster', size: 0.4, color: 3 }, fruit: { type: 'berry', size: 0.4, color: 1 } },

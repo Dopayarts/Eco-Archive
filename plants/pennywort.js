@@ -8,6 +8,11 @@ EA.addSpecies('pennywort', {
   uses: [
     ["MEDICINE", "In folk medicine it is used for skin diseases and toothache."],
   ],
+  treats: ['SKIN PROBLEMS', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['SKIN PROBLEMS', 'TOOTHACHE & MOUTH'], part: '', method: '', note: 'In folk medicine it is used for skin diseases and toothache.' },
+  ],
+  properties: ['SKIN-HEALING', 'CLEANS TEETH AND MOUTH'],
   history: "Also called largeleaf pennywort and dollarweed.",
   leaf: { shape: 'round', len: 1, wid: 1, note: 'ROUND LEAF' },
   form: { type: 'rosette', height: 0.3, count: 10, leafSize: 1.2, pitch: [0.6, 1.2], droop: 0.1, flower: { type: 'umbel', size: 0.8, color: 3 } },

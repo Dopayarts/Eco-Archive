@@ -12,6 +12,12 @@ EA.addSpecies('lemongrass', {
     ['HOUSEHOLD', 'Clumps are planted near doorways, and the oil goes into soaps and insect repellents.'],
     ['CAUTION', 'The concentrated oil can irritate skin.'],
   ],
+  treats: ['FEVER', 'COUGH & COLDS', 'INFECTIONS'],
+  preparation: [
+    { for: ['FEVER', 'COUGH & COLDS'], part: '', method: '', note: 'Widely drunk to bring down fever and for colds' },
+    { for: ['INFECTIONS'], part: '', method: 'OIL', note: 'Its oil is studied for antimicrobial effects.' },
+  ],
+  properties: ['FEVER-REDUCING', 'COUGH-EASING', 'ANTIMICROBIAL'],
   history: 'Lemongrass spread from Asia through the tropics with traders and colonial gardens. In Nigeria its English name "fever grass" reflects its most common use, and a clump is a familiar sight beside houses and roadside stalls.',
   leaf: { shape: 'blade', len: 1, wid: 0.25, note: 'LONG LINEAR BLADE, ROUGH EDGES, PARALLEL VEINS' },
   form: { type: 'grass', height: 1.15, count: 22, droop: 0.55 },

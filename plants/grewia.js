@@ -10,6 +10,12 @@ EA.addSpecies('grewia', {
     ["MEDICINE", "The fruit is used against fever."],
     ["GUM", "The bark gives grewia gum, an edible mucilage studied for use in medicines."],
   ],
+  treats: ['FEVER', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['FEVER'], part: 'FRUIT', method: '', note: 'The fruit is used against fever.' },
+    { for: ['TOOTHACHE & MOUTH'], part: 'BARK / SAP', method: 'SAP', note: 'The bark gives grewia gum, an edible mucilage studied for use in medicines.' },
+  ],
+  properties: ['FEVER-REDUCING', 'CLEANS TEETH AND MOUTH'],
   history: "Tests on Nigerian grewia bark found it rich in calcium.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, serr: 0.3, note: 'TOOTHED LEAF, DOWNY BENEATH' },
   form: { type: 'shrub', height: 0.9, trunk: 0.15, branches: 9, nodes: 6, spread: 0.34, stemW: 0.035, leafSize: 1.1, arrange: 'alternate', flower: { type: 'cluster', size: 0.8, color: 3 }, fruit: { type: 'berry', size: 0.6, color: 1 } },

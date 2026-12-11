@@ -9,6 +9,11 @@ EA.addSpecies('copperleaf', {
     ["GARDEN", "Planted as colourful hedges around homes and campuses."],
     ["RESEARCH", "Leaves from the Ahmadu Bello University garden in Zaria have been tested against fungal infections."],
   ],
+  treats: ['SKIN PROBLEMS', 'INFECTIONS'],
+  preparation: [
+    { for: ['SKIN PROBLEMS', 'INFECTIONS'], part: 'LEAF', method: 'LAB STUDY', note: 'Leaves from the Ahmadu Bello University garden in Zaria have been tested against fungal infections.' },
+  ],
+  properties: ['SKIN-HEALING', 'ANTIMICROBIAL'],
   history: "Copperleaf comes from the Pacific islands and is also called Jacob's coat for its many colours.",
   leaf: { shape: 'oval', len: 1, wid: 0.65, serr: 0.15, note: 'BROAD OVAL LEAF, TOOTHED, MOTTLED COPPER AND RED' },
   form: { type: 'shrub', height: 0.95, trunk: 0.15, branches: 9, nodes: 6, spread: 0.32, stemW: 0.03, leafSize: 1.5, arrange: 'alternate', flower: { type: 'spike', size: 0.9, color: 2 } },

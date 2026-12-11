@@ -9,6 +9,12 @@ EA.addSpecies('schwenckia', {
     ["MEDICINE", "In West Africa a decoction of leaves, roots or whole plant is taken for diarrhoea; also for cough, asthma and chest pain."],
     ["CAUTION", "It contains cardiac glycosides and is said to cause abortion."],
   ],
+  treats: ['DIARRHOEA', 'COUGH & COLDS', 'ASTHMA'],
+  preparation: [
+    { for: ['DIARRHOEA'], part: 'LEAF / ROOT / WHOLE PLANT', method: 'DECOCTION', note: 'In West Africa a decoction of leaves, roots or whole plant is taken for diarrhoea' },
+    { for: ['COUGH & COLDS', 'ASTHMA'], part: '', method: '', note: 'also for cough, asthma and chest pain.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'COUGH-EASING'],
   history: "The root decoction acts as a laxative.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'SMALL OVAL LEAF' },
   form: { type: 'herb', height: 0.4, branches: 4, nodes: 6, arrange: 'alternate', leafSize: 0.5, droop: 0.1, flower: { type: 'cluster', size: 0.4, color: 'white' }, fruit: { type: 'berry', size: 0.15, color: 'yellow' } },

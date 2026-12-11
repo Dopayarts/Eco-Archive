@@ -11,6 +11,12 @@ EA.addSpecies('clausena', {
     ["RESEARCH", "Nigerian studies found it eased pain and swelling in rats."],
     ["CAUTION", "Its leaf oil contains estragole, and the extracts can be toxic in high doses."],
   ],
+  treats: ['MALARIA', 'FEVER', 'WORMS', 'RHEUMATISM & ARTHRITIS', 'HIGH BLOOD PRESSURE', 'PAIN', 'INFLAMMATION & SWELLING'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER', 'WORMS', 'RHEUMATISM & ARTHRITIS', 'HIGH BLOOD PRESSURE'], part: '', method: '', note: 'Used for worms, breathing problems, high blood pressure, malaria, fever and rheumatism.' },
+    { for: ['PAIN', 'INFLAMMATION & SWELLING'], part: '', method: 'LAB STUDY', note: 'Nigerian studies found it eased pain and swelling in rats.' },
+  ],
+  properties: ['ANTIMALARIAL', 'FEVER-REDUCING', 'ANTHELMINTIC (EXPELS WORMS)', 'ANTI-INFLAMMATORY', 'BLOOD-PRESSURE LOWERING', 'PAIN-RELIEVING'],
   history: "The scented leaves smell of anise, which gives the plant its name.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'pinnate', note: 'SCENTED, 10-17 LEAFLETS' },
   form: { type: 'shrub', height: 1.1, branches: 7, nodes: 5, arrange: 'alternate', leafSize: 0.8, droop: 0.15, flower: { type: 'cluster', size: 0.4, color: 3 }, fruit: { type: 'berry', size: 0.3, color: 2 } },

@@ -9,6 +9,11 @@ EA.addSpecies('wormgrass', {
     ["MEDICINE", "In Nigeria and Benin a brew of the fresh leafy twigs is used against intestinal worms."],
     ["CAUTION", "Highly poisonous. High doses cause convulsions and have killed children, and cattle can die within hours of eating it."],
   ],
+  treats: ['WORMS'],
+  preparation: [
+    { for: ['WORMS'], part: 'LEAF / STEM', method: 'DECOCTION', note: 'In Nigeria and Benin a brew of the fresh leafy twigs is used against intestinal worms.' },
+  ],
+  properties: ['ANTHELMINTIC (EXPELS WORMS)'],
   history: "Also called wormbush and West Indian pinkroot. It holds strychnine-like alkaloids.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, note: 'LEAVES IN OPPOSITE PAIRS' },
   form: { type: 'herb', height: 0.55, branches: 3, nodes: 6, arrange: 'opposite', leafSize: 1.1, droop: 0.15, flower: { type: 'spike', size: 0.7, color: 2 }, fruit: { type: 'berry', size: 0.4, color: 1 } },

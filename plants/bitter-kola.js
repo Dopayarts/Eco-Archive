@@ -11,6 +11,12 @@ EA.addSpecies('bitter-kola', {
     ['TRADITIONAL', 'Chewed for coughs, sore throats and stomach troubles. Some lab and small human studies suggest anti-inflammatory effects; evidence is limited.'],
     ['CAUTION', 'Chewing large amounts can upset the stomach.'],
   ],
+  treats: ['STOMACH UPSET', 'WOUNDS', 'COUGH & COLDS', 'INFLAMMATION & SWELLING'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'WOUNDS', 'COUGH & COLDS'], part: '', method: 'CHEWED', note: 'Chewed for coughs, sore throats and stomach troubles.' },
+    { for: ['INFLAMMATION & SWELLING'], part: '', method: 'LAB STUDY', note: 'Some lab and small human studies suggest anti-inflammatory effects' },
+  ],
+  properties: ['DIGESTIVE', 'WOUND-HEALING', 'COUGH-EASING', 'ANTI-INFLAMMATORY'],
   history: 'Wild bitter kola trees are heavily harvested for their seeds and bark, and the species is now considered vulnerable. Research institutes in Nigeria promote planting it on farms.',
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'SIMPLE ELLIPTIC LEAF, GLOSSY, LEATHERY, SMOOTH EDGE' },
   form: { type: 'tree', height: 1.35, trunk: 0.5, branches: 6, nodes: 4, spread: 0.22, stemW: 0.045, leafSize: 1.3, arrange: 'opposite', flower: { type: 'cluster', size: 0.7, color: 3 }, fruit: { type: 'big', size: 0.9, hang: true, color: 2 } },

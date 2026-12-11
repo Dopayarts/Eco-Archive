@@ -10,6 +10,11 @@ EA.addSpecies('maesobotrya', {
     ["FOOD", "Its berries are edible."],
     ["MEDICINE", "It is used locally for diarrhoea, stomach ache, dysentery and cough."],
   ],
+  treats: ['DIARRHOEA', 'DYSENTERY', 'STOMACH UPSET', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['DIARRHOEA', 'DYSENTERY', 'STOMACH UPSET', 'COUGH & COLDS'], part: '', method: '', note: 'It is used locally for diarrhoea, stomach ache, dysentery and cough.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'DIGESTIVE', 'COUGH-EASING'],
   history: "In Liberia it is called bush cherry. It fruits from April to June.",
   leaf: { shape: 'oval', len: 0.9, wid: 0.45 },
   form: { type: 'tree', height: 0.9, trunk: 0.4, branches: 7, nodes: 5, spread: 0.4, stemW: 0.07, leafSize: 0.9, arrange: 'alternate', droop: 0.3, flower: { type: 'cluster', size: 0.3, color: 2 }, fruit: { type: 'berry', size: 0.4, color: 3 } },

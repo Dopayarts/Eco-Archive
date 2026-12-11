@@ -10,6 +10,11 @@ EA.addSpecies('african-padauk', {
     ["TIMBER", "The wood makes dug-out canoes, drums and walking sticks."],
     ["MEDICINE", "Stem preparations are used for sickle-cell disorder, skin complaints, joint pain and fractures."],
   ],
+  treats: ['SKIN PROBLEMS', 'RHEUMATISM & ARTHRITIS', 'SICKLE CELL', 'FRACTURES & SPRAINS'],
+  preparation: [
+    { for: ['SKIN PROBLEMS', 'RHEUMATISM & ARTHRITIS', 'SICKLE CELL', 'FRACTURES & SPRAINS'], part: 'STEM', method: '', note: 'Stem preparations are used for sickle-cell disorder, skin complaints, joint pain and fractures.' },
+  ],
+  properties: ['SKIN-HEALING', 'ANTI-INFLAMMATORY', 'ANTI-SICKLING'],
   history: "It was described in 1910. In Nigeria it flowers from August to November, when in full leaf.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, compound: 'pinnate', leaflets: 13, note: 'PINNATE LEAF, 10-18 LEAFLETS' },
   form: { type: 'tree', height: 1.0, trunk: 0.4, branches: 9, nodes: 5, spread: 0.32, stemW: 0.07, leafSize: 1.3, arrange: 'alternate', droop: 0.2, flower: { type: 'cluster', size: 1.0, color: 3 }, fruit: { type: 'pod', size: 1.1, color: 2 } },

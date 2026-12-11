@@ -10,6 +10,11 @@ EA.addSpecies('crateva', {
     ["MEDICINE", "Leaf extracts tested in Nigeria showed some activity against TB bacteria."],
     ["SCENT", "Nigerian leaf oil is rich in linalool."],
   ],
+  treats: ['INFECTIONS'],
+  preparation: [
+    { for: ['INFECTIONS'], part: 'LEAF', method: 'LAB STUDY', note: 'Leaf extracts tested in Nigeria showed some activity against TB bacteria.' },
+  ],
+  properties: ['ANTIMICROBIAL'],
   history: "In Burkina Faso the leaves are picked at the start of the rains. In India a form of it is called sacred barna.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'trifoliate', leaflets: 3, note: 'THREE POINTED LEAFLETS' },
   form: { type: 'tree', height: 1.05, trunk: 0.45, branches: 10, nodes: 5, spread: 0.36, stemW: 0.05, leafSize: 1.6, arrange: 'alternate', flower: { type: 'cluster', size: 1.1, color: 3 }, fruit: { type: 'big', size: 0.8, color: 2 } },

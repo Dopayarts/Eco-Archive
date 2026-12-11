@@ -11,6 +11,11 @@ EA.addSpecies('boarwood', {
     ["GLUE", "The bark gum is used as glue."],
     ["GARDEN", "It may be grown for its red flowers."],
   ],
+  treats: ['STIS', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['STIS', 'TOOTHACHE & MOUTH'], part: 'SAP', method: 'SAP', note: 'In Nigeria the gum is taken for gonorrhoea and as a diuretic.' },
+  ],
+  properties: ['DIURETIC', 'ANTIMICROBIAL', 'CLEANS TEETH AND MOUTH'],
   history: "Also called hog gum and chewstick. It fruits most in the dry season.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, note: 'GLOSSY, OPPOSITE' },
   form: { type: 'tree', height: 1.5, trunk: 0.55, branches: 8, nodes: 5, spread: 0.22, stemW: 0.08, leafSize: 1.2, arrange: 'opposite', droop: 0.15, flower: { type: 'cluster', size: 0.6, color: 1 }, fruit: { type: 'berry', size: 0.6, color: 2 } },

@@ -11,6 +11,11 @@ EA.addSpecies('rosary-pea', {
     ["MEDICINE", "Roots and leaves are used in herbal remedies, such as for coughs and colds."],
     ["CAUTION", "The seeds hold abrin, one of the strongest plant poisons; one well-chewed seed can kill."],
   ],
+  treats: ['COUGH & COLDS'],
+  preparation: [
+    { for: ['COUGH & COLDS'], part: 'LEAF / ROOT', method: '', note: 'Roots and leaves are used in herbal remedies, such as for coughs and colds.' },
+  ],
+  properties: ['COUGH-EASING'],
   history: "The Yoruba name, oju ologbo, means cat's eye. The hard seeds keep the same weight when wet or dry, which made them useful for weighing gold in India.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, compound: 'pinnate', leaflets: 16, note: 'MANY SMALL LEAFLETS' },
   form: { type: 'vine', height: 1.05, nodes: 12, leafSize: 1.5, droop: 0.3, flower: { type: 'cluster', size: 0.9, color: 2 }, fruit: { type: 'pod', size: 0.8, color: 1 } },

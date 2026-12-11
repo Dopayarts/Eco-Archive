@@ -10,6 +10,13 @@ EA.addSpecies('candle-bush', {
     ['TRADITIONAL', 'Crushed leaves are rubbed on ringworm, eczema and other skin infections; lab studies support antifungal activity. Leaf tea is used as a laxative.'],
     ['CAUTION', 'A strong laxative (anthraquinones); not for long-term or internal use in pregnancy.'],
   ],
+  treats: ['WORMS', 'SKIN PROBLEMS', 'INFECTIONS', 'CONSTIPATION'],
+  preparation: [
+    { for: ['WORMS', 'SKIN PROBLEMS', 'INFECTIONS'], part: 'LEAF', method: 'POULTICE', note: 'Crushed leaves are rubbed on ringworm, eczema and other skin infections' },
+    { for: ['SKIN PROBLEMS'], part: '', method: 'LAB STUDY', note: 'lab studies support antifungal activity.' },
+    { for: ['CONSTIPATION'], part: 'LEAF', method: 'INFUSION', note: 'Leaf tea is used as a laxative.' },
+  ],
+  properties: ['ANTHELMINTIC (EXPELS WORMS)', 'SKIN-HEALING', 'ANTIMICROBIAL', 'ANTIFUNGAL', 'LAXATIVE'],
   history: 'Candle bush came from the Americas and is now grown all over the tropics as a skin remedy and ornamental.',
   leaf: { shape: 'oval', len: 1, wid: 0.55, compound: 'pinnate', leaflets: 10, note: 'LARGE PINNATE LEAF, BROAD OBLONG LEAFLETS WITH ROUNDED TIPS' },
   form: { type: 'shrub', height: 1.15, branches: 4, nodes: 4, trunk: 0.3, spread: 0.3, arrange: 'alternate', leafSize: 1.5, flower: { type: 'spike', size: 1.3, color: 3 }, fruit: { type: 'pod', size: 1.1, color: 1 } },

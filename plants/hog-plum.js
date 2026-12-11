@@ -11,6 +11,11 @@ EA.addSpecies('hog-plum', {
     ["FARMING", "Stakes root easily, so it is planted as a living fence."],
     ["TRADITIONAL", "Leaves are used in agbo and for wounds; evidence is limited."],
   ],
+  treats: ['WOUNDS'],
+  preparation: [
+    { for: ['WOUNDS'], part: 'LEAF', method: 'DECOCTION', note: 'Leaves are used in agbo and for wounds' },
+  ],
+  properties: ['WOUND-HEALING'],
   history: "Hog plum came from tropical America but has been in West Africa so long that it has names in many local languages. Pigs love the fallen fruit, hence the English name.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, compound: 'pinnate', leaflets: 10, note: 'PINNATE LEAF, 5-8 PAIRS OF POINTED LEAFLETS' },
   form: { type: 'tree', height: 1.45, trunk: 0.55, branches: 8, nodes: 4, spread: 0.3, stemW: 0.05, leafSize: 1.8, arrange: 'alternate', flower: { type: 'cluster', size: 1.4, color: 3 }, fruit: { type: 'berry', size: 2.4, hang: true, color: 3 } },

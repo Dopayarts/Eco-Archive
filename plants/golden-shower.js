@@ -10,6 +10,11 @@ EA.addSpecies('golden-shower', {
     ["MEDICINE", "The pod pulp is a laxative used in traditional and commercial medicines."],
     ["CAUTION", "The pulp is a strong purgative; take it only with medical advice."],
   ],
+  treats: ['CONSTIPATION'],
+  preparation: [
+    { for: ['CONSTIPATION'], part: 'FRUIT', method: '', note: 'The pod pulp is a laxative used in traditional and commercial medicines.' },
+  ],
+  properties: ['LAXATIVE'],
   history: "National flower of Thailand. A study at Ota tracked how its flowering follows rainfall and temperature.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, compound: 'pinnate', note: 'PINNATE LEAF, 3-8 PAIRS' },
   form: { type: 'tree', height: 1.2, trunk: 0.5, branches: 9, nodes: 5, spread: 0.3, stemW: 0.07, leafSize: 1.0, arrange: 'alternate', droop: 0.25, flower: { type: 'plume', size: 1.1, color: 3 }, fruit: { type: 'pod', size: 1.2, color: 1 } },

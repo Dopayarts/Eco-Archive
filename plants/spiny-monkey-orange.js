@@ -12,6 +12,11 @@ EA.addSpecies('spiny-monkey-orange', {
     ["CRAFT", "Its wood is carved and used for hut poles, and dried fruits make marimba sound boxes."],
     ["CAUTION", "Its seeds are poisonous, and the unripe fruit is considered poisonous; it is related to the deadly strychnine tree."],
   ],
+  treats: ['STIS', 'SNAKEBITE & STINGS', 'BREAST MILK'],
+  preparation: [
+    { for: ['STIS', 'SNAKEBITE & STINGS', 'BREAST MILK'], part: '', method: '', note: 'The Tiv people of Nigeria use it for snakebite, venereal disease and to increase breast milk.' },
+  ],
+  properties: ['ANTIMICROBIAL', 'ANTIDOTE', 'INCREASES MILK'],
   history: "Also called spiny monkey orange. Its fruits tend to appear only after good rains. Leaf extracts from Zaria have been tested for antimicrobial activity.",
   leaf: { shape: 'oval', len: 0.8, wid: 0.5, note: 'GLOSSY' },
   form: { type: 'tree', height: 0.85, trunk: 0.4, branches: 8, nodes: 5, spread: 0.4, stemW: 0.07, leafSize: 0.8, arrange: 'opposite', droop: 0.2, flower: { type: 'cluster', size: 0.4, color: 'white' }, fruit: { type: 'big', size: 0.8, color: 'yellow' } },

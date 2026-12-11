@@ -11,6 +11,12 @@ EA.addSpecies('kasfiya', {
     ["SEEDS", "Seeds are burned to perfume clothes and ground into a body pomade."],
     ["WOOD", "Used for building, utensils, tool handles and carvings."],
   ],
+  treats: ['MALARIA', 'FEVER', 'PAIN', 'STOMACH UPSET', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER', 'PAIN'], part: '', method: '', note: 'Widely used for malaria, fever and pain' },
+    { for: ['STOMACH UPSET', 'COUGH & COLDS'], part: 'BARK / ROOT', method: 'DECOCTION', note: 'root bark is boiled for coughs and gut complaints.' },
+  ],
+  properties: ['ANTIMALARIAL', 'FEVER-REDUCING', 'PAIN-RELIEVING', 'DIGESTIVE', 'COUGH-EASING'],
   history: "Its name febrifuga means fever chaser. It is the only species in its genus.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, note: 'LEAVES IN OPPOSITE PAIRS' },
   form: { type: 'tree', height: 0.9, trunk: 0.35, branches: 8, nodes: 5, spread: 0.35, stemW: 0.07, leafSize: 0.85, arrange: 'opposite', droop: 0.4, flower: { type: 'cluster', size: 0.8, color: 3 }, fruit: { type: 'berry', size: 0.5, color: 1 } },

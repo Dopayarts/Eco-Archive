@@ -11,6 +11,11 @@ EA.addSpecies('bauhinia', {
     ["CHARM", "Leaves and pods mixed with porridge and butter make a Hausa charm believed to guard against blades and arrows."],
     ["FARM", "It makes a browse-proof hedge, and its inner bark gives rope."],
   ],
+  treats: ['FEVER', 'DIARRHOEA', 'DYSENTERY', 'COUGH & COLDS', 'INFECTIONS', 'EYE PROBLEMS', 'MEASLES & POX'],
+  preparation: [
+    { for: ['FEVER', 'DIARRHOEA', 'DYSENTERY', 'COUGH & COLDS', 'INFECTIONS', 'EYE PROBLEMS', 'MEASLES & POX'], part: '', method: '', note: 'In northern Nigeria it is used for fever, chest complaints, dysentery, diarrhoea, measles and eye infections.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTI-DIARRHOEAL', 'COUGH-EASING', 'ANTIMICROBIAL'],
   history: "A Zaria study found the plant does calm diarrhoea in lab tests, backing its traditional use.",
   leaf: { shape: 'round', len: 0.8, wid: 0.8, note: 'SMALL LEAF' },
   form: { type: 'shrub', height: 0.9, branches: 9, nodes: 6, trunk: 0.25, spread: 0.35, arrange: 'alternate', leafSize: 0.55, droop: 0.1, flower: { type: 'cluster', size: 0.6, color: 3 }, fruit: { type: 'pod', size: 0.8, color: 2 } },

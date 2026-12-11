@@ -12,6 +12,12 @@ EA.addSpecies('millettia', {
     ["MEDICINE", "Root and bark are boiled to expel worms and as a laxative; leaf extract is used for diarrhoea."],
     ["CAUTION", "The leaf juice is poisonous and is used to kill water snails."],
   ],
+  treats: ['CONSTIPATION', 'WORMS', 'DIARRHOEA'],
+  preparation: [
+    { for: ['CONSTIPATION', 'WORMS'], part: 'BARK / ROOT', method: 'DECOCTION', note: 'Root and bark are boiled to expel worms and as a laxative' },
+    { for: ['DIARRHOEA'], part: 'LEAF', method: '', note: 'leaf extract is used for diarrhoea.' },
+  ],
+  properties: ['LAXATIVE', 'ANTHELMINTIC (EXPELS WORMS)', 'ANTI-DIARRHOEAL'],
   history: "It flowers between November and March, with sprays of purple flowers among the new leaves.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, compound: 'pinnate', note: '3-4 PAIRS OF LEAFLETS' },
   form: { type: 'tree', height: 1.3, trunk: 0.45, branches: 8, nodes: 5, spread: 0.24, stemW: 0.08, leafSize: 1.0, arrange: 'alternate', droop: 0.15, flower: { type: 'spike', size: 0.7, color: 2 }, fruit: { type: 'pod', size: 0.8, color: 1 } },

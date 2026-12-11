@@ -11,6 +11,12 @@ EA.addSpecies('african-peach', {
     ['TRADITIONAL', 'Root and bark (egbesi) are boiled for malaria, fever and stomach problems; lab studies show antimalarial activity.'],
     ['CHEWING STICK', 'Root pieces are used as chewing sticks.'],
   ],
+  treats: ['MALARIA', 'FEVER', 'STOMACH UPSET'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER', 'STOMACH UPSET'], part: 'BARK / ROOT', method: 'DECOCTION', note: 'Root and bark (egbesi) are boiled for malaria, fever and stomach problems' },
+    { for: ['MALARIA'], part: '', method: 'LAB STUDY', note: 'lab studies show antimalarial activity.' },
+  ],
+  properties: ['ANTIMALARIAL', 'FEVER-REDUCING', 'DIGESTIVE'],
   history: 'African peach is one of the most-used herbal remedies for fever in West Africa. Botanists recently moved it from Nauclea to Sarcocephalus, though the old name is still common.',
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'LARGE SIMPLE BROAD OVAL LEAF, GLOSSY, SMOOTH EDGE' },
   form: { type: 'shrub', height: 1.2, branches: 5, nodes: 4, trunk: 0.35, spread: 0.3, arrange: 'opposite', leafSize: 1.35, flower: { type: 'head', size: 1.3, color: 3 }, fruit: { type: 'big', size: 1, color: 2 } },

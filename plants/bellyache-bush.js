@@ -10,6 +10,12 @@ EA.addSpecies('bellyache-bush', {
     ["MEDICINE", "Its sap is put on wounds and stings; leaf brews are used for colic and fever."],
     ["CAUTION", "The seeds and oil are a violent purge and cause vomiting; it has been used to cause abortion."],
   ],
+  treats: ['WOUNDS', 'SNAKEBITE & STINGS', 'FEVER', 'STOMACH UPSET'],
+  preparation: [
+    { for: ['WOUNDS', 'SNAKEBITE & STINGS'], part: 'SAP', method: 'POULTICE', note: 'Its sap is put on wounds and stings' },
+    { for: ['FEVER', 'STOMACH UPSET'], part: 'LEAF', method: 'DECOCTION', note: 'leaf brews are used for colic and fever.' },
+  ],
+  properties: ['WOUND-HEALING', 'ANTIDOTE', 'FEVER-REDUCING', 'DIGESTIVE'],
   history: "Its orange-pink sap kills snails. Benjamin Franklin's book The American Instructor listed it as an abortion tonic.",
   leaf: { shape: 'heart', len: 1, wid: 0.95, serr: 0.15, note: 'LOBED LEAF, PURPLE WHEN YOUNG' },
   form: { type: 'shrub', height: 0.75, trunk: 0.1, branches: 7, nodes: 5, spread: 0.3, stemW: 0.035, leafSize: 1.3, arrange: 'alternate', flower: { type: 'cluster', size: 0.7, color: 1 }, fruit: { type: 'berry', size: 0.6, color: 2 } },

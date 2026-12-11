@@ -11,6 +11,11 @@ EA.addSpecies('bonduc', {
     ["CRAFT", "The hard seeds become beads, weights and board-game counters, and the plant makes a live fence."],
     ["CAUTION", "In large doses it is believed to be poisonous, and the seed oil can blister the skin."],
   ],
+  treats: ['FEVER', 'WORMS', 'HEADACHE'],
+  preparation: [
+    { for: ['FEVER', 'WORMS', 'HEADACHE'], part: 'LEAF / BARK / ROOT', method: '', note: 'In Africa its leaves, bark and roots are used for fever, headache and worms.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTHELMINTIC (EXPELS WORMS)', 'PAIN-RELIEVING'],
   history: "Also called fever nut and nicker nut. It can flower and fruit throughout the year.",
   leaf: { shape: 'oval', len: 0.7, wid: 0.4, compound: 'bipinnate', note: '6-11 PAIRS' },
   form: { type: 'shrub', height: 1.1, branches: 7, nodes: 5, trunk: 0.25, spread: 0.6, arrange: 'alternate', leafSize: 0.8, droop: 0.4, flower: { type: 'spike', size: 0.8, color: 'yellow' }, fruit: { type: 'pod', size: 0.8, color: 2 } },

@@ -10,6 +10,11 @@ EA.addSpecies('goats-foot', {
     ["MEDICINE", "In West Africa leaf preparations go on ulcers and abscesses."],
     ["FARM", "Livestock browse the leaves, and the stems make rope."],
   ],
+  treats: ['ULCERS', 'SKIN PROBLEMS'],
+  preparation: [
+    { for: ['ULCERS', 'SKIN PROBLEMS'], part: 'LEAF', method: '', note: 'In West Africa leaf preparations go on ulcers and abscesses.' },
+  ],
+  properties: ['ULCER-HEALING', 'SKIN-HEALING'],
   history: "Also called beach morning glory. Its hairy seeds float and spread on ocean currents.",
   leaf: { shape: 'round', len: 1, wid: 1, note: 'LEATHERY LEAF, NOTCHED TIP' },
   form: { type: 'vine', height: 0.35, branches: 5, nodes: 8, arrange: 'alternate', leafSize: 0.9, droop: 0.1, flower: { type: 'single', size: 1.0, color: 1 }, fruit: { type: 'pod', size: 0.5, color: 2 } },

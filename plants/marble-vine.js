@@ -12,6 +12,11 @@ EA.addSpecies('marble-vine', {
     ["MEDICINE", "A root decoction is used for chest pain, and leaves for aches, rashes and sores."],
     ["CAUTION", "Seeds in its genus can hold anti-nutrients, so do not eat them raw or in quantity."],
   ],
+  treats: ['WOUNDS', 'SKIN PROBLEMS', 'PAIN'],
+  preparation: [
+    { for: ['WOUNDS', 'SKIN PROBLEMS', 'PAIN'], part: 'LEAF / ROOT', method: 'DECOCTION', note: 'A root decoction is used for chest pain, and leaves for aches, rashes and sores.' },
+  ],
+  properties: ['WOUND-HEALING', 'SKIN-HEALING', 'PAIN-RELIEVING'],
   history: "Igbo call it ukpo or ebba. Also called sea bean and horse-eye; the seeds become necklace pendants.",
   leaf: { shape: 'oval', len: 1, wid: 0.6 },
   form: { type: 'vine', height: 1.4, nodes: 12, leafSize: 1.0, droop: 0.3, arrange: 'alternate', flower: { type: 'spike', size: 0.6, color: 3 }, fruit: { type: 'pod', size: 1.0, color: 2 } },

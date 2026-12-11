@@ -10,6 +10,13 @@ EA.addSpecies('aqualla', {
     ["MEDICINE", "Stem bark is used for bowel problems, roots for period pain and mouth infections, leaves for leprosy."],
     ["RESEARCH", "Its stem bark has been studied in Nigeria for germ-killing compounds."],
   ],
+  treats: ['SKIN PROBLEMS', 'INFECTIONS', 'TOOTHACHE & MOUTH', 'WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['SKIN PROBLEMS'], part: 'LEAF', method: '', note: 'Stem bark is used for bowel problems, roots for period pain and mouth infections, leaves for leprosy.' },
+    { for: ['INFECTIONS', 'TOOTHACHE & MOUTH', 'WOMEN\'S HEALTH'], part: 'BARK / ROOT / STEM', method: '', note: 'Stem bark is used for bowel problems, roots for period pain and mouth infections, leaves for leprosy.' },
+    { for: ['INFECTIONS'], part: 'BARK / STEM', method: '', note: 'Its stem bark has been studied in Nigeria for germ-killing compounds.' },
+  ],
+  properties: ['SKIN-HEALING', 'ANTIMICROBIAL', 'CLEANS TEETH AND MOUTH'],
   history: "It grows on alluvial terraces in the savanna.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'SIMPLE LEAF' },
   form: { type: 'shrub', height: 0.75, branches: 6, nodes: 5, trunk: 0.3, spread: 0.35, arrange: 'opposite', leafSize: 0.7, droop: 0.15, flower: { type: 'single', size: 0.9, color: 3 }, fruit: { type: 'berry', size: 0.8, color: 3 } },

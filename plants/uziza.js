@@ -11,6 +11,11 @@ EA.addSpecies('uziza', {
     ['TRADITIONAL', 'Berries and leaves are given to mothers after childbirth and used for cough and stomach complaints; evidence is weak.'],
     ['CAUTION', 'Strong; large amounts can irritate the stomach.'],
   ],
+  treats: ['STOMACH UPSET', 'COUGH & COLDS', 'WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'COUGH & COLDS', 'WOMEN\'S HEALTH'], part: 'LEAF / FRUIT', method: '', note: 'Berries and leaves are given to mothers after childbirth and used for cough and stomach complaints' },
+  ],
+  properties: ['DIGESTIVE', 'COUGH-EASING'],
   history: 'Uziza is a close cousin of Asian black pepper. Its berries, sometimes called Ashanti or Benin pepper, were traded to Europe along with grains of paradise during the early Atlantic trade.',
   leaf: { shape: 'heart', len: 1, wid: 0.7, note: 'SIMPLE HEART-SHAPED LEAF, POINTED TIP, GLOSSY, CURVED VEINS' },
   form: { type: 'vine', height: 1.25, nodes: 11, leafSize: 0.9, droop: 0.45, arrange: 'alternate', flower: { type: 'spike', size: 0.7, color: 2 }, fruit: { type: 'berry', size: 0.9, hang: true, color: 1 } },

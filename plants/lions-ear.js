@@ -10,6 +10,12 @@ EA.addSpecies('lions-ear', {
     ["TEA", "In Trinidad the leaves are brewed for fever, cough and malaria."],
     ["RESEARCH", "A Zaria study found its stem extract calming in mice."],
   ],
+  treats: ['WOUNDS', 'HEADACHE', 'RHEUMATISM & ARTHRITIS', 'ASTHMA', 'SLEEP & NERVES'],
+  preparation: [
+    { for: ['WOUNDS', 'HEADACHE', 'RHEUMATISM & ARTHRITIS', 'ASTHMA', 'SLEEP & NERVES'], part: '', method: '', note: 'Used for asthma, rheumatism, headaches and wounds, and as a calming remedy for mental illness and children.' },
+    { for: ['SLEEP & NERVES'], part: 'STEM', method: 'LAB STUDY', note: 'A Zaria study found its stem extract calming in mice.' },
+  ],
+  properties: ['CALMING', 'WOUND-HEALING', 'PAIN-RELIEVING', 'ANTI-INFLAMMATORY', 'COUGH-EASING'],
   history: "Also called Christmas candlestick and klip dagga. It has become invasive in Australia, Florida and Hawaii.",
   leaf: { shape: 'heart', len: 1, wid: 0.8, note: 'SOFT TOOTHED LEAF' },
   form: { type: 'herb', height: 1.0, branches: 2, nodes: 7, arrange: 'opposite', leafSize: 0.9, droop: 0.2, flower: { type: 'head', size: 0.9, color: 2 }, fruit: { type: 'berry', size: 0.3, color: 1 } },

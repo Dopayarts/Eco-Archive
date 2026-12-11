@@ -9,6 +9,11 @@ EA.addSpecies('smilax', {
     ["MEDICINE", "In Akwa Ibom the leaf is used for infertility, joint and stomach pain, and insect stings."],
     ["FOOD", "The ripe berries are slightly sweet and sour."],
   ],
+  treats: ['STOMACH UPSET', 'SNAKEBITE & STINGS', 'WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'SNAKEBITE & STINGS', 'WOMEN\'S HEALTH'], part: 'LEAF', method: '', note: 'In Akwa Ibom the leaf is used for infertility, joint and stomach pain, and insect stings.' },
+  ],
+  properties: ['INSECT-REPELLING', 'DIGESTIVE', 'ANTIDOTE'],
   history: "Its name anceps is explained as Latin for dangerous, a warning about its hooked prickles. It was also named Smilax kraussiana.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'LEATHERY LEAF, 4-14 CM' },
   form: { type: 'vine', height: 1.1, nodes: 12, leafSize: 1.0, droop: 0.3, arrange: 'alternate', flower: { type: 'umbel', size: 0.6, color: 2 }, fruit: { type: 'berry', size: 0.6, color: 1 } },

@@ -10,6 +10,11 @@ EA.addSpecies('yellow-wood', {
     ["RESEARCH", "Oil from its stem bark and leaves has been widely studied."],
     ["STATUS", "Rated Least Concern, though its bark is much harvested."],
   ],
+  treats: ['MALARIA', 'TYPHOID', 'JAUNDICE & LIVER'],
+  preparation: [
+    { for: ['MALARIA', 'TYPHOID', 'JAUNDICE & LIVER'], part: 'BARK', method: 'DECOCTION', note: 'In Nigeria and Cameroon the bark is boiled for malaria, jaundice, typhoid and hepatitis.' },
+  ],
+  properties: ['ANTIMALARIAL', 'ANTIBACTERIAL', 'LIVER-PROTECTING'],
   history: "It was long known as Enantia chlorantha; the genus was renamed Annickia after the botanist Annick Le Thomas.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, note: 'LONG POINTED LEAF, PALE BENEATH' },
   form: { type: 'tree', height: 1.2, trunk: 0.55, branches: 9, nodes: 5, spread: 0.3, stemW: 0.07, leafSize: 1.7, arrange: 'alternate', droop: 0.2, flower: { type: 'single', size: 0.8, color: 3 }, fruit: { type: 'berry', size: 1.0, color: 1 } },

@@ -10,6 +10,11 @@ EA.addSpecies('mammee-apple', {
     ["TIMBER", "The wood, traded as oboto, is used for building, flooring and dug-out canoes."],
     ["MEDICINE", "Bark is used for fever, stomach pains and skin infections; in Nigeria and Liberia it is also a weak fish poison."],
   ],
+  treats: ['FEVER', 'STOMACH UPSET', 'SKIN PROBLEMS', 'INFECTIONS'],
+  preparation: [
+    { for: ['FEVER', 'STOMACH UPSET', 'SKIN PROBLEMS', 'INFECTIONS'], part: 'BARK', method: '', note: 'Bark is used for fever, stomach pains and skin infections' },
+  ],
+  properties: ['FEVER-REDUCING', 'DIGESTIVE', 'SKIN-HEALING', 'ANTIMICROBIAL'],
   history: "Joseph Sabine described it in 1827. In Nigeria planted trees have reached 15 m in 24 years.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'THICK GLOSSY LEAF IN PAIRS' },
   form: { type: 'tree', height: 1.35, trunk: 0.6, branches: 9, nodes: 5, spread: 0.3, stemW: 0.08, leafSize: 1.3, arrange: 'opposite', droop: 0.15, flower: { type: 'single', size: 0.8, color: 3 }, fruit: { type: 'big', size: 1.2, hang: true, color: 2 } },

@@ -10,6 +10,11 @@ EA.addSpecies('ajefowo', {
     ['CULINARY', 'Leaves are finely cut into soups, stews and sauces; popular with the Yoruba.'],
     ['TRADITIONAL', 'Used in northern Nigeria for skin eruptions and elsewhere for diarrhoea; evidence is weak.'],
   ],
+  treats: ['DIARRHOEA', 'SKIN PROBLEMS'],
+  preparation: [
+    { for: ['DIARRHOEA', 'SKIN PROBLEMS'], part: '', method: '', note: 'Used in northern Nigeria for skin eruptions and elsewhere for diarrhoea' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'SKIN-HEALING'],
   history: 'Silver spinach grows across almost all of tropical Africa, mostly as a weed of farms and roadsides. It is gathered and sold in south-western Nigeria rather than grown as a field crop.',
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'SIMPLE OVAL TO LANCE LEAF, SMOOTH EDGE, LONG STALK' },
   form: { type: 'herb', height: 0.95, stems: 1, nodes: 8, branches: 4, arrange: 'alternate', leafSize: 0.95, flower: { type: 'spike', size: 1.1, color: 3 } },

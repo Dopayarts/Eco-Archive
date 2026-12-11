@@ -11,6 +11,11 @@ EA.addSpecies('hairy-woodrose', {
     ["FODDER", "Stock graze it."],
     ["CAUTION", "Small stock get diarrhoea when they eat large amounts, and it spreads as a weed."],
   ],
+  treats: ['BURNS'],
+  preparation: [
+    { for: ['BURNS'], part: 'LEAF', method: 'POULTICE', note: 'In Nigeria the dried leaves are used as a dressing for burns.' },
+  ],
+  properties: ['WOUND-HEALING'],
   history: "In Benin it flowers in July and again from October to December.",
   leaf: { shape: 'oval', len: 1, wid: 0.35, compound: 'palmate', note: '5 HAIRY LEAFLETS' },
   form: { type: 'vine', height: 1.3, nodes: 12, leafSize: 1.2, droop: 0.3, flower: { type: 'single', size: 0.8, color: 'white' }, fruit: { type: 'berry', size: 0.7, color: 2 } },

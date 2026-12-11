@@ -11,6 +11,12 @@ EA.addSpecies('entada', {
     ["FIBRE", "Bark fibre makes rope, roof binding and mats."],
     ["CAUTION", "The stem bark is said to cause abortion."],
   ],
+  treats: ['STOMACH UPSET', 'WOUNDS'],
+  preparation: [
+    { for: ['STOMACH UPSET'], part: 'LEAF / BARK', method: 'DECOCTION', note: 'In northern Nigeria a leaf or bark brew is taken as a tonic and for stomach ache, and leaves dress wounds.' },
+    { for: ['WOUNDS'], part: 'LEAF', method: '', note: 'In northern Nigeria a leaf or bark brew is taken as a tonic and for stomach ache, and leaves dress wounds.' },
+  ],
+  properties: ['TONIC', 'DIGESTIVE', 'WOUND-HEALING'],
   history: "In Nigeria it flowers with the new leaves from February to April. It favours the lower slopes and the edges of swamps.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'pinnate', leaflets: 15, note: 'MANY SMALL LEAFLETS' },
   form: { type: 'tree', height: 0.95, trunk: 0.3, branches: 10, nodes: 5, spread: 0.42, stemW: 0.05, leafSize: 1.7, arrange: 'alternate', flower: { type: 'spike', size: 1.0, color: 3 }, fruit: { type: 'pod', size: 1.3, hang: true, color: 2 } },

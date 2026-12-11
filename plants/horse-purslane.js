@@ -10,6 +10,11 @@ EA.addSpecies('horse-purslane', {
     ["MEDICINE", "In Nigeria old leaves are used against gonorrhoea; leaves are used as a diuretic."],
     ["CAUTION", "Older leaves can cause diarrhoea or paralysis, and most livestock refuse it."],
   ],
+  treats: ['STIS'],
+  preparation: [
+    { for: ['STIS'], part: 'LEAF', method: '', note: 'In Nigeria old leaves are used against gonorrhoea' },
+  ],
+  properties: ['ANTIMICROBIAL', 'DIURETIC'],
   history: "It releases chemicals that stop other seeds, and even its own, from sprouting nearby.",
   leaf: { shape: 'round', len: 1, wid: 0.85, note: 'FLESHY ROUND LEAF' },
   form: { type: 'herb', height: 0.25, stems: 7, nodes: 6, branches: 3, arrange: 'opposite', leafSize: 0.9, droop: 0.5, flower: { type: 'single', size: 0.5, color: 2 } },

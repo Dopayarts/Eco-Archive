@@ -11,6 +11,11 @@ EA.addSpecies('uda', {
     ['TRADITIONAL', 'Used for coughs, stomach aches and after childbirth; evidence is weak.'],
     ['TIMBER', 'The straight poles are used in building.'],
   ],
+  treats: ['STOMACH UPSET', 'COUGH & COLDS', 'WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'COUGH & COLDS', 'WOMEN\'S HEALTH'], part: '', method: '', note: 'Used for coughs, stomach aches and after childbirth' },
+  ],
+  properties: ['DIGESTIVE', 'COUGH-EASING'],
   history: 'Uda pods were traded to Europe as "Negro pepper" or "grains of selim" before black pepper became cheap. They remain a market staple across West Africa.',
   leaf: { shape: 'lance', len: 1, wid: 0.3, note: 'SIMPLE NARROW LANCE LEAF, POINTED TIP, GLOSSY ABOVE, PALE BELOW' },
   form: { type: 'tree', height: 1.5, trunk: 0.6, branches: 7, nodes: 4, spread: 0.18, stemW: 0.04, leafSize: 1.3, arrange: 'alternate', droop: 0.5, flower: { type: 'single', size: 0.7, color: 3 }, fruit: { type: 'pod', size: 1, hang: true, color: 1 } },

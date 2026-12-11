@@ -9,6 +9,12 @@ EA.addSpecies('alafia', {
     ["MEDICINE", "In Nigeria a decoction is taken for rheumatic pains; in Cote d'Ivoire a leaf infusion treats malaria."],
     ["CRAFT", "The roots are used as chew sticks and the stem fibre binds roofs."],
   ],
+  treats: ['RHEUMATISM & ARTHRITIS', 'MALARIA'],
+  preparation: [
+    { for: ['RHEUMATISM & ARTHRITIS'], part: '', method: 'DECOCTION', note: 'In Nigeria a decoction is taken for rheumatic pains' },
+    { for: ['MALARIA'], part: 'LEAF', method: 'INFUSION', note: 'in Cote d\'Ivoire a leaf infusion treats malaria.' },
+  ],
+  properties: ['ANTI-INFLAMMATORY', 'ANTIMALARIAL'],
   history: "Its leaf extracts showed antifungal activity in lab tests.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'LEATHERY, OPPOSITE' },
   form: { type: 'vine', height: 1.3, nodes: 11, leafSize: 1.0, droop: 0.3, arrange: 'opposite', flower: { type: 'cluster', size: 0.7, color: 'white' }, fruit: { type: 'pod', size: 1.0, color: 2 } },

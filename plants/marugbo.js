@@ -10,6 +10,11 @@ EA.addSpecies('marugbo', {
     ["FOOD", "Leaves are blended with pepper and onion and cooked with fish or meat into marugbo black soup."],
     ["MEDICINE", "In south-west Nigeria it is used for appetite, recovery after childbirth, arthritis, rheumatism, gout and swelling."],
   ],
+  treats: ['RHEUMATISM & ARTHRITIS', 'INFLAMMATION & SWELLING', 'WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['RHEUMATISM & ARTHRITIS', 'INFLAMMATION & SWELLING', 'WOMEN\'S HEALTH'], part: '', method: '', note: 'In south-west Nigeria it is used for appetite, recovery after childbirth, arthritis, rheumatism, gout and swelling.' },
+  ],
+  properties: ['ANTI-INFLAMMATORY'],
   history: "It is popularly called magic leaf in south-western Nigeria. The Ikale, Ilaje and Apoi peoples of Ondo State value it most.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, note: 'SWEET-SMELLING LEAF' },
   form: { type: 'vine', height: 1.1, nodes: 12, leafSize: 1.0, droop: 0.3, arrange: 'opposite', flower: { type: 'cluster', size: 0.8, color: 2 }, fruit: { type: 'berry', size: 0.6, color: 1 } },

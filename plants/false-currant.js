@@ -12,6 +12,11 @@ EA.addSpecies('false-currant', {
     ["FOOD", "The red fruits are eaten."],
     ["CAUTION", "Extracts were slightly toxic to rats in tests, so take care with strong doses."],
   ],
+  treats: ['DIARRHOEA', 'RHEUMATISM & ARTHRITIS', 'TOOTHACHE & MOUTH', 'PILES'],
+  preparation: [
+    { for: ['DIARRHOEA', 'RHEUMATISM & ARTHRITIS', 'TOOTHACHE & MOUTH', 'PILES'], part: '', method: '', note: 'Used for diarrhoea, arthritis, rheumatism, piles and toothache.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'ANTI-INFLAMMATORY', 'CLEANS TEETH AND MOUTH'],
   history: "Its English name is African false currant, for its small red fruits.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, compound: 'trifoliate', note: 'THREE LEAFLETS' },
   form: { type: 'shrub', height: 1.1, branches: 6, nodes: 5, arrange: 'alternate', leafSize: 0.8, droop: 0.15, flower: { type: 'cluster', size: 0.4, color: 3 }, fruit: { type: 'berry', size: 0.4, color: 2 } },

@@ -11,6 +11,11 @@ EA.addSpecies('conkerberry', {
     ["FOOD", "Fully ripe berries are eaten."],
     ["CAUTION", "The milky sap and unripe fruit are poisonous."],
   ],
+  treats: ['HEADACHE', 'RHEUMATISM & ARTHRITIS', 'COUGH & COLDS', 'EPILEPSY & CONVULSIONS'],
+  preparation: [
+    { for: ['HEADACHE', 'RHEUMATISM & ARTHRITIS', 'COUGH & COLDS', 'EPILEPSY & CONVULSIONS'], part: '', method: '', note: 'In northern Nigeria it is used for epilepsy, headache, chest complaints and rheumatism, and as a diuretic.' },
+  ],
+  properties: ['DIURETIC', 'PAIN-RELIEVING', 'ANTI-INFLAMMATORY', 'COUGH-EASING', 'ANTICONVULSANT'],
   history: "The Hausa also call it lemun tsuntsu. In Australia the same plant is eaten as a bush food called the currant bush.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'SMALL GLOSSY LEAF IN PAIRS' },
   form: { type: 'shrub', height: 0.7, trunk: 0.05, branches: 9, nodes: 6, spread: 0.32, stemW: 0.03, leafSize: 1.0, arrange: 'opposite', flower: { type: 'single', size: 0.8, color: 3 }, fruit: { type: 'berry', size: 0.6, color: 2 } },

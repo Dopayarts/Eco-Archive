@@ -12,6 +12,11 @@ EA.addSpecies('white-thorn', {
     ["WOOD", "Used for fuel, charcoal, furniture and tool handles; its gum makes ink."],
     ["CAUTION", "Wilted leaves can hold much prussic acid and have killed cattle."],
   ],
+  treats: ['STOMACH UPSET', 'ULCERS'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'ULCERS'], part: '', method: '', note: 'In parts of Northern Nigeria it is a remedy for stomach aches and ulcers.' },
+  ],
+  properties: ['DIGESTIVE', 'ULCER-HEALING'],
   history: "Also called umbrella thorn and paperbark thorn. Its pods form at the start of the dry season, and it flowers at the end of it.",
   leaf: { shape: 'oval', len: 1, wid: 0.3, compound: 'bipinnate', note: 'TINY LEAFLETS' },
   form: { type: 'tree', height: 1.4, trunk: 0.5, branches: 9, nodes: 5, spread: 0.5, stemW: 0.08, leafSize: 1.0, arrange: 'alternate', droop: 0.1, flower: { type: 'head', size: 0.6, color: 'white' }, fruit: { type: 'pod', size: 1.0, color: 2 } },

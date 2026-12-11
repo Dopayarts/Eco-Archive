@@ -10,6 +10,12 @@ EA.addSpecies('pericopsis', {
     ["TIMBER", "The wood is traded as satin wood."],
     ["RESEARCH", "Studies in rodents found pain-relieving and anti-inflammatory effects, and Nigerian chemists have studied alkaloids from its leaves."],
   ],
+  treats: ['STOMACH UPSET', 'PAIN', 'INFLAMMATION & SWELLING'],
+  preparation: [
+    { for: ['STOMACH UPSET'], part: 'LEAF / BARK / ROOT', method: 'DECOCTION', note: 'In Ivory Coast root, bark and leaf brews are used for stomach complaints' },
+    { for: ['PAIN', 'INFLAMMATION & SWELLING'], part: 'LEAF', method: 'LAB STUDY', note: 'Studies in rodents found pain-relieving and anti-inflammatory effects, and Nigerian chemists have studied alkaloids from its leaves.' },
+  ],
+  properties: ['DIGESTIVE', 'ANTI-INFLAMMATORY', 'PAIN-RELIEVING'],
   history: "It is one of three Pericopsis species in Africa. Chemists have found alkaloids such as N-methylcytisine in it, which may explain its use in medicine.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, compound: 'pinnate', leaflets: 9, note: 'LEAFLETS IN 4-6 PAIRS, SHINY ABOVE' },
   form: { type: 'tree', height: 1.05, trunk: 0.55, branches: 9, nodes: 5, spread: 0.28, stemW: 0.06, leafSize: 1.3, arrange: 'alternate', droop: 0.15, flower: { type: 'cluster', size: 0.8, color: 3 }, fruit: { type: 'pod', size: 1.0, hang: true, color: 1 } },

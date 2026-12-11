@@ -10,6 +10,11 @@ EA.addSpecies('doussie', {
     ["MEDICINE", "In Cameroon the bark sap is used for stomach-ache and the seed cap on chapped lips."],
     ["FUEL", "The wood also makes firewood and charcoal."],
   ],
+  treats: ['STOMACH UPSET'],
+  preparation: [
+    { for: ['STOMACH UPSET'], part: 'BARK / SEED / SAP', method: 'SAP', note: 'In Cameroon the bark sap is used for stomach-ache and the seed cap on chapped lips.' },
+  ],
+  properties: ['DIGESTIVE'],
   history: "Also called apa. It is rated Vulnerable and threatened by habitat loss.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'pinnate', leaflets: 6, note: 'PINNATE LEAF, 4-8 PAIRS' },
   form: { type: 'tree', height: 1.4, trunk: 0.6, branches: 9, nodes: 5, spread: 0.3, stemW: 0.09, leafSize: 1.1, arrange: 'alternate', droop: 0.15, flower: { type: 'single', size: 0.8, color: 1 }, fruit: { type: 'pod', size: 1.1, color: 3 } },

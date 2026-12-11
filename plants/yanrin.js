@@ -11,6 +11,11 @@ EA.addSpecies('yanrin', {
     ['ANIMALS', 'In northern Nigeria it is fed to nursing cattle.'],
     ['TRADITIONAL', 'Used for fever and other complaints; animal studies hint at cholesterol-lowering effects, human evidence is lacking.'],
   ],
+  treats: ['FEVER'],
+  preparation: [
+    { for: ['FEVER'], part: '', method: '', note: 'Used for fever and other complaints' },
+  ],
+  properties: ['FEVER-REDUCING'],
   history: 'Yanrin has long been gathered wild in south-western Nigeria, where it is now also grown in beds and cut again and again over many months.',
   leaf: { shape: 'lance', len: 1, wid: 0.3, serr: 0.3, note: 'SIMPLE OBLONG LEAF, DEEPLY TOOTHED, DANDELION-LIKE' },
   form: { type: 'rosette', height: 0.6, count: 12, leafSize: 1.7, flower: { type: 'head', size: 0.9, color: 3 } },

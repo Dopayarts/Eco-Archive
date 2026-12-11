@@ -11,6 +11,11 @@ EA.addSpecies('ipomoea-eriocarpa', {
     ["FODDER", "In India it is used as fodder."],
     ["CAUTION", "The seeds contain an irritant purgative resin."],
   ],
+  treats: ['WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['WOMEN\'S HEALTH'], part: 'ROOT', method: 'DECOCTION', note: 'In Uganda a root decoction is drunk for menstrual pain and helps the drink kwete ferment.' },
+  ],
+  properties: [],
   history: "It is also used as a soil binder that smothers weeds.",
   leaf: { shape: 'heart', len: 1, wid: 0.7, note: 'HAIRY' },
   form: { type: 'vine', height: 1.0, nodes: 10, leafSize: 0.9, droop: 0.3, flower: { type: 'single', size: 0.5, color: 3 }, fruit: { type: 'berry', size: 0.4, color: 2 } },

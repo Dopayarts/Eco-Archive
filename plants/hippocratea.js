@@ -9,6 +9,11 @@ EA.addSpecies('hippocratea', {
     ["CRAFT", "In DR Congo the stems tie loads and lash oil presses."],
     ["MEDICINE", "In Congo the leaves are used for high blood pressure and the bark for dysentery."],
   ],
+  treats: ['DYSENTERY', 'HIGH BLOOD PRESSURE'],
+  preparation: [
+    { for: ['DYSENTERY', 'HIGH BLOOD PRESSURE'], part: 'LEAF / BARK', method: '', note: 'In Congo the leaves are used for high blood pressure and the bark for dysentery.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'BLOOD-PRESSURE LOWERING'],
   history: "Its wood is very hard. In West Africa it flowers from December to June.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, note: 'GLOSSY, OPPOSITE' },
   form: { type: 'vine', height: 1.4, nodes: 12, leafSize: 1.0, droop: 0.3, arrange: 'opposite', flower: { type: 'cluster', size: 0.5, color: 'yellow' }, fruit: { type: 'pod', size: 0.8, color: 2 } },

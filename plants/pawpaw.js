@@ -11,6 +11,11 @@ EA.addSpecies('pawpaw', {
     ['TRADITIONAL', 'Leaf infusions are taken for malaria and fever in folk medicine. Small studies on leaf extract and blood platelets in dengue exist; evidence is limited.'],
     ['CAUTION', 'Unripe fruit latex may trigger contractions; pregnant women are often advised to avoid it.'],
   ],
+  treats: ['MALARIA', 'FEVER'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER'], part: 'LEAF', method: 'INFUSION', note: 'Leaf infusions are taken for malaria and fever in folk medicine.' },
+  ],
+  properties: ['ANTIMALARIAL', 'FEVER-REDUCING'],
   history: 'Spanish and Portuguese sailors carried papaya from the Americas to Africa and Asia in the 1500s. It spread so well that most Nigerians think of it as a local tree, and seedlings sprout wherever seeds are thrown.',
   leaf: { shape: 'lance', len: 0.9, wid: 0.5, compound: 'palmate', leaflets: 7, serr: 0.15, note: 'PALMATELY LOBED LEAF, 7 DEEP LOBES, LONG HOLLOW STALK' },
   form: { type: 'palm', height: 1.45, trunk: 0.7, count: 8, leafSize: 1.9, droop: 0.35, stemW: 0.06, flower: { type: 'cluster', size: 0.8, color: 3 }, fruit: { type: 'big', size: 0.9, color: 1 } },

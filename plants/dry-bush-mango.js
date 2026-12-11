@@ -10,6 +10,11 @@ EA.addSpecies('dry-bush-mango', {
     ["TRADE", "Nigeria is the main importing country for the kernels."],
     ["MEDICINE", "The fresh bark is used against scabies, diarrhoea and toothache."],
   ],
+  treats: ['DIARRHOEA', 'SKIN PROBLEMS', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['DIARRHOEA', 'SKIN PROBLEMS', 'TOOTHACHE & MOUTH'], part: 'BARK', method: '', note: 'The fresh bark is used against scabies, diarrhoea and toothache.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'SKIN-HEALING', 'CLEANS TEETH AND MOUTH'],
   history: "Also called bitter bush mango and dry-season bush mango. It flowers at the end of the rains, unlike its sweet-fruited cousin.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'SIMPLE OBOVATE LEAF, 10-14 CM' },
   form: { type: 'tree', height: 1.3, trunk: 0.55, branches: 9, nodes: 5, spread: 0.3, stemW: 0.08, leafSize: 1.2, arrange: 'alternate', droop: 0.15, flower: { type: 'cluster', size: 0.7, color: 3 }, fruit: { type: 'big', size: 1.1, color: 1 } },

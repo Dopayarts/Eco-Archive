@@ -10,6 +10,11 @@ EA.addSpecies('musizi', {
     ["WOOD", "In Africa it is kept for timber and fuel, and the leaves feed livestock."],
     ["MEDICINE", "The bark is used as a purgative and diuretic in Africa."],
   ],
+  treats: ['CONSTIPATION'],
+  preparation: [
+    { for: ['CONSTIPATION'], part: 'BARK', method: '', note: 'The bark is used as a purgative and diuretic in Africa.' },
+  ],
+  properties: ['DIURETIC', 'LAXATIVE'],
   history: "Also called umbrella tree; musizi is its trade name. It starts flowering when only a few years old.",
   leaf: { shape: 'oval', len: 1, wid: 0.4, note: 'TOOTHED' },
   form: { type: 'tree', height: 1.5, trunk: 0.55, branches: 9, nodes: 5, spread: 0.4, stemW: 0.09, leafSize: 1.0, arrange: 'opposite', droop: 0.15, flower: { type: 'cluster', size: 0.4, color: 1 }, fruit: { type: 'berry', size: 0.7, color: 3 } },

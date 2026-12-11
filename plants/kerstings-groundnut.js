@@ -10,6 +10,11 @@ EA.addSpecies('kerstings-groundnut', {
     ["MEDICINE", "The Igbo use it for dysentery, fever and diabetes."],
     ["FODDER", "Leaves and stems feed livestock."],
   ],
+  treats: ['FEVER', 'DYSENTERY', 'DIABETES'],
+  preparation: [
+    { for: ['FEVER', 'DYSENTERY', 'DIABETES'], part: '', method: '', note: 'The Igbo use it for dysentery, fever and diabetes.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTI-DIARRHOEAL', 'BLOOD-SUGAR LOWERING'],
   history: "Kersting's groundnut is an old West African crop now grown less. IITA in Ibadan keeps seed of it.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, compound: 'trifoliate', leaflets: 3, note: 'THREE SMALL OVAL LEAFLETS' },
   form: { type: 'herb', height: 0.35, stems: 6, nodes: 5, branches: 3, arrange: 'alternate', leafSize: 1.3, droop: 0.4, flower: { type: 'single', size: 0.7, color: 3 } },

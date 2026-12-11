@@ -10,6 +10,12 @@ EA.addSpecies('catclaw-mimosa', {
     ["FUEL", "Dried stems are gathered as firewood around reservoirs."],
     ["CAUTION", "One of the world's 100 worst invasive species; it forms thorny thickets along rivers and dams. Do not plant it."],
   ],
+  treats: ['DIARRHOEA', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['DIARRHOEA'], part: '', method: '', note: 'In tropical Africa it is used as a tonic and for diarrhoea' },
+    { for: ['TOOTHACHE & MOUTH'], part: 'SEED', method: '', note: 'the seed is used for tooth troubles.' },
+  ],
+  properties: ['TONIC', 'ANTI-DIARRHOEAL', 'CLEANS TEETH AND MOUTH'],
   history: "Linnaeus described it twice, as two species, because its leaves vary; the names were later merged. In northern Australia it now covers about 80,000 hectares of floodplain.",
   leaf: { shape: 'blade', len: 1, wid: 0.25, compound: 'bipinnate', leaflets: 17, note: 'BIPINNATE LEAF THAT FOLDS WHEN TOUCHED' },
   form: { type: 'shrub', height: 0.95, branches: 6, nodes: 6, trunk: 0.2, spread: 0.4, arrange: 'alternate', leafSize: 0.9, droop: 0.25, flower: { type: 'head', size: 0.9, color: 3 }, fruit: { type: 'pod', size: 0.9, color: 1 } },

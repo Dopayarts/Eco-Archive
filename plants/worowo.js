@@ -10,6 +10,11 @@ EA.addSpecies('worowo', {
     ["MEDICINE", "Yoruba healers use the leaf juice to stop bleeding from cuts."],
     ["MARKET", "The leaves are now scarce and sell for several times the price of amaranth or ewedu."],
   ],
+  treats: ['WOUNDS', 'BLEEDING'],
+  preparation: [
+    { for: ['WOUNDS', 'BLEEDING'], part: 'LEAF', method: 'JUICE', note: 'Yoruba healers use the leaf juice to stop bleeding from cuts.' },
+  ],
+  properties: ['WOUND-HEALING', 'STOPS BLEEDING'],
   history: "A Yoruba saying holds that worowo soup does not need meat. The plant is also tied to old Yoruba rites against smallpox.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, serr: 0.15, note: 'FLESHY, GLOSSY LEAF, SOMETIMES LOBED' },
   form: { type: 'vine', height: 1.0, nodes: 12, leafSize: 1.3, droop: 0.3, arrange: 'alternate', flower: { type: 'cluster', size: 0.9, color: 3 } },

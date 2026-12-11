@@ -11,6 +11,12 @@ EA.addSpecies('danta', {
     ["TEETH", "Twigs are chewing sticks for teeth and gums."],
     ["MEDICINE", "The leaves are used for mouth problems, and the bark gives fibre."],
   ],
+  treats: ['TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['TOOTHACHE & MOUTH'], part: 'STEM', method: 'CHEWED', note: 'Twigs are chewing sticks for teeth and gums.' },
+    { for: ['TOOTHACHE & MOUTH'], part: 'LEAF', method: '', note: 'The leaves are used for mouth problems, and the bark gives fibre.' },
+  ],
+  properties: ['CLEANS TEETH AND MOUTH'],
   history: "It fruits from December to March. It is rated Vulnerable and becoming rare from habitat loss.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'SIMPLE LEAF' },
   form: { type: 'tree', height: 1.4, trunk: 0.65, branches: 8, nodes: 5, spread: 0.28, stemW: 0.08, leafSize: 1.2, arrange: 'alternate', droop: 0.15, flower: { type: 'single', size: 0.6, color: 3 }, fruit: { type: 'berry', size: 0.8, color: 1 } },

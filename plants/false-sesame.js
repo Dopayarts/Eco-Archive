@@ -11,6 +11,12 @@ EA.addSpecies('false-sesame', {
     ["MEDICINE", "A decoction is used for diarrhoea, and leaf juice for sore eyes."],
     ["FODDER", "Camels, cattle, goats and sheep eat it."],
   ],
+  treats: ['DIARRHOEA', 'WOUNDS', 'EYE PROBLEMS'],
+  preparation: [
+    { for: ['DIARRHOEA'], part: 'LEAF', method: 'DECOCTION', note: 'A decoction is used for diarrhoea, and leaf juice for sore eyes.' },
+    { for: ['WOUNDS', 'EYE PROBLEMS'], part: 'LEAF', method: 'JUICE', note: 'A decoction is used for diarrhoea, and leaf juice for sore eyes.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'WOUND-HEALING'],
   history: "Its seeds sprout with the first rains, and fruits ripen about six weeks after flowering.",
   leaf: { shape: 'lance', len: 1, wid: 0.4, note: 'TOOTHED LEAF' },
   form: { type: 'herb', height: 0.6, branches: 5, nodes: 6, arrange: 'opposite', leafSize: 0.7, droop: 0.2, flower: { type: 'single', size: 0.6, color: 2 }, fruit: { type: 'pod', size: 0.4, color: 1 } },

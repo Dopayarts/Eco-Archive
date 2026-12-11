@@ -11,6 +11,11 @@ EA.addSpecies('lannea-barteri', {
     ["BEES", "Its flowers feed bees for honey."],
     ["WOOD", "The wood makes mortars, firewood and charcoal."],
   ],
+  treats: ['STOMACH UPSET'],
+  preparation: [
+    { for: ['STOMACH UPSET'], part: 'BARK', method: 'DECOCTION', note: 'Among the Igbo a bark decoction is drunk as a stomachic.' },
+  ],
+  properties: ['DIGESTIVE'],
   history: "The bark gum turns white and crumbly in the air.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, compound: 'pinnate', note: 'VELVETY LEAFLETS' },
   form: { type: 'tree', height: 1.4, trunk: 0.55, branches: 8, nodes: 5, spread: 0.22, stemW: 0.08, leafSize: 1.0, arrange: 'alternate', droop: 0.15, flower: { type: 'spike', size: 0.5, color: 3 }, fruit: { type: 'berry', size: 0.4, color: 1 } },

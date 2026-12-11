@@ -11,6 +11,12 @@ EA.addSpecies('willow-boscia', {
     ["MEDICINE", "Root decoctions treat diarrhoea, and the leaves are put on wounds."],
     ["CAUTION", "Its roasted roots have been called toxic, and in Niger the roots go into arrow poison."],
   ],
+  treats: ['DIARRHOEA', 'WOUNDS'],
+  preparation: [
+    { for: ['DIARRHOEA'], part: 'ROOT', method: 'DECOCTION', note: 'Root decoctions treat diarrhoea, and the leaves are put on wounds.' },
+    { for: ['WOUNDS'], part: 'LEAF', method: 'POULTICE', note: 'Root decoctions treat diarrhoea, and the leaves are put on wounds.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'WOUND-HEALING'],
   history: "Also called willow-leaved boscia. In West Africa it flowers in the first part of the dry season, and birds eat its fruit.",
   leaf: { shape: 'lance', len: 1.2, wid: 0.2, note: 'WILLOW-LIKE' },
   form: { type: 'tree', height: 1.1, trunk: 0.4, branches: 8, nodes: 5, spread: 0.4, stemW: 0.08, leafSize: 1.0, arrange: 'alternate', droop: 0.5, flower: { type: 'spike', size: 0.5, color: 1 }, fruit: { type: 'berry', size: 0.6, color: 'yellow' } },

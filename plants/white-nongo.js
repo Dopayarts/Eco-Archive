@@ -10,6 +10,11 @@ EA.addSpecies('white-nongo', {
     ["WOOD", "In Uganda the wood is used for furniture, and it gives firewood and charcoal."],
     ["SHADE", "It is grown as a shade tree, and its root nodules fix nitrogen."],
   ],
+  treats: ['FEVER', 'PAIN'],
+  preparation: [
+    { for: ['FEVER', 'PAIN'], part: 'BARK', method: 'POULTICE', note: 'In southern Nigeria the bark is applied to treat fever and pain.' },
+  ],
+  properties: ['FEVER-REDUCING', 'PAIN-RELIEVING'],
   history: "White nongo is its trade name in Uganda. It is often confused with Albizia zygia.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, compound: 'bipinnate', note: 'LOPSIDED LEAFLETS' },
   form: { type: 'tree', height: 1.5, trunk: 0.55, branches: 9, nodes: 5, spread: 0.5, stemW: 0.09, leafSize: 1.1, arrange: 'alternate', droop: 0.1, flower: { type: 'head', size: 0.7, color: 'white' }, fruit: { type: 'pod', size: 1.0, color: 2 } },

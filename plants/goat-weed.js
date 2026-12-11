@@ -10,6 +10,12 @@ EA.addSpecies('goat-weed', {
     ['TRADITIONAL', 'Leaves are squeezed onto cuts and used for fever and stomach upsets. Lab studies show antibacterial activity.'],
     ['CAUTION', 'Contains pyrrolizidine alkaloids that can harm the liver; not for drinking regularly.'],
   ],
+  treats: ['FEVER', 'STOMACH UPSET', 'WOUNDS', 'INFECTIONS'],
+  preparation: [
+    { for: ['FEVER', 'STOMACH UPSET', 'WOUNDS'], part: 'LEAF', method: 'JUICE', note: 'Leaves are squeezed onto cuts and used for fever and stomach upsets.' },
+    { for: ['INFECTIONS'], part: '', method: 'LAB STUDY', note: 'Lab studies show antibacterial activity.' },
+  ],
+  properties: ['FEVER-REDUCING', 'DIGESTIVE', 'WOUND-HEALING', 'ANTIBACTERIAL'],
   history: 'Goat weed came from the Americas and spread across the tropics as a weed. It was given the Yoruba name imi esu, and it is also the parent of the garden flower floss flower.',
   leaf: { shape: 'oval', len: 1, wid: 0.65, serr: 0.15, note: 'SIMPLE OVAL LEAF, ROUND-TOOTHED, HAIRY' },
   form: { type: 'herb', height: 0.7, stems: 2, nodes: 6, branches: 3, arrange: 'opposite', leafSize: 0.9, flower: { type: 'cluster', size: 1, color: 3 } },

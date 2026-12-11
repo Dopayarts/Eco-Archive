@@ -10,6 +10,12 @@ EA.addSpecies('strophanthus', {
     ["MEDICINE", "In Nigeria leaf and stem brews are used for fever, as a laxative and on sores; root brews for rheumatism."],
     ["CAUTION", "The seeds hold strophanthin, a heart poison absorbed through wounds; they can kill."],
   ],
+  treats: ['FEVER', 'CONSTIPATION', 'WOUNDS', 'RHEUMATISM & ARTHRITIS'],
+  preparation: [
+    { for: ['FEVER', 'CONSTIPATION', 'WOUNDS'], part: 'LEAF / STEM', method: 'DECOCTION', note: 'In Nigeria leaf and stem brews are used for fever, as a laxative and on sores' },
+    { for: ['RHEUMATISM & ARTHRITIS'], part: 'ROOT', method: 'DECOCTION', note: 'root brews for rheumatism.' },
+  ],
+  properties: ['LAXATIVE', 'FEVER-REDUCING', 'WOUND-HEALING', 'ANTI-INFLAMMATORY'],
   history: "The explorer Baikie recorded its use by the Nupe of Nigeria in the 19th century. Its strophanthin was later used as a heart drug.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'HAIRY OVAL LEAF IN PAIRS' },
   form: { type: 'vine', height: 1.1, nodes: 12, leafSize: 1.5, droop: 0.3, flower: { type: 'single', size: 1.2, color: 3 }, fruit: { type: 'pod', size: 1.1, color: 2 } },

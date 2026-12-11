@@ -11,6 +11,11 @@ EA.addSpecies('wild-sorrel', {
     ["FODDER", "Grazed by livestock, especially camels, and its stems give fibre."],
     ["CAUTION", "Eaten in excess it can bloat cattle, and its leaves hold cardiac glycosides."],
   ],
+  treats: ['JAUNDICE & LIVER'],
+  preparation: [
+    { for: ['JAUNDICE & LIVER'], part: '', method: '', note: 'also taken as a tonic and for jaundice.' },
+  ],
+  properties: ['TONIC', 'LIVER-PROTECTING'],
   history: "Also called false roselle. It is a wild cousin of the roselle used for zobo.",
   leaf: { shape: 'oval', len: 1, wid: 0.7, compound: 'palmate', note: '3-7 LOBED LEAF' },
   form: { type: 'shrub', height: 0.9, branches: 5, nodes: 6, arrange: 'alternate', leafSize: 0.8, droop: 0.2, flower: { type: 'single', size: 0.7, color: 'yellow' }, fruit: { type: 'pod', size: 0.4, color: 1 } },

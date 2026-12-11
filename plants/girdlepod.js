@@ -10,6 +10,11 @@ EA.addSpecies('girdlepod', {
     ["MEDICINE", "In West Africa its leaves are used for toothache, headache, wounds, liver disease, leprosy and dysentery."],
     ["CAUTION", "Strong leaf extracts made mice sleepy and slow."],
   ],
+  treats: ['DYSENTERY', 'WOUNDS', 'SKIN PROBLEMS', 'HEADACHE', 'JAUNDICE & LIVER', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['DYSENTERY', 'WOUNDS', 'SKIN PROBLEMS', 'HEADACHE', 'JAUNDICE & LIVER', 'TOOTHACHE & MOUTH'], part: 'LEAF', method: '', note: 'In West Africa its leaves are used for toothache, headache, wounds, liver disease, leprosy and dysentery.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'WOUND-HEALING', 'SKIN-HEALING', 'PAIN-RELIEVING', 'LIVER-PROTECTING', 'CLEANS TEETH AND MOUTH'],
   history: "Also called tropical girdlepod, and once named Mitracarpus villosus.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, note: 'SMALL LEAF' },
   form: { type: 'herb', height: 0.35, branches: 4, nodes: 6, arrange: 'opposite', leafSize: 0.6, droop: 0.15, flower: { type: 'head', size: 0.35, color: 'white' }, fruit: { type: 'berry', size: 0.15, color: 2 } },

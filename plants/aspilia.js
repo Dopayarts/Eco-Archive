@@ -10,6 +10,12 @@ EA.addSpecies('aspilia', {
     ["MEDICINE", "Crushed leaves are pressed on fresh cuts to stop bleeding; in rat studies leaf extracts shortened bleeding time and sped wound healing."],
     ["CAUTION", "Evidence is from animal tests only, not people."],
   ],
+  treats: ['WOUNDS', 'BLEEDING'],
+  preparation: [
+    { for: ['WOUNDS', 'BLEEDING'], part: 'LEAF', method: 'JUICE', note: 'Crushed leaves are pressed on fresh cuts to stop bleeding' },
+    { for: ['WOUNDS', 'BLEEDING'], part: 'LEAF', method: 'LAB STUDY', note: 'in rat studies leaf extracts shortened bleeding time and sped wound healing.' },
+  ],
+  properties: ['WOUND-HEALING', 'STOPS BLEEDING'],
   history: "Aspilia is called the haemorrhage plant because of its traditional use on fresh wounds. Researchers in Nigeria tested this use in 2007.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, serr: 0.1, note: 'ROUGH LANCE LEAF, BRISTLY, OPPOSITE PAIRS' },
   form: { type: 'herb', height: 0.85, stems: 2, nodes: 7, branches: 2, arrange: 'opposite', leafSize: 1.3, droop: 0.25, flower: { type: 'head', size: 1.3, color: 3 } },

@@ -10,6 +10,12 @@ EA.addSpecies('chewing-stick', {
     ["RESEARCH", "Nigerian studies of the stem found low levels of anti-nutrients, which suits its use in the mouth."],
     ["FOREST", "It grows wild in lowland rainforest and is rated Least Concern."],
   ],
+  treats: ['TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['TOOTHACHE & MOUTH'], part: 'STEM', method: 'CHEWED', note: 'Its twigs are among the most used chewing sticks for cleaning teeth across its range, including Akwa Ibom.' },
+    { for: ['TOOTHACHE & MOUTH'], part: 'STEM', method: 'LAB STUDY', note: 'Nigerian studies of the stem found low levels of anti-nutrients, which suits its use in the mouth.' },
+  ],
+  properties: ['CLEANS TEETH AND MOUTH'],
   history: "It was described in 1868 and named after the German botanist Gustav Mann, who collected plants in West Africa.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'ELLIPTICAL LEATHERY LEAF IN PAIRS' },
   form: { type: 'tree', height: 0.95, trunk: 0.25, branches: 10, nodes: 6, spread: 0.38, stemW: 0.06, leafSize: 1.2, arrange: 'opposite', droop: 0.3, flower: { type: 'single', size: 0.9, color: 1 }, fruit: { type: 'berry', size: 0.9, color: 2 } },

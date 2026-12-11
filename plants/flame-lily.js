@@ -11,6 +11,11 @@ EA.addSpecies('flame-lily', {
     ["GARDEN", "A popular ornamental climber."],
     ["CAUTION", "Every part is poisonous, the tubers most of all (colchicine). Tubers mistaken for yam or sweet potato have killed people."],
   ],
+  treats: ['WORMS', 'RHEUMATISM & ARTHRITIS', 'SNAKEBITE & STINGS'],
+  preparation: [
+    { for: ['WORMS', 'RHEUMATISM & ARTHRITIS', 'SNAKEBITE & STINGS'], part: '', method: '', note: 'Used in traditional medicine for gout, arthritis, snakebite and worms' },
+  ],
+  properties: ['ANTHELMINTIC (EXPELS WORMS)', 'ANTI-INFLAMMATORY', 'ANTIDOTE'],
   history: "It is the national flower of Zimbabwe. In 1947 Queen Elizabeth II was given a diamond brooch shaped like it on a visit to what was then Rhodesia.",
   leaf: { shape: 'lance', len: 1, wid: 0.3, note: 'NARROW LEAF ENDING IN A CURLING TENDRIL' },
   form: { type: 'vine', height: 1.2, nodes: 12, leafSize: 1.2, droop: 0.3, arrange: 'alternate', flower: { type: 'single', size: 1.4, color: 3 }, fruit: { type: 'pod', size: 0.8, color: 2 } },

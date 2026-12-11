@@ -8,6 +8,11 @@ EA.addSpecies('wireweed', {
   uses: [
     ["MEDICINE", "Used in remedies for fever, headache and skin complaints; leaves from Ikorodu, Lagos have been tested in the lab."],
   ],
+  treats: ['FEVER', 'SKIN PROBLEMS', 'HEADACHE'],
+  preparation: [
+    { for: ['FEVER', 'SKIN PROBLEMS', 'HEADACHE'], part: '', method: '', note: 'Used in remedies for fever, headache and skin complaints' },
+  ],
+  properties: ['FEVER-REDUCING', 'SKIN-HEALING', 'PAIN-RELIEVING'],
   history: "Wireweed dominates roadsides, pastures and wasteland in the tropics. It is also known as broomweed.",
   leaf: { shape: 'lance', len: 1, wid: 0.3, serr: 0.15, note: 'NARROW LANCE LEAF, TOOTHED EDGE' },
   form: { type: 'shrub', height: 0.8, trunk: 0.1, branches: 10, nodes: 7, spread: 0.3, stemW: 0.02, leafSize: 1.0, arrange: 'alternate', flower: { type: 'single', size: 0.8, color: 3 } },

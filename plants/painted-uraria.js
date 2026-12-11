@@ -10,6 +10,12 @@ EA.addSpecies('painted-uraria', {
     ["MEDICINE", "In Nigeria the leaves are used for child malaria and as an antiseptic, and leaf juice hardens skin against cuts."],
     ["CAUTION", "In Nigeria the dried leaf powder is used to bring on uterine contractions leading to abortion; avoid in pregnancy."],
   ],
+  treats: ['MALARIA', 'WOUNDS', 'SKIN PROBLEMS', 'INFECTIONS'],
+  preparation: [
+    { for: ['MALARIA', 'INFECTIONS'], part: 'LEAF', method: '', note: 'In Nigeria the leaves are used for child malaria and as an antiseptic, and leaf juice hardens skin against cuts.' },
+    { for: ['WOUNDS', 'SKIN PROBLEMS'], part: 'LEAF', method: 'JUICE', note: 'In Nigeria the leaves are used for child malaria and as an antiseptic, and leaf juice hardens skin against cuts.' },
+  ],
+  properties: ['ANTIMICROBIAL', 'ANTIMALARIAL', 'WOUND-HEALING', 'SKIN-HEALING'],
   history: "Its Hausa names include kaskaifi and dakushe. It is known as the wizardry or sleight-of-hand herb, and is used in charms.",
   leaf: { shape: 'lance', len: 1.3, wid: 0.25, compound: 'pinnate', note: 'PATTERNED' },
   form: { type: 'herb', height: 0.9, branches: 4, nodes: 7, arrange: 'alternate', leafSize: 0.9, droop: 0.15, flower: { type: 'spike', size: 0.8, color: 3 }, fruit: { type: 'pod', size: 0.4, color: 2 } },

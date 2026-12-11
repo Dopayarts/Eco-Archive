@@ -11,6 +11,11 @@ EA.addSpecies('odundun', {
     ['TRADITIONAL', 'Leaf juice is used for ear aches, wounds, coughs and convulsions. Evidence is weak.'],
     ['CAUTION', 'Like other kalanchoes it may contain heart-active compounds.'],
   ],
+  treats: ['WOUNDS', 'COUGH & COLDS', 'EAR PROBLEMS', 'EPILEPSY & CONVULSIONS'],
+  preparation: [
+    { for: ['WOUNDS', 'COUGH & COLDS', 'EAR PROBLEMS', 'EPILEPSY & CONVULSIONS'], part: 'LEAF', method: 'JUICE', note: 'Leaf juice is used for ear aches, wounds, coughs and convulsions.' },
+  ],
+  properties: ['WOUND-HEALING', 'COUGH-EASING', 'ANTICONVULSANT'],
   history: 'Odundun is one of the plants most often named in Yoruba herbal and spiritual tradition, kept in pots by houses and shrines.',
   leaf: { shape: 'round', len: 1, wid: 0.75, serr: 0.15, note: 'THICK FLESHY BROAD LEAF, ROUND-TOOTHED EDGE' },
   form: { type: 'herb', height: 0.7, stems: 1, nodes: 5, branches: 0, arrange: 'opposite', leafSize: 1.2, flower: { type: 'cluster', size: 1, color: 3 } },

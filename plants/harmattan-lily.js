@@ -11,6 +11,12 @@ EA.addSpecies('harmattan-lily', {
     ["ORNAMENT", "It is grown as an ornamental."],
     ["CAUTION", "It is also called poison bulb, and its extracts tested toxic in a lab brine-shrimp test."],
   ],
+  treats: ['WOUNDS', 'SKIN PROBLEMS', 'RHEUMATISM & ARTHRITIS', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['WOUNDS', 'SKIN PROBLEMS'], part: '', method: 'DECOCTION', note: 'In southeastern Nigeria a decoction or poultice is used on skin sores, wounds and boils' },
+    { for: ['RHEUMATISM & ARTHRITIS', 'COUGH & COLDS'], part: '', method: '', note: 'in the southwest it is used for cough and rheumatism.' },
+  ],
+  properties: ['WOUND-HEALING', 'SKIN-HEALING', 'ANTI-INFLAMMATORY', 'COUGH-EASING'],
   history: "Also called St Christopher's lily.",
   leaf: { shape: 'blade', len: 1.4, wid: 0.25, note: 'STRAP-SHAPED' },
   form: { type: 'rosette', height: 0.6, count: 8, leafSize: 1.7, pitch: [0.9, 1.4], droop: 0.25, flower: { type: 'umbel', size: 1.6, color: 'white' } },

@@ -46,6 +46,11 @@ Create `plants/<id>.js` (id: lowercase-with-dashes). Copy the structure of `plan
 - `beds`: perennials `[{ plantedDay: -720 }]`; annuals `[{ sowDay: <today's archive day - 25> }]`
   so they arrive in leafy growth. Today's archive day:
   `node -e "console.log(Math.floor((Date.now() - Date.UTC(2026, 9, 8, 17)) / 3.6e6))"`
+- Remedy fields (used by the illness search and the DISEASE TREATMENT section): after writing
+  the record, run `node tools/remedies.cjs <id> ...`. It reads `uses` and adds `treats`,
+  `preparation` and `properties` under them. Read what it wrote and correct it by hand where the
+  reading is wrong (an illness missed, a part or method mixed up); keep the `note` as the source
+  sentence. A plant with no medicinal use gets no fields.
 - Add the id to the list in `plants/index.js` (and to `photos: [...]` if it has photos).
 - Tick its line in `plants/CANDIDATES.md` (`- [x]`), or add a ticked line for an inbox plant.
 

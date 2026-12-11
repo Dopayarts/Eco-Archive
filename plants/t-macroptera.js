@@ -11,6 +11,12 @@ EA.addSpecies('t-macroptera', {
     ["DYE", "Parts of the tree make dye and perfume."],
     ["RESEARCH", "Studies at Ilorin found its bark extract showed no harm in rats at high doses."],
   ],
+  treats: ['FEVER', 'DYSENTERY', 'WOUNDS', 'RHEUMATISM & ARTHRITIS', 'PNEUMONIA & TB', 'DIABETES', 'JAUNDICE & LIVER'],
+  preparation: [
+    { for: ['FEVER', 'DYSENTERY', 'RHEUMATISM & ARTHRITIS', 'PNEUMONIA & TB', 'DIABETES', 'JAUNDICE & LIVER'], part: 'TUBER', method: '', note: 'Used for hepatitis, dysentery, fever, tuberculosis, rheumatism and diabetes, and to wash sores.' },
+    { for: ['WOUNDS'], part: 'TUBER', method: 'BATH', note: 'Used for hepatitis, dysentery, fever, tuberculosis, rheumatism and diabetes, and to wash sores.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTI-DIARRHOEAL', 'WOUND-HEALING', 'ANTI-INFLAMMATORY', 'ANTIBACTERIAL', 'BLOOD-SUGAR LOWERING', 'LIVER-PROTECTING'],
   history: "Its name macroptera means large wings, for its big winged fruit.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'SIMPLE LEAF' },
   form: { type: 'tree', height: 1.0, trunk: 0.5, branches: 8, nodes: 5, spread: 0.3, stemW: 0.08, leafSize: 0.85, arrange: 'alternate', droop: 0.15, flower: { type: 'spike', size: 0.5, color: 3 }, fruit: { type: 'pod', size: 1.1, color: 1 } },

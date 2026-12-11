@@ -9,6 +9,12 @@ EA.addSpecies('datura', {
     ["MEDICINE", "In Nigeria dried leaves with salt and pepper are burned and the smoke breathed for asthma; crushed leaves are put on swellings."],
     ["CAUTION", "All parts hold scopolamine and hyoscyamine. It causes hallucinations, coma and deaths, often in young people who take the seeds."],
   ],
+  treats: ['ASTHMA', 'INFLAMMATION & SWELLING'],
+  preparation: [
+    { for: ['ASTHMA'], part: 'LEAF', method: 'INHALED', note: 'In Nigeria dried leaves with salt and pepper are burned and the smoke breathed for asthma' },
+    { for: ['INFLAMMATION & SWELLING'], part: 'LEAF', method: 'POULTICE', note: 'crushed leaves are put on swellings.' },
+  ],
+  properties: ['COUGH-EASING', 'ANTI-INFLAMMATORY'],
   history: "In Nigeria its alkaloid content was found to be highest in the hot dry season and lowest in the rains.",
   leaf: { shape: 'oval', len: 1, wid: 0.75, serr: 0.15, note: 'BROAD LEAF, A FEW ANGLES' },
   form: { type: 'herb', height: 0.75, stems: 4, nodes: 6, branches: 4, arrange: 'alternate', leafSize: 1.4, droop: 0.3, flower: { type: 'single', size: 1.6, color: 3 }, fruit: { type: 'big', size: 0.7, color: 2 } },

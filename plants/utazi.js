@@ -11,6 +11,12 @@ EA.addSpecies('utazi', {
     ['TRADITIONAL', 'Taken for stomach upsets, cough and to manage blood sugar. Animal studies suggest blood-sugar effects; human evidence is limited.'],
     ['CAUTION', 'People on diabetes medicine should be careful with large amounts.'],
   ],
+  treats: ['STOMACH UPSET', 'COUGH & COLDS', 'DIABETES'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'COUGH & COLDS', 'DIABETES'], part: '', method: '', note: 'Taken for stomach upsets, cough and to manage blood sugar.' },
+    { for: ['DIABETES'], part: '', method: 'LAB STUDY', note: 'Animal studies suggest blood-sugar effects' },
+  ],
+  properties: ['DIGESTIVE', 'COUGH-EASING', 'BLOOD-SUGAR LOWERING'],
   history: 'Utazi has long been gathered from forest edges in south-eastern Nigeria. Demand in towns has led farmers to grow it on stakes and fences in home gardens.',
   leaf: { shape: 'heart', len: 1, wid: 0.75, note: 'SIMPLE BROAD OVAL LEAF, HEART-SHAPED BASE, POINTED TIP, SMOOTH EDGE' },
   form: { type: 'vine', height: 1.2, nodes: 10, leafSize: 0.95, droop: 0.4, arrange: 'opposite', flower: { type: 'cluster', size: 0.7, color: 2 }, fruit: { type: 'pod', size: 1, hang: true, color: 1 } },

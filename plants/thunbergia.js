@@ -11,6 +11,12 @@ EA.addSpecies('thunbergia', {
     ["MEDICINE", "Leaves are put on the head for headache, and leaf sap is used for sore eyes and piles."],
     ["CAUTION", "Some people get skin rashes from it, and it can smother other plants."],
   ],
+  treats: ['WOUNDS', 'HEADACHE', 'EYE PROBLEMS', 'PILES'],
+  preparation: [
+    { for: ['WOUNDS', 'EYE PROBLEMS', 'PILES'], part: 'LEAF / SAP', method: 'SAP', note: 'Leaves are put on the head for headache, and leaf sap is used for sore eyes and piles.' },
+    { for: ['HEADACHE'], part: 'LEAF', method: 'POULTICE', note: 'Leaves are put on the head for headache, and leaf sap is used for sore eyes and piles.' },
+  ],
+  properties: ['WOUND-HEALING', 'PAIN-RELIEVING'],
   history: "Also called black-eyed Susan vine. Children use its fruit as a spinning top.",
   leaf: { shape: 'heart', len: 1, wid: 0.6, note: 'HAIRY LEAF' },
   form: { type: 'vine', height: 1.0, branches: 3, nodes: 8, arrange: 'opposite', leafSize: 0.7, droop: 0.2, flower: { type: 'single', size: 0.6, color: 'yellow' }, fruit: { type: 'pod', size: 0.3, color: 2 } },

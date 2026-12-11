@@ -9,6 +9,11 @@ EA.addSpecies('west-african-aloe', {
     ['TRADITIONAL', 'Leaf gel and sap are used on burns, wounds and skin complaints, like aloe vera.'],
     ['ORNAMENT', 'Planted in gardens and on graves.'],
   ],
+  treats: ['WOUNDS', 'BURNS', 'SKIN PROBLEMS'],
+  preparation: [
+    { for: ['WOUNDS', 'BURNS', 'SKIN PROBLEMS'], part: 'LEAF / SAP', method: 'SAP', note: 'Leaf gel and sap are used on burns, wounds and skin complaints, like aloe vera.' },
+  ],
+  properties: ['WOUND-HEALING', 'SKIN-HEALING'],
   history: 'This is Nigeria\'s own aloe, growing wild on rocky outcrops and dry savanna, unlike the imported aloe vera of gardens. Older books call it Aloe barteri.',
   leaf: { shape: 'lance', len: 1, wid: 0.22, serr: 0.15, note: 'THICK SWORD-SHAPED FLESHY LEAF, TOOTHED EDGES, PALE SPOTS' },
   form: { type: 'rosette', height: 0.75, count: 14, leafSize: 2.0, flower: { type: 'spike', size: 1.1, color: 2 } },

@@ -10,6 +10,13 @@ EA.addSpecies('white-rubber-vine', {
     ["RUBBER", "It was a major rubber source for Nigeria, Ghana and Sierra Leone in the early 1900s."],
     ["MEDICINE", "Leaf brews are used for malaria, bark for worms, and roots for gonorrhoea."],
   ],
+  treats: ['MALARIA', 'WORMS', 'STIS'],
+  preparation: [
+    { for: ['MALARIA'], part: 'LEAF', method: 'DECOCTION', note: 'Leaf brews are used for malaria, bark for worms, and roots for gonorrhoea.' },
+    { for: ['WORMS'], part: 'BARK', method: '', note: 'Leaf brews are used for malaria, bark for worms, and roots for gonorrhoea.' },
+    { for: ['STIS'], part: 'ROOT', method: '', note: 'Leaf brews are used for malaria, bark for worms, and roots for gonorrhoea.' },
+  ],
+  properties: ['ANTIMALARIAL', 'ANTHELMINTIC (EXPELS WORMS)', 'ANTIMICROBIAL'],
   history: "Its underground rhizome survives bush fires. The latex was also mixed with strophanthus seed for arrow poison.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'GLOSSY LEAF, PALE MIDRIB' },
   form: { type: 'vine', height: 1.15, nodes: 13, leafSize: 1.6, droop: 0.3, flower: { type: 'cluster', size: 0.8, color: 3 }, fruit: { type: 'big', size: 0.9, color: 3 } },

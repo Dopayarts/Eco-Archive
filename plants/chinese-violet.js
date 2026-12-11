@@ -12,6 +12,11 @@ EA.addSpecies('chinese-violet', {
     ["FARM", "It is a cover plant in orchards and forage for goats and sheep."],
     ["CAUTION", "Sheep that eat too much can bloat."],
   ],
+  treats: ['ASTHMA'],
+  preparation: [
+    { for: ['ASTHMA'], part: 'LEAF', method: '', note: 'In Nigeria the leaves are used to treat asthma.' },
+  ],
+  properties: ['COUGH-EASING'],
   history: "Also called tropical primrose. It can go from seedling to scattering seed in just eight weeks.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'OPPOSITE LEAF, 3-8 CM' },
   form: { type: 'herb', height: 0.5, branches: 5, nodes: 6, arrange: 'opposite', leafSize: 0.85, droop: 0.15, flower: { type: 'spike', size: 0.8, color: 3 }, fruit: { type: 'pod', size: 0.4, color: 2 } },

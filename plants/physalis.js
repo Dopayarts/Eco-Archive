@@ -10,6 +10,11 @@ EA.addSpecies('physalis', {
     ["FOOD", "In Kano State the berries are eaten, as in Chad, Kenya, Tanzania and Uganda."],
     ["MEDICINE", "Its extract held back bacteria in a lab study."],
   ],
+  treats: ['INFECTIONS'],
+  preparation: [
+    { for: ['INFECTIONS'], part: '', method: 'LAB STUDY', note: 'Its extract held back bacteria in a lab study.' },
+  ],
+  properties: ['ANTIMICROBIAL'],
   history: "Its lanterns have purple ribs and veins.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'TOOTHED LEAF' },
   form: { type: 'herb', height: 0.7, branches: 5, nodes: 6, arrange: 'alternate', leafSize: 0.8, droop: 0.2, flower: { type: 'single', size: 0.3, color: 'yellow' }, fruit: { type: 'berry', size: 0.5, color: 3 } },

@@ -11,6 +11,11 @@ EA.addSpecies('dry-zone-cedar', {
     ["TIMBER", "Valued for fine joinery and furniture; twigs are chewing sticks and the bark gives a brown dye."],
     ["CAUTION", "In Nigeria its bark is an ingredient of arrow poison."],
   ],
+  treats: ['WORMS', 'SLEEPING SICKNESS'],
+  preparation: [
+    { for: ['WORMS', 'SLEEPING SICKNESS'], part: 'LEAF / BARK', method: '', note: 'In Nigeria the bark treats sleeping sickness in livestock and the leaves are given against worms.' },
+  ],
+  properties: ['ANTHELMINTIC (EXPELS WORMS)', 'ANTIPARASITIC'],
   history: "Also called hard cedar-mahogany. It is the only species in its genus.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, compound: 'pinnate', leaflets: 10, note: 'PINNATE LEAF, 8-18 LEAFLETS' },
   form: { type: 'tree', height: 1.0, trunk: 0.45, branches: 8, nodes: 5, spread: 0.32, stemW: 0.07, leafSize: 1.0, arrange: 'alternate', droop: 0.15, flower: { type: 'cluster', size: 0.6, color: 3 }, fruit: { type: 'pod', size: 0.9, color: 1 } },

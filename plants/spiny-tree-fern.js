@@ -9,6 +9,11 @@ EA.addSpecies('spiny-tree-fern', {
     ["MEDICINE", "An infusion of the pith and young leaves is used for stomach complaints, to ease childbirth and against tapeworms."],
     ["CAUTION", "The trunk and frond stalks carry sharp spines."],
   ],
+  treats: ['STOMACH UPSET', 'WORMS', 'WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'WORMS', 'WOMEN\'S HEALTH'], part: 'LEAF / STEM', method: 'INFUSION', note: 'An infusion of the pith and young leaves is used for stomach complaints, to ease childbirth and against tapeworms.' },
+  ],
+  properties: ['DIGESTIVE', 'ANTHELMINTIC (EXPELS WORMS)'],
   history: "Also called spiny tree fern and sheshino. It grows by streams in mountain forest from 350 to 2,000 m.",
   leaf: { shape: 'lance', len: 1, wid: 0.3, compound: 'bipinnate', note: 'FROND, 3 TIMES CUT' },
   form: { type: 'palm', height: 1.4, trunk: 0.5, count: 12, leafSize: 2.0, droop: 0.5, stemW: 0.06, flower: { type: 'none' } },

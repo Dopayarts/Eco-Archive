@@ -10,6 +10,11 @@ EA.addSpecies('gotu-kola', {
     ["MEDICINE", "It is widely used for skin problems and minor wounds; in India it is a tonic."],
     ["CAUTION", "Large or long-term doses can be toxic, and supplements have been linked to skin rashes and liver problems."],
   ],
+  treats: ['WOUNDS', 'SKIN PROBLEMS'],
+  preparation: [
+    { for: ['WOUNDS', 'SKIN PROBLEMS'], part: '', method: '', note: 'It is widely used for skin problems and minor wounds' },
+  ],
+  properties: ['WOUND-HEALING', 'SKIN-HEALING', 'TONIC'],
   history: "Also called Asiatic or Indian pennywort. It grows and flowers all year, and Madagascar exports it for medicine.",
   leaf: { shape: 'round', len: 0.7, wid: 0.75, note: 'SCALLOPED' },
   form: { type: 'rosette', height: 0.25, count: 9, leafSize: 0.8, pitch: [0.4, 1.0], droop: 0.1, flower: { type: 'umbel', size: 0.3, color: 3 } },

@@ -11,6 +11,11 @@ EA.addSpecies('mistletoe', {
     ['ECOLOGY', 'Flowers and berries feed sunbirds and other birds, especially in the dry season.'],
     ['FARMING', 'A serious pest on cocoa, kola and citrus, which it weakens.'],
   ],
+  treats: ['DIABETES', 'HIGH BLOOD PRESSURE'],
+  preparation: [
+    { for: ['DIABETES', 'HIGH BLOOD PRESSURE'], part: 'LEAF', method: 'DECOCTION', note: 'Leaves are boiled for high blood pressure and diabetes' },
+  ],
+  properties: ['BLOOD-SUGAR LOWERING', 'BLOOD-PRESSURE LOWERING'],
   history: 'Afomo is well known in Yoruba herbal medicine. Studies in Plateau State found mistletoes on most locust bean trees, visited by over fifty bird species.',
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'SIMPLE OVAL LEAF, THICK AND LEATHERY, SMOOTH EDGE' },
   form: { type: 'shrub', height: 0.75, branches: 7, nodes: 4, trunk: 0.35, spread: 0.35, arrange: 'opposite', leafSize: 0.9, flower: { type: 'cluster', size: 1, color: 2 }, fruit: { type: 'berry', size: 0.6, color: 3 } },

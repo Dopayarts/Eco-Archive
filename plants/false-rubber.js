@@ -10,6 +10,12 @@ EA.addSpecies('false-rubber', {
     ["WOOD", "The wood is carved into combs, handles and small utensils."],
     ["CAUTION", "Its alkaloids can affect the heart and nerves, and the latex has been used as arrow and fish poison."],
   ],
+  treats: ['DIARRHOEA', 'DYSENTERY', 'MALARIA', 'FEVER'],
+  preparation: [
+    { for: ['DIARRHOEA', 'DYSENTERY'], part: 'BARK', method: 'DECOCTION', note: 'Bark brews are used for dysentery and diarrhoea' },
+    { for: ['MALARIA', 'FEVER'], part: 'LEAF / BARK / STEM', method: '', note: 'stem bark and leaves for fever and malaria.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'ANTIMALARIAL', 'FEVER-REDUCING'],
   history: "Its bark is sold as kurchi or conessi bark, after the alkaloid conessine. It sheds its leaves at the end of the dry season and flowers briefly as new ones come.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'OVAL LEAF IN PAIRS' },
   form: { type: 'tree', height: 1.15, trunk: 0.45, branches: 11, nodes: 6, spread: 0.34, stemW: 0.06, leafSize: 1.8, arrange: 'opposite', flower: { type: 'cluster', size: 1.0, color: 3 }, fruit: { type: 'pod', size: 1.4, hang: true, color: 2 } },

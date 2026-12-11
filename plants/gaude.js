@@ -11,6 +11,12 @@ EA.addSpecies('gaude', {
     ["MEDICINE", "In northern Nigeria decoctions are used for gonorrhoea, stomach trouble and loss of appetite; the Hausa use roots and fruits as an aphrodisiac."],
     ["CAUTION", "A rat study found its stem bark extract harmed the liver and kidneys; use with care."],
   ],
+  treats: ['STOMACH UPSET', 'STIS', 'MEN\'S HEALTH'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'STIS'], part: '', method: 'DECOCTION', note: 'In northern Nigeria decoctions are used for gonorrhoea, stomach trouble and loss of appetite' },
+    { for: ['MEN\'S HEALTH'], part: 'ROOT / FRUIT', method: '', note: 'the Hausa use roots and fruits as an aphrodisiac.' },
+  ],
+  properties: ['DIGESTIVE', 'ANTIMICROBIAL', 'APHRODISIAC'],
   history: "It is a cousin of the gardenia and aqualla already in the archive.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'GLOSSY LEATHERY LEAF' },
   form: { type: 'shrub', height: 0.7, branches: 7, nodes: 5, trunk: 0.3, spread: 0.3, arrange: 'opposite', leafSize: 0.7, droop: 0.1, flower: { type: 'single', size: 0.9, color: 3 }, fruit: { type: 'berry', size: 0.9, color: 3 } },

@@ -10,6 +10,11 @@ EA.addSpecies('wild-medlar', {
     ["MEDICINE", "Roots and bark are used in traditional medicine; in Tanzania a root extract treats worms."],
     ["WOOD", "It gives timber for tool handles and carving, plus firewood and charcoal; bees visit the flowers."],
   ],
+  treats: ['WORMS'],
+  preparation: [
+    { for: ['WORMS'], part: 'ROOT', method: '', note: 'in Tanzania a root extract treats worms.' },
+  ],
+  properties: ['ANTHELMINTIC (EXPELS WORMS)'],
   history: "Also called common wild medlar and Spanish-tamarind. Its fruit takes 6-8 months to ripen.",
   leaf: { shape: 'oval', len: 1.1, wid: 0.6, note: 'OPPOSITE' },
   form: { type: 'tree', height: 1.0, trunk: 0.35, branches: 9, nodes: 5, spread: 0.5, stemW: 0.07, leafSize: 1.0, arrange: 'opposite', droop: 0.2, flower: { type: 'cluster', size: 0.5, color: 1 }, fruit: { type: 'big', size: 0.6, color: 'yellow' } },

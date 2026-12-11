@@ -10,6 +10,12 @@ EA.addSpecies('sicklebush', {
     ["WOOD", "The dense wood burns slowly and makes tool handles, walking sticks and posts."],
     ["MEDICINE", "In West Africa the roots are used as a diuretic and for worms; root or leaf brews are used for malaria and snakebite."],
   ],
+  treats: ['WORMS', 'MALARIA', 'SNAKEBITE & STINGS'],
+  preparation: [
+    { for: ['WORMS'], part: 'ROOT', method: '', note: 'In West Africa the roots are used as a diuretic and for worms' },
+    { for: ['MALARIA', 'SNAKEBITE & STINGS'], part: 'LEAF / ROOT', method: 'DECOCTION', note: 'root or leaf brews are used for malaria and snakebite.' },
+  ],
+  properties: ['DIURETIC', 'ANTHELMINTIC (EXPELS WORMS)', 'ANTIMALARIAL', 'ANTIDOTE'],
   history: "It is also called Chinese lantern tree after its flowers. In Cuba, where it was introduced, it has spread over millions of acres of farmland.",
   leaf: { shape: 'oval', len: 1, wid: 0.4, compound: 'pinnate', leaflets: 15, note: 'TWICE-DIVIDED, TINY LEAFLETS' },
   form: { type: 'shrub', height: 0.9, trunk: 0.2, branches: 9, nodes: 6, spread: 0.38, stemW: 0.035, leafSize: 1.6, arrange: 'alternate', flower: { type: 'spike', size: 1.0, color: 2 }, fruit: { type: 'pod', size: 0.8, color: 2 } },

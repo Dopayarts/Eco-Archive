@@ -10,6 +10,12 @@ EA.addSpecies('tetracera', {
     ["RESEARCH", "Nigerian scientists have tested its roots in diabetes studies."],
     ["FOREST", "It climbs in the wet forests of West and Central Africa."],
   ],
+  treats: ['DIABETES'],
+  preparation: [
+    { for: ['DIABETES'], part: '', method: '', note: 'In West Africa, particularly Nigeria, it is used to manage diabetes.' },
+    { for: ['DIABETES'], part: 'ROOT', method: 'LAB STUDY', note: 'Nigerian scientists have tested its roots in diabetes studies.' },
+  ],
+  properties: ['BLOOD-SUGAR LOWERING'],
   history: "It was first described by Willdenow in 1799. Its roots, not its leaves, are the part used in medicine.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, serr: 0.15, note: 'SIMPLE ROUGH LEAF' },
   form: { type: 'vine', height: 1.2, nodes: 12, leafSize: 1.2, droop: 0.3, arrange: 'alternate', flower: { type: 'cluster', size: 0.7, color: 3 } },

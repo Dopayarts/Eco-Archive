@@ -11,6 +11,12 @@ EA.addSpecies('bush-mallow', {
     ["FOOD", "Its leaves and flowers are cooked as a vegetable."],
     ["CRAFT", "Stems are chew sticks and give fibre for cord and baskets."],
   ],
+  treats: ['FEVER', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['FEVER'], part: 'ROOT', method: 'INFUSION', note: 'In Nigeria its root infusion is a cooling drink for fever, the bark a diuretic, and the seeds a cough remedy.' },
+    { for: ['COUGH & COLDS'], part: 'BARK / SEED', method: '', note: 'In Nigeria its root infusion is a cooling drink for fever, the bark a diuretic, and the seeds a cough remedy.' },
+  ],
+  properties: ['DIURETIC', 'FEVER-REDUCING', 'COUGH-EASING'],
   history: "Also called country mallow. In Benin it flowers and fruits all year.",
   leaf: { shape: 'heart', len: 1, wid: 0.8, note: 'TOOTHED LEAF' },
   form: { type: 'shrub', height: 1.0, branches: 6, nodes: 6, arrange: 'alternate', leafSize: 0.9, droop: 0.2, flower: { type: 'single', size: 0.5, color: 'yellow' }, fruit: { type: 'berry', size: 0.4, color: 1 } },

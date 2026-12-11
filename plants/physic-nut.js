@@ -12,6 +12,11 @@ EA.addSpecies('physic-nut', {
     ['FUEL', 'The seed oil was promoted as a biodiesel crop in the 2000s.'],
     ['CAUTION', 'The seeds are poisonous; children have been made seriously ill by eating them.'],
   ],
+  treats: ['WOUNDS', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['WOUNDS', 'TOOTHACHE & MOUTH'], part: 'SAP', method: 'SAP', note: 'The sap is dabbed on mouth sores and wounds' },
+  ],
+  properties: ['WOUND-HEALING', 'CLEANS TEETH AND MOUTH'],
   history: 'Physic nut spread from the Americas with Portuguese traders and became a hedge plant all over West Africa. Its Yoruba name lapalapa is shared with related Jatropha species.',
   leaf: { shape: 'heart', len: 1, wid: 0.9, note: 'BROAD HEART-SHAPED LEAF, 3-5 SHALLOW LOBES, LONG STALK' },
   form: { type: 'shrub', height: 1.15, branches: 4, nodes: 4, trunk: 0.45, spread: 0.26, stemW: 0.035, arrange: 'alternate', leafSize: 1.3, flower: { type: 'cluster', size: 0.8, color: 3 }, fruit: { type: 'berry', size: 0.9, hang: true, color: 2 } },

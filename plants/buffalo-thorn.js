@@ -11,6 +11,11 @@ EA.addSpecies('buffalo-thorn', {
     ["MEDICINE", "In East Africa the roots are used for snakebite."],
     ["CAUTION", "Its hooked thorns snag skin and clothing."],
   ],
+  treats: ['SNAKEBITE & STINGS'],
+  preparation: [
+    { for: ['SNAKEBITE & STINGS'], part: 'ROOT', method: '', note: 'In East Africa the roots are used for snakebite.' },
+  ],
+  properties: ['ANTIDOTE'],
   history: "Also called Cape thorn. Its bark holds 12-15% tannin, and the wood is used for fuel and fences.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'SIMPLE' },
   form: { type: 'tree', height: 1.3, trunk: 0.45, branches: 9, nodes: 5, spread: 0.4, stemW: 0.08, leafSize: 1.0, arrange: 'alternate', droop: 0.2, flower: { type: 'cluster', size: 0.6, color: 'yellow' }, fruit: { type: 'berry', size: 0.8, color: 3 } },

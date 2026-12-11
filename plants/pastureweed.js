@@ -10,6 +10,11 @@ EA.addSpecies('pastureweed', {
     ["RESEARCH", "Leaves collected in Ibadan have been studied in Nigerian labs."],
     ["OTHER", "It is also eaten as food and used as a soap source."],
   ],
+  treats: ['DYSENTERY', 'WOUNDS', 'RHEUMATISM & ARTHRITIS'],
+  preparation: [
+    { for: ['DYSENTERY', 'WOUNDS', 'RHEUMATISM & ARTHRITIS'], part: '', method: '', note: 'Used in tropical medicine for sores, wounds, rheumatism and dysentery.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'WOUND-HEALING', 'ANTI-INFLAMMATORY'],
   history: "Its genus name means small cup. Its five stamens join at the base into a thin cup.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'DIAMOND-SHAPED, POINTED AT BOTH ENDS' },
   form: { type: 'herb', height: 0.45, stems: 4, nodes: 6, branches: 3, arrange: 'opposite', leafSize: 0.7, droop: 0.4, flower: { type: 'spike', size: 0.8, color: 2 } },

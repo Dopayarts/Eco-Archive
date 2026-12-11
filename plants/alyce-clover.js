@@ -9,6 +9,11 @@ EA.addSpecies('alyce-clover', {
     ["FODDER", "A high-protein fodder; in Niger it is sold in markets."],
     ["MEDICINE", "In Nigeria it is used as a wound medicine."],
   ],
+  treats: ['WOUNDS'],
+  preparation: [
+    { for: ['WOUNDS'], part: '', method: '', note: 'In Nigeria it is used as a wound medicine.' },
+  ],
+  properties: ['WOUND-HEALING'],
   history: "Also called false moneywort. It flowers in the rainy season and fruits about a month later.",
   leaf: { shape: 'oval', len: 1, wid: 0.35, note: 'SINGLE LEAFLET' },
   form: { type: 'herb', height: 0.45, branches: 5, nodes: 6, arrange: 'alternate', leafSize: 0.6, droop: 0.25, flower: { type: 'spike', size: 0.4, color: 2 }, fruit: { type: 'pod', size: 0.3, color: 1 } },

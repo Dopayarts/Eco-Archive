@@ -11,6 +11,11 @@ EA.addSpecies('barwood', {
     ["WOOD", "The wood makes wheel rims, tool handles and pestles."],
     ["MEDICINE", "Bark extracts are used for diarrhoea and dysentery."],
   ],
+  treats: ['DIARRHOEA', 'DYSENTERY'],
+  preparation: [
+    { for: ['DIARRHOEA', 'DYSENTERY'], part: 'BARK', method: '', note: 'Bark extracts are used for diarrhoea and dysentery.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL'],
   history: "In the Sahel it flowers between January and June.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, compound: 'pinnate', note: '5-7 LEAFLETS' },
   form: { type: 'shrub', height: 1.1, branches: 7, nodes: 5, arrange: 'alternate', leafSize: 0.8, droop: 0.15, flower: { type: 'spike', size: 0.5, color: 3 }, fruit: { type: 'pod', size: 0.6, color: 3 } },

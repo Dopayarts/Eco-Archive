@@ -12,6 +12,11 @@ EA.addSpecies('trema', {
     ["MEDICINE", "Leaves and bark are used for cough and asthma."],
     ["FUEL", "The soft wood burns quickly and makes a good fire starter."],
   ],
+  treats: ['COUGH & COLDS', 'ASTHMA'],
+  preparation: [
+    { for: ['COUGH & COLDS', 'ASTHMA'], part: 'LEAF / BARK', method: '', note: 'Leaves and bark are used for cough and asthma.' },
+  ],
+  properties: ['COUGH-EASING'],
   history: "A pioneer tree of forest edges and cleared land, it shades young hardwoods as forest regrows.",
   leaf: { shape: 'lance', len: 1, wid: 0.4, note: 'TOOTHED LEAF, HAIRY BELOW' },
   form: { type: 'tree', height: 1.2, trunk: 0.5, branches: 9, nodes: 5, spread: 0.3, stemW: 0.07, leafSize: 1.0, arrange: 'alternate', droop: 0.2, flower: { type: 'cluster', size: 0.4, color: 2 }, fruit: { type: 'berry', size: 0.4, color: 1 } },

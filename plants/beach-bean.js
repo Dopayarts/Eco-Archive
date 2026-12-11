@@ -11,6 +11,11 @@ EA.addSpecies('beach-bean', {
     ["MEDICINE", "Leaves are used for rheumatism and boils; in Lagos it is listed as a medicinal creeper."],
     ["CAUTION", "The root is bitter and purgative, so eat only young, well-cooked seeds."],
   ],
+  treats: ['SKIN PROBLEMS', 'RHEUMATISM & ARTHRITIS'],
+  preparation: [
+    { for: ['SKIN PROBLEMS', 'RHEUMATISM & ARTHRITIS'], part: 'LEAF', method: 'DECOCTION', note: 'Leaves are used for rheumatism and boils' },
+  ],
+  properties: ['SKIN-HEALING', 'ANTI-INFLAMMATORY'],
   history: "Also called bay bean and seaside jack-bean. It flowers and fruits all year.",
   leaf: { shape: 'round', len: 1, wid: 0.9, compound: 'trifoliate', note: 'THREE ROUND LEAFLETS' },
   form: { type: 'vine', height: 0.5, branches: 4, nodes: 7, arrange: 'alternate', leafSize: 0.9, droop: 0.3, flower: { type: 'spike', size: 0.7, color: 2 }, fruit: { type: 'pod', size: 0.8, color: 2 } },

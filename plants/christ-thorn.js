@@ -11,6 +11,11 @@ EA.addSpecies('christ-thorn', {
     ["WOOD", "Its termite-resistant timber, firewood and branches for fencing are valued."],
     ["MEDICINE", "Roots are used for headaches and a leaf boil for wounds."],
   ],
+  treats: ['WOUNDS', 'SKIN PROBLEMS', 'HEADACHE'],
+  preparation: [
+    { for: ['WOUNDS', 'SKIN PROBLEMS', 'HEADACHE'], part: 'LEAF / ROOT', method: 'DECOCTION', note: 'Roots are used for headaches and a leaf boil for wounds.' },
+  ],
+  properties: ['WOUND-HEALING', 'SKIN-HEALING', 'PAIN-RELIEVING'],
   history: "Its name spina-christi means Christ thorn. Its leaves also feed livestock.",
   leaf: { shape: 'oval', len: 0.6, wid: 0.35, note: 'DOWNY BELOW' },
   form: { type: 'tree', height: 1.0, trunk: 0.4, branches: 9, nodes: 6, spread: 0.5, stemW: 0.07, leafSize: 0.6, arrange: 'alternate', droop: 0.4, flower: { type: 'cluster', size: 0.3, color: 2 }, fruit: { type: 'berry', size: 0.45, color: 2 } },

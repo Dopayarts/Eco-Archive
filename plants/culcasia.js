@@ -10,6 +10,12 @@ EA.addSpecies('culcasia', {
     ["SCENT", "Its fragrant leaves are a source of coumarin, a perfume ingredient."],
     ["CAUTION", "The sap irritates skin and is used as a fish poison."],
   ],
+  treats: ['STOMACH UPSET', 'TOOTHACHE & MOUTH', 'EAR PROBLEMS', 'ULCERS'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'TOOTHACHE & MOUTH', 'EAR PROBLEMS'], part: '', method: '', note: 'Used for earache, toothache, stomach-ache and nausea' },
+    { for: ['ULCERS'], part: 'LEAF', method: '', note: 'leaves are laid on ulcers.' },
+  ],
+  properties: ['DIGESTIVE', 'CLEANS TEETH AND MOUTH', 'ULCER-HEALING'],
   history: "It grows on wet river banks and fringing forest.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, note: 'LEAF WITH COUMARIN SCENT' },
   form: { type: 'vine', height: 1.0, nodes: 12, leafSize: 1.0, droop: 0.3, arrange: 'alternate', flower: { type: 'spike', size: 0.6, color: 3 }, fruit: { type: 'berry', size: 0.6, color: 1 } },

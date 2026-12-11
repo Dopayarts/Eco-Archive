@@ -10,6 +10,11 @@ EA.addSpecies('peregun', {
     ["BOUNDARY", "Planted across West Africa to mark land boundaries and graves."],
     ["MEDICINE", "Root decoctions are used in Yoruba medicine for stomach pains."],
   ],
+  treats: ['STOMACH UPSET'],
+  preparation: [
+    { for: ['STOMACH UPSET'], part: 'ROOT', method: 'DECOCTION', note: 'Root decoctions are used in Yoruba medicine for stomach pains.' },
+  ],
+  properties: ['DIGESTIVE'],
   history: "Dracaena stems mark boundaries and funeral sites in West Africa; the Horniman Museum holds a dracaena stem from an Anang shrine.",
   leaf: { shape: 'blade', len: 1, wid: 0.12, note: 'LONG STRAP-SHAPED LEAF, IN TUFTS AT BRANCH TIPS' },
   form: { type: 'palm', height: 1.3, trunk: 0.55, count: 14, leafSize: 1.6, droop: 0.35, stemW: 0.06, flower: { type: 'plume', size: 1.0, color: 3 }, fruit: { type: 'berry', size: 1.6, color: 2 } },

@@ -10,6 +10,12 @@ EA.addSpecies('running-pop', {
     ["FOOD", "The ripe fruit and young leaves are eaten."],
     ["CAUTION", "It is listed as toxic: goats in Brazil have been poisoned by high levels of cyanide in it."],
   ],
+  treats: ['SKIN PROBLEMS', 'HEADACHE', 'ASTHMA'],
+  preparation: [
+    { for: ['SKIN PROBLEMS', 'HEADACHE'], part: 'LEAF', method: 'POULTICE', note: 'A leaf and fruit decoction is used for asthma, and a leaf paste for headache and skin disease.' },
+    { for: ['ASTHMA'], part: 'LEAF / FRUIT', method: 'DECOCTION', note: 'A leaf and fruit decoction is used for asthma, and a leaf paste for headache and skin disease.' },
+  ],
+  properties: ['SKIN-HEALING', 'PAIN-RELIEVING', 'COUGH-EASING'],
   history: "Also called stinking passion flower and wild passion fruit. The flowers open in the morning and close before noon.",
   leaf: { shape: 'tri', len: 1, wid: 0.9, note: 'SMELLY WHEN CRUSHED' },
   form: { type: 'vine', height: 1.2, nodes: 12, leafSize: 1.1, droop: 0.3, flower: { type: 'single', size: 0.9, color: 'white' }, fruit: { type: 'berry', size: 0.8, color: 2 } },

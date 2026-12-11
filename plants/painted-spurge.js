@@ -10,6 +10,12 @@ EA.addSpecies('painted-spurge', {
     ["MEDICINE", "Used in Nigerian traditional medicine for constipation, bronchitis and asthma; Igbo cooks add the leaves to yam porridge as a purgative."],
     ["CAUTION", "The milky latex is toxic; sensitive people can react strongly to it, with skin rashes or worse."],
   ],
+  treats: ['CONSTIPATION', 'COUGH & COLDS', 'ASTHMA'],
+  preparation: [
+    { for: ['CONSTIPATION', 'COUGH & COLDS', 'ASTHMA'], part: '', method: '', note: 'Used in Nigerian traditional medicine for constipation, bronchitis and asthma' },
+    { for: ['CONSTIPATION'], part: 'LEAF', method: '', note: 'Igbo cooks add the leaves to yam porridge as a purgative.' },
+  ],
+  properties: ['LAXATIVE', 'COUGH-EASING'],
   history: "It was spread through South and Southeast Asia as an ornamental and became a weed of cotton fields there. In its native Brazil some populations have become resistant to weedkillers.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'VARIABLE LEAF; UPPER LEAVES RED AT THE BASE' },
   form: { type: 'herb', height: 0.7, stems: 3, nodes: 6, branches: 3, arrange: 'alternate', leafSize: 1.1, droop: 0.2, flower: { type: 'cluster', size: 0.7, color: 2 } },

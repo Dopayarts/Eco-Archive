@@ -10,6 +10,11 @@ EA.addSpecies('inoi-nut', {
     ["WOOD", "Its timber is used for furniture, plywood and canoes."],
     ["MEDICINE", "Bark powder is put on wounds and skin diseases."],
   ],
+  treats: ['WOUNDS', 'SKIN PROBLEMS'],
+  preparation: [
+    { for: ['WOUNDS', 'SKIN PROBLEMS'], part: 'BARK', method: 'POULTICE', note: 'Bark powder is put on wounds and skin diseases.' },
+  ],
+  properties: ['WOUND-HEALING', 'SKIN-HEALING'],
   history: "Also called African brazil nut; the timber is traded as ovoga. Trees fruit about every second year, and farmers protect them.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, note: 'GLOSSY, LEATHERY' },
   form: { type: 'tree', height: 1.6, trunk: 0.6, branches: 9, nodes: 5, spread: 0.35, stemW: 0.1, leafSize: 1.1, arrange: 'alternate', droop: 0.2, flower: { type: 'spike', size: 0.5, color: 'white' }, fruit: { type: 'big', size: 0.8, color: 1 } },

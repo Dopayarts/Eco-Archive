@@ -12,6 +12,11 @@ EA.addSpecies('bermuda-grass', {
     ["RITUAL", "It is a Yoruba herb for Esu (Elegba), and in India it is used in worship."],
     ["CAUTION", "Some kinds can make cyanide when heavily fertilised, and frosted grass can harm livestock."],
   ],
+  treats: ['STOMACH UPSET'],
+  preparation: [
+    { for: ['STOMACH UPSET'], part: 'LEAF', method: 'JUICE', note: 'Leaf juice is used in folk medicine for digestive complaints.' },
+  ],
+  properties: ['DIGESTIVE'],
   history: "Also called Bahama grass, couch grass and dog's tooth grass. It flowers all through the growing season.",
   leaf: { shape: 'blade', len: 1, wid: 0.06, note: 'GRASS BLADE' },
   form: { type: 'grass', height: 0.4, count: 20, stems: 5, droop: 0.4, flower: { type: 'plume', size: 0.4, color: 1 }, fruit: { type: 'berry', size: 0.15, color: 2 } },

@@ -10,6 +10,11 @@ EA.addSpecies('lantana', {
     ["GARDEN", "Grown as a tough ornamental that draws butterflies and birds."],
     ["CAUTION", "Toxic to livestock and a serious farm weed. Eating its leaves or fruit may harm the liver; leaves can irritate skin."],
   ],
+  treats: ['MALARIA', 'FEVER', 'SKIN PROBLEMS', 'RHEUMATISM & ARTHRITIS', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER', 'SKIN PROBLEMS', 'RHEUMATISM & ARTHRITIS', 'COUGH & COLDS'], part: '', method: '', note: 'Used traditionally for fevers, malaria, coughs, rheumatism and skin problems.' },
+  ],
+  properties: ['ANTIMALARIAL', 'FEVER-REDUCING', 'SKIN-HEALING', 'ANTI-INFLAMMATORY', 'COUGH-EASING'],
   history: "Also called wild sage and red sage. One plant can make up to 12,000 fruits.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, note: 'ROUGH LEAF, STRONG SMELL' },
   form: { type: 'shrub', height: 0.75, branches: 7, nodes: 6, trunk: 0.2, spread: 0.4, arrange: 'opposite', leafSize: 0.7, droop: 0.25, flower: { type: 'umbel', size: 0.9, color: 1 }, fruit: { type: 'berry', size: 0.5, color: 3 } },

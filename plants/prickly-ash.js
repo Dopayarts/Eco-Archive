@@ -10,6 +10,13 @@ EA.addSpecies('prickly-ash', {
     ["MEDICINE", "Used across West Africa for malaria, fever, sickle cell anaemia and toothache; in southern Nigeria a bark and root brew is used against cancer."],
     ["FOOD", "Leaves and seeds flavour food."],
   ],
+  treats: ['TOOTHACHE & MOUTH', 'MALARIA', 'FEVER', 'ANAEMIA', 'SICKLE CELL', 'CANCER'],
+  preparation: [
+    { for: ['TOOTHACHE & MOUTH'], part: 'ROOT / STEM', method: 'CHEWED', note: 'Roots and young twigs are chewed as chewing sticks.' },
+    { for: ['MALARIA', 'FEVER', 'ANAEMIA', 'SICKLE CELL', 'TOOTHACHE & MOUTH'], part: '', method: '', note: 'Used across West Africa for malaria, fever, sickle cell anaemia and toothache' },
+    { for: ['CANCER'], part: 'BARK / ROOT', method: 'DECOCTION', note: 'in southern Nigeria a bark and root brew is used against cancer.' },
+  ],
+  properties: ['CLEANS TEETH AND MOUTH', 'ANTIMALARIAL', 'FEVER-REDUCING', 'BLOOD-BUILDING', 'ANTI-SICKLING', 'STUDIED AGAINST CANCER'],
   history: "Also called Senegal prickly-ash, candlewood and toothache bark. Its resinous branches were used as ceremonial torches.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'pinnate', leaflets: 6, note: 'LEAFLETS SMELL OF PEPPER' },
   form: { type: 'tree', height: 1.2, trunk: 0.55, branches: 7, nodes: 6, spread: 0.22, stemW: 0.07, leafSize: 1.5, arrange: 'alternate', droop: 0.1, flower: { type: 'cluster', size: 0.6, color: 3 }, fruit: { type: 'berry', size: 0.4, color: 1 } },

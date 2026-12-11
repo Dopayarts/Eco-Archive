@@ -11,6 +11,11 @@ EA.addSpecies('natal-indigo', {
     ["FARM", "It is grazed by stock and grown as green manure in tea, coffee and rubber plantations."],
     ["MEDICINE", "In Ghana a leaf extract is given for diabetes. A study there found it may affect the immune system."],
   ],
+  treats: ['DIABETES'],
+  preparation: [
+    { for: ['DIABETES'], part: 'LEAF', method: '', note: 'In Ghana a leaf extract is given for diabetes.' },
+  ],
+  properties: ['BLOOD-SUGAR LOWERING'],
   history: "Also called Bengal indigo and Java indigo. Plants can flower 3 months after sowing.",
   leaf: { shape: 'oval', len: 0.6, wid: 0.3, compound: 'pinnate', note: '7-21 LEAFLETS' },
   form: { type: 'shrub', height: 0.9, branches: 7, nodes: 6, trunk: 0.2, spread: 0.35, arrange: 'spiral', leafSize: 0.6, flower: { type: 'spike', size: 0.4, color: 3 }, fruit: { type: 'pod', size: 0.4, color: 2 } },

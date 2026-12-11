@@ -11,6 +11,11 @@ EA.addSpecies('wild-custard-apple', {
     ["MEDICINE", "Bark and roots are used in traditional remedies for diarrhoea, toothache and snakebite."],
     ["CRAFT", "The wood makes tool handles and poles; leaves stuff mattresses."],
   ],
+  treats: ['DIARRHOEA', 'TOOTHACHE & MOUTH', 'SNAKEBITE & STINGS'],
+  preparation: [
+    { for: ['DIARRHOEA', 'TOOTHACHE & MOUTH', 'SNAKEBITE & STINGS'], part: 'BARK / ROOT', method: '', note: 'Bark and roots are used in traditional remedies for diarrhoea, toothache and snakebite.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'CLEANS TEETH AND MOUTH', 'ANTIDOTE'],
   history: "A wild relative of the soursop and sugar apple, it is gathered rather than farmed, and its fruits ripen in the early rains when other food is scarce.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'SIMPLE OVAL LEAF, SOFT, BLUISH-GREEN, ROUNDED TIP' },
   form: { type: 'shrub', height: 1.0, trunk: 0.3, branches: 7, nodes: 4, spread: 0.3, stemW: 0.04, leafSize: 1.5, arrange: 'alternate', flower: { type: 'single', size: 1.1, color: 3 }, fruit: { type: 'big', size: 0.9, hang: true, color: 2 } },
