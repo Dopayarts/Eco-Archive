@@ -11,6 +11,13 @@ EA.addSpecies('ifon', {
     ["MEDICINE", "Roots are used for asthma, diabetes and rheumatism; leaves for convulsions, jaundice and mental illness."],
     ["SCALP", "In Ibadan the seeds are mixed with black soap for children's scalp infections."],
   ],
+  treats: ['TOOTHACHE & MOUTH', 'RHEUMATISM & ARTHRITIS', 'ASTHMA', 'DIABETES', 'JAUNDICE & LIVER', 'EPILEPSY & CONVULSIONS', 'SLEEP & NERVES'],
+  preparation: [
+    { for: ['TOOTHACHE & MOUTH'], part: 'ROOT / STEM', method: 'CHEWED', note: 'In western Nigeria the stem and roots are chewing sticks.' },
+    { for: ['RHEUMATISM & ARTHRITIS', 'ASTHMA', 'DIABETES'], part: 'ROOT', method: '', note: 'Roots are used for asthma, diabetes and rheumatism' },
+    { for: ['JAUNDICE & LIVER', 'EPILEPSY & CONVULSIONS', 'SLEEP & NERVES'], part: 'LEAF', method: '', note: 'leaves for convulsions, jaundice and mental illness.' },
+  ],
+  properties: ['CLEANS TEETH AND MOUTH', 'ANTI-INFLAMMATORY', 'COUGH-EASING', 'BLOOD-SUGAR LOWERING', 'LIVER-PROTECTING', 'ANTICONVULSANT', 'CALMING'],
   history: "The genus name Olax comes from a Latin word meaning smelly.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'SIMPLE LEAF ON DROOPING TWIG' },
   form: { type: 'shrub', height: 1.0, branches: 7, nodes: 6, trunk: 0.35, spread: 0.4, arrange: 'alternate', leafSize: 0.95, droop: 0.5, flower: { type: 'cluster', size: 0.5, color: 3 }, fruit: { type: 'berry', size: 0.7, color: 3 } },

@@ -9,6 +9,12 @@ EA.addSpecies('benin-mahogany', {
     ["TIMBER", "Valued for furniture, joinery and decorative veneer."],
     ["MEDICINE", "The bitter bark is widely used against malaria fever and stomach complaints; extracts acted against the malaria parasite in lab tests."],
   ],
+  treats: ['MALARIA', 'FEVER', 'STOMACH UPSET'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER', 'STOMACH UPSET'], part: 'BARK', method: '', note: 'The bitter bark is widely used against malaria fever and stomach complaints' },
+    { for: ['MALARIA'], part: '', method: 'LAB STUDY', note: 'extracts acted against the malaria parasite in lab tests.' },
+  ],
+  properties: ['ANTIMALARIAL', 'FEVER-REDUCING', 'DIGESTIVE'],
   history: "Benin mahogany is listed as vulnerable because of heavy felling and forest loss. Its bark is a malaria remedy in south-west Nigeria.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'pinnate', leaflets: 8, note: 'PINNATE LEAF, BIG POINTED LEAFLETS, RED WHEN YOUNG' },
   form: { type: 'tree', height: 1.5, trunk: 0.6, branches: 9, nodes: 4, spread: 0.42, stemW: 0.1, leafSize: 1.9, arrange: 'alternate', flower: { type: 'cluster', size: 0.9, color: 3 }, fruit: { type: 'big', size: 0.8, color: 2 } },

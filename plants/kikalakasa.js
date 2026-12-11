@@ -10,6 +10,12 @@ EA.addSpecies('kikalakasa', {
     ["MEDICINE", "In DR Congo it is given to nursing mothers to increase milk, and leaf tea is used for stomach ache."],
     ["FARM", "Grown as a cover crop and fodder in Africa and Asia."],
   ],
+  treats: ['STOMACH UPSET', 'BREAST MILK'],
+  preparation: [
+    { for: ['STOMACH UPSET'], part: 'LEAF', method: 'INFUSION', note: 'In DR Congo it is given to nursing mothers to increase milk, and leaf tea is used for stomach ache.' },
+    { for: ['BREAST MILK'], part: 'LEAF', method: '', note: 'In DR Congo it is given to nursing mothers to increase milk, and leaf tea is used for stomach ache.' },
+  ],
+  properties: ['DIGESTIVE', 'INCREASES MILK'],
   history: "Also called African winged bean. Plants long named Psophocarpus palustris in farm literature are mostly this species.",
   leaf: { shape: 'oval', len: 1, wid: 0.8, compound: 'trifoliate', note: 'BROAD LEAFLETS' },
   form: { type: 'vine', height: 1.2, nodes: 11, leafSize: 1.0, droop: 0.3, flower: { type: 'cluster', size: 0.6, color: 3 }, fruit: { type: 'pod', size: 0.6, color: 2 } },

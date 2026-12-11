@@ -11,6 +11,11 @@ EA.addSpecies('gabon-nut', {
     ["TIMBER", "Its very hard, water- and termite-proof wood makes bridge piles and railway sleepers."],
     ["MEDICINE", "A bark rinse is used for loin pain and kidney problems."],
   ],
+  treats: ['PAIN', 'URINARY & KIDNEY'],
+  preparation: [
+    { for: ['PAIN', 'URINARY & KIDNEY'], part: 'BARK', method: '', note: 'A bark rinse is used for loin pain and kidney problems.' },
+  ],
+  properties: ['PAIN-RELIEVING', 'DIURETIC'],
   history: "Also called African walnut, though it is no walnut. Chimpanzees crack its nuts with stones.",
   leaf: { shape: 'oval', len: 1, wid: 0.4, note: 'LEATHERY LEAF, 10-30 CM' },
   form: { type: 'tree', height: 1.3, trunk: 0.5, branches: 9, nodes: 5, spread: 0.32, stemW: 0.08, leafSize: 1.2, arrange: 'alternate', droop: 0.15, flower: { type: 'cluster', size: 0.5, color: 3 }, fruit: { type: 'berry', size: 0.9, color: 1 } },

@@ -11,6 +11,12 @@ EA.addSpecies('garlic', {
     ['TRADITIONAL', 'Widely taken for colds, blood pressure and infections. Some evidence for a small effect on blood pressure.'],
     ['CAUTION', 'Large amounts can increase bleeding risk with blood-thinning medicines.'],
   ],
+  treats: ['COUGH & COLDS', 'HIGH BLOOD PRESSURE', 'INFECTIONS'],
+  preparation: [
+    { for: ['COUGH & COLDS', 'HIGH BLOOD PRESSURE', 'INFECTIONS'], part: '', method: '', note: 'Widely taken for colds, blood pressure and infections.' },
+    { for: ['HIGH BLOOD PRESSURE'], part: '', method: '', note: 'Some evidence for a small effect on blood pressure.' },
+  ],
+  properties: ['COUGH-EASING', 'BLOOD-PRESSURE LOWERING', 'ANTIMICROBIAL'],
   history: 'Garlic was domesticated in Central Asia thousands of years ago. In Nigeria it is a cash crop of the north-west, grown on irrigated land from about November and harvested before the heat of March.',
   leaf: { shape: 'blade', len: 1, wid: 0.2, note: 'FLAT NARROW LEAF, FOLDED ALONG THE MIDDLE' },
   form: { type: 'grass', height: 0.85, count: 12, droop: 0.35, flower: { type: 'none' } },

@@ -12,6 +12,11 @@ EA.addSpecies('mango', {
     ['TRADITIONAL', 'Leaves and bark are boiled for fever (as agbo); evidence is weak.'],
     ['CAUTION', 'The sap and peel can cause a rash in people sensitive to poison ivy, a relative.'],
   ],
+  treats: ['FEVER'],
+  preparation: [
+    { for: ['FEVER'], part: 'LEAF / BARK', method: 'DECOCTION', note: 'Leaves and bark are boiled for fever (as agbo)' },
+  ],
+  properties: ['FEVER-REDUCING'],
   history: 'Mangoes were domesticated in India over 4,000 years ago and reached West Africa with Portuguese traders. Mango season in Nigeria comes with the first rains, when the fruit is cheap everywhere.',
   leaf: { shape: 'lance', len: 1, wid: 0.25, note: 'LONG SIMPLE LANCE LEAF, LEATHERY, GLOSSY, WAVY EDGE' },
   form: { type: 'tree', height: 1.45, trunk: 0.4, branches: 8, nodes: 4, spread: 0.32, stemW: 0.06, leafSize: 1.85, arrange: 'alternate', droop: 0.4, flower: { type: 'cluster', size: 1.1, color: 3 }, fruit: { type: 'big', size: 0.9, hang: true, color: 2 } },

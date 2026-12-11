@@ -9,6 +9,11 @@ EA.addSpecies('starbur', {
     ["MEDICINE", "It is used for cough, stomach upsets, rheumatism and migraine, and as a purge."],
     ["CAUTION", "It is toxic to livestock, and the thorny fruits can injure people and animals."],
   ],
+  treats: ['STOMACH UPSET', 'CONSTIPATION', 'HEADACHE', 'RHEUMATISM & ARTHRITIS', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'CONSTIPATION', 'HEADACHE', 'RHEUMATISM & ARTHRITIS', 'COUGH & COLDS'], part: '', method: '', note: 'It is used for cough, stomach upsets, rheumatism and migraine, and as a purge.' },
+  ],
+  properties: ['DIGESTIVE', 'LAXATIVE', 'PAIN-RELIEVING', 'ANTI-INFLAMMATORY', 'COUGH-EASING'],
   history: "Its hooked fruits catch in fur and clothes, which helps it spread along roads and farms.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, serr: 0.15, note: 'HAIRY OBOVATE LEAF' },
   form: { type: 'herb', height: 0.6, stems: 3, nodes: 6, branches: 5, arrange: 'opposite', leafSize: 1.1, droop: 0.2, flower: { type: 'head', size: 0.6, color: 3 } },

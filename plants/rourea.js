@@ -9,6 +9,11 @@ EA.addSpecies('rourea', {
     ["MEDICINE", "In Nigeria its leaves and roots are used for piles, dysentery, gonorrhoea, jaundice and ulcers."],
     ["GARDEN", "It is grown to decorate the surroundings."],
   ],
+  treats: ['DYSENTERY', 'ULCERS', 'JAUNDICE & LIVER', 'STIS', 'PILES'],
+  preparation: [
+    { for: ['DYSENTERY', 'ULCERS', 'JAUNDICE & LIVER', 'STIS', 'PILES'], part: 'LEAF / ROOT', method: '', note: 'In Nigeria its leaves and roots are used for piles, dysentery, gonorrhoea, jaundice and ulcers.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'ULCER-HEALING', 'LIVER-PROTECTING', 'ANTIMICROBIAL'],
   history: "It is also known by the older name Byrsocarpus coccineus, and as crimson thyme.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'LEAF OF A WOODY CLIMBER' },
   form: { type: 'vine', height: 1.0, nodes: 11, leafSize: 1.0, droop: 0.3, arrange: 'alternate', flower: { type: 'cluster', size: 0.7, color: 3 }, fruit: { type: 'berry', size: 0.6, color: 1 } },

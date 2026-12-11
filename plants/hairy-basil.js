@@ -10,6 +10,11 @@ EA.addSpecies('hairy-basil', {
     ["MEDICINE", "Used for diabetes, colds, fever, headaches and dysentery."],
     ["PESTS", "It is used as an insect repellent."],
   ],
+  treats: ['FEVER', 'DYSENTERY', 'HEADACHE', 'COUGH & COLDS', 'DIABETES'],
+  preparation: [
+    { for: ['FEVER', 'DYSENTERY', 'HEADACHE', 'COUGH & COLDS', 'DIABETES'], part: '', method: '', note: 'Used for diabetes, colds, fever, headaches and dysentery.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTI-DIARRHOEAL', 'PAIN-RELIEVING', 'COUGH-EASING', 'BLOOD-SUGAR LOWERING'],
   history: "Also known as Ocimum canum. Its cousins scent leaf and holy basil are already in the archive.",
   leaf: { shape: 'oval', len: 0.8, wid: 0.5, note: 'SMALL FUZZY LEAF' },
   form: { type: 'herb', height: 0.45, branches: 5, nodes: 6, arrange: 'opposite', leafSize: 0.7, droop: 0.1, flower: { type: 'spike', size: 0.7, color: 3 }, fruit: { type: 'berry', size: 0.2, color: 1 } },

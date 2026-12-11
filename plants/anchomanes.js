@@ -10,6 +10,12 @@ EA.addSpecies('anchomanes', {
     ["MEDICINE", "In Nigeria it is used for diarrhoea; soaked rhizomes are used for dysentery and fever."],
     ["GARDEN", "It is also grown as an ornamental."],
   ],
+  treats: ['DIARRHOEA', 'FEVER', 'DYSENTERY'],
+  preparation: [
+    { for: ['DIARRHOEA'], part: '', method: '', note: 'In Nigeria it is used for diarrhoea' },
+    { for: ['FEVER', 'DYSENTERY'], part: 'TUBER', method: 'INFUSION', note: 'soaked rhizomes are used for dysentery and fever.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'FEVER-REDUCING'],
   history: "Its Efik name eba ena means cow's udder, and an Izon name means bush cocoyam.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, compound: 'palmate', leaflets: 9, note: 'ONE GIANT DIVIDED LEAF' },
   form: { type: 'broadleaf', height: 1.0, leafSize: 1.2, droop: 0.2, flower: { type: 'single', size: 1.1, color: 1 }, fruit: { type: 'berry', size: 0.6, color: 1 } },

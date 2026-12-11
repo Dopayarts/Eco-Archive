@@ -11,6 +11,12 @@ EA.addSpecies('balsam-apple', {
     ["FOOD", "In northern Nigeria the leaves go into a green soup for new mothers."],
     ["CAUTION", "The fruit rind and seeds are said to be poisonous, and the sap has been used in arrow poison."],
   ],
+  treats: ['MALARIA', 'WORMS'],
+  preparation: [
+    { for: ['MALARIA'], part: '', method: '', note: 'In West Africa it is a popular malaria remedy' },
+    { for: ['WORMS'], part: 'LEAF / SEED / FRUIT', method: '', note: 'in northern Nigeria fruit, leaf and seed extracts are used against worms.' },
+  ],
+  properties: ['ANTIMALARIAL', 'ANTHELMINTIC (EXPELS WORMS)'],
   history: "It reached Europe by 1568, and Thomas Jefferson planted it in his flower borders in 1810.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, compound: 'palmate', leaflets: 5, serr: 0.2, note: 'LEAF CUT INTO 5-7 TOOTHED LOBES' },
   form: { type: 'vine', height: 1.1, nodes: 12, leafSize: 1.2, droop: 0.3, arrange: 'alternate', flower: { type: 'single', size: 0.8, color: 3 }, fruit: { type: 'big', size: 0.8, color: 2 } },

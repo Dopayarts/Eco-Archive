@@ -11,6 +11,11 @@ EA.addSpecies('okwen', {
     ["MEDICINE", "Leaf and bark extracts treat stomach upsets, fever and urinary infections."],
     ["WOOD", "Its wood is traded as okwen for furniture and tool handles."],
   ],
+  treats: ['FEVER', 'STOMACH UPSET', 'URINARY & KIDNEY', 'INFECTIONS'],
+  preparation: [
+    { for: ['FEVER', 'STOMACH UPSET', 'URINARY & KIDNEY', 'INFECTIONS'], part: 'LEAF / BARK', method: '', note: 'Leaf and bark extracts treat stomach upsets, fever and urinary infections.' },
+  ],
+  properties: ['FEVER-REDUCING', 'DIGESTIVE', 'DIURETIC', 'ANTIMICROBIAL'],
   history: "Listed as Vulnerable. Trees usually flower in December, and pods ripen from October to December.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'pinnate', note: '5-9 PAIRS' },
   form: { type: 'tree', height: 1.6, trunk: 0.6, branches: 9, nodes: 5, spread: 0.4, stemW: 0.1, leafSize: 1.0, arrange: 'alternate', droop: 0.15, flower: { type: 'cluster', size: 0.5, color: 'white' }, fruit: { type: 'pod', size: 0.9, color: 3 } },

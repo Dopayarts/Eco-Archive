@@ -10,6 +10,11 @@ EA.addSpecies('carrot-tree', {
     ["FARM", "In Uganda it is left standing in fields for its medicine."],
     ["CAUTION", "Its bark holds cell-damaging compounds, and it is said to cause abortion in goats."],
   ],
+  treats: ['FEVER', 'STOMACH UPSET', 'SNAKEBITE & STINGS'],
+  preparation: [
+    { for: ['FEVER', 'STOMACH UPSET', 'SNAKEBITE & STINGS'], part: 'BARK / ROOT', method: '', note: 'Roots are used for snakebite and the bark for fever and stomach ache in East and West Africa.' },
+  ],
+  properties: ['FEVER-REDUCING', 'DIGESTIVE', 'ANTIDOTE'],
   history: "Also called cabbage tree. It often flowers and fruits while leafless in the dry season.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, compound: 'pinnate', note: 'TOOTHED, FRAGRANT' },
   form: { type: 'tree', height: 1.1, trunk: 0.5, branches: 7, nodes: 4, spread: 0.3, stemW: 0.08, leafSize: 1.0, arrange: 'alternate', droop: 0.2, flower: { type: 'umbel', size: 0.6, color: 'white' }, fruit: { type: 'pod', size: 0.4, color: 2 } },

@@ -12,6 +12,11 @@ EA.addSpecies('neem', {
     ['SHADE', 'Planted along streets and as windbreaks against the desert.'],
     ['CAUTION', 'Neem oil is poisonous to young children; not for pregnant women.'],
   ],
+  treats: ['MALARIA', 'FEVER'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER'], part: 'LEAF', method: 'DECOCTION', note: 'Leaves are boiled (as agbo) for malaria and fever' },
+  ],
+  properties: ['ANTIMALARIAL', 'FEVER-REDUCING'],
   history: 'Neem was introduced to northern Nigeria from India in the colonial period, for shade and firewood. Its Hausa name dogonyaro is often said to mean "tall boy".',
   leaf: { shape: 'lance', len: 1, wid: 0.3, compound: 'pinnate', leaflets: 10, serr: 0.2, note: 'PINNATE LEAF, CURVED SAW-TOOTHED LEAFLETS' },
   form: { type: 'tree', height: 1.45, trunk: 0.5, branches: 7, nodes: 3, spread: 0.28, stemW: 0.05, leafSize: 1.3, arrange: 'alternate', droop: 0.5, flower: { type: 'cluster', size: 0.8, color: 3 }, fruit: { type: 'berry', size: 0.7, hang: true, color: 2 } },

@@ -11,6 +11,11 @@ EA.addSpecies('aridan', {
     ['HOUSEHOLD', 'A pod hung in the house is said to keep insects and snakes away.'],
     ['TRADITIONAL', 'Used for fever, stomach troubles and after childbirth; animal studies are early and evidence is weak.'],
   ],
+  treats: ['FEVER', 'STOMACH UPSET', 'WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['FEVER', 'STOMACH UPSET', 'WOMEN\'S HEALTH'], part: '', method: '', note: 'Used for fever, stomach troubles and after childbirth' },
+  ],
+  properties: ['FEVER-REDUCING', 'DIGESTIVE'],
   history: 'Aridan is known across West Africa (as prekese in Ghana). Pods are gathered from forest and farm trees and sold dried in every market in the south.',
   leaf: { shape: 'oval', len: 1, wid: 0.5, compound: 'bipinnate', leaflets: 6, note: 'BIPINNATE LEAF, MANY SMALL OVAL LEAFLETS' },
   form: { type: 'tree', height: 1.45, trunk: 0.55, branches: 6, nodes: 2, spread: 0.24, stemW: 0.045, leafSize: 1.5, arrange: 'alternate', flower: { type: 'spike', size: 0.9, color: 3 }, fruit: { type: 'pod', size: 1.6, hang: true, color: 1 } },

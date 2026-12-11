@@ -11,6 +11,11 @@ EA.addSpecies('ehuru', {
     ['TRADITIONAL', 'Used for headaches and stomach complaints and as a stimulant; evidence is weak.'],
     ['CRAFT', 'Seeds are strung into necklaces in parts of West Africa.'],
   ],
+  treats: ['STOMACH UPSET', 'HEADACHE'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'HEADACHE'], part: '', method: '', note: 'Used for headaches and stomach complaints and as a stimulant' },
+  ],
+  properties: ['STIMULANT', 'DIGESTIVE', 'PAIN-RELIEVING'],
   history: 'Calabash nutmeg was carried to the Caribbean during the slave trade and grew there as Jamaica nutmeg. It was used in Europe as a cheaper stand-in for true nutmeg.',
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'LARGE SIMPLE OBLONG LEAF, POINTED TIP, SMOOTH EDGE' },
   form: { type: 'tree', height: 1.45, trunk: 0.5, branches: 6, nodes: 4, spread: 0.28, stemW: 0.05, leafSize: 1.7, arrange: 'alternate', droop: 0.4, flower: { type: 'single', size: 1.1, color: 3 }, fruit: { type: 'big', size: 1.1, hang: true, color: 1 } },

@@ -10,6 +10,11 @@ EA.addSpecies('spiny-amaranth', {
     ["MEDICINE", "In Nigeria boiled leaves and roots are given to children as a laxative; roots are used as a diuretic."],
     ["CAUTION", "Spines hurt grazing animals, cattle have been poisoned, and in parts of India it is used to cause abortion."],
   ],
+  treats: ['CONSTIPATION'],
+  preparation: [
+    { for: ['CONSTIPATION'], part: 'LEAF / ROOT', method: 'DECOCTION', note: 'In Nigeria boiled leaves and roots are given to children as a laxative' },
+  ],
+  properties: ['LAXATIVE', 'DIURETIC'],
   history: "In Yoruba all amaranths are called tete. Its ash is used as a salt substitute and to soften tough vegetables.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, note: 'PLAIN DIAMOND-SHAPED LEAF' },
   form: { type: 'herb', height: 0.8, stems: 3, nodes: 7, branches: 4, arrange: 'alternate', leafSize: 1.3, droop: 0.25, flower: { type: 'spike', size: 1.0, color: 3 } },

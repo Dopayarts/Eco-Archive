@@ -11,6 +11,13 @@ EA.addSpecies('frankincense-tree', {
     ["MEDICINE", "Stem bark is boiled for fever, rheumatism, diarrhoea and stomach pain; roots are used on wounds."],
     ["ANIMALS", "Leaf extracts are given to poultry with diarrhoea."],
   ],
+  treats: ['FEVER', 'DIARRHOEA', 'STOMACH UPSET', 'RHEUMATISM & ARTHRITIS', 'WOUNDS'],
+  preparation: [
+    { for: ['FEVER', 'DIARRHOEA', 'STOMACH UPSET', 'RHEUMATISM & ARTHRITIS'], part: 'BARK / STEM', method: 'DECOCTION', note: 'Stem bark is boiled for fever, rheumatism, diarrhoea and stomach pain' },
+    { for: ['WOUNDS'], part: 'ROOT', method: '', note: 'roots are used on wounds.' },
+    { for: ['DIARRHOEA'], part: 'LEAF', method: '', note: 'Leaf extracts are given to poultry with diarrhoea.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTI-DIARRHOEAL', 'DIGESTIVE', 'ANTI-INFLAMMATORY', 'WOUND-HEALING'],
   history: "Herbalists in northern Nigeria use the stem bark, and lab studies have tested it for ulcers and blood sugar.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, serr: 0.2, compound: 'pinnate', leaflets: 13, note: 'FEATHER LEAF OF TOOTHED LEAFLETS' },
   form: { type: 'tree', height: 1.1, trunk: 0.45, branches: 10, nodes: 5, spread: 0.36, stemW: 0.06, leafSize: 1.9, arrange: 'alternate', flower: { type: 'cluster', size: 0.9, color: 3 }, fruit: { type: 'big', size: 0.5, color: 2 } },

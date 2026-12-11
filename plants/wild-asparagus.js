@@ -10,6 +10,11 @@ EA.addSpecies('wild-asparagus', {
     ["MEDICINE", "It has many medicinal uses, including for rheumatism."],
     ["CAUTION", "Its berries contain saponins and are toxic; eating more than a few can cause stomach pain and vomiting. It is a problem weed in Queensland."],
   ],
+  treats: ['RHEUMATISM & ARTHRITIS'],
+  preparation: [
+    { for: ['RHEUMATISM & ARTHRITIS'], part: '', method: '', note: 'It has many medicinal uses, including for rheumatism.' },
+  ],
+  properties: ['ANTI-INFLAMMATORY'],
   history: "In South Africa it is called haakdoring or wag-n-bietjie in Afrikaans. Fruits can be present for most of the year.",
   leaf: { shape: 'thread', len: 0.5, wid: 0.04, note: 'NEEDLE BRANCHLETS' },
   form: { type: 'vine', height: 1.0, nodes: 12, leafSize: 0.5, droop: 0.3, flower: { type: 'cluster', size: 0.3, color: 'white' }, fruit: { type: 'berry', size: 0.3, color: 3 } },

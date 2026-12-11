@@ -10,6 +10,11 @@ EA.addSpecies('water-lettuce', {
     ["MEDICINE", "Dried leaf powder is put on wounds and leaf infusions used as an eyewash."],
     ["CAUTION", "Not safe to eat: rich in oxalate and can hold heavy metals."],
   ],
+  treats: ['WOUNDS'],
+  preparation: [
+    { for: ['WOUNDS'], part: 'LEAF', method: 'INFUSION', note: 'Dried leaf powder is put on wounds and leaf infusions used as an eyewash.' },
+  ],
+  properties: ['WOUND-HEALING'],
   history: "Water lettuce was first described from the Nile. Its mats block boats, starve water of oxygen and shelter mosquito larvae.",
   leaf: { shape: 'paddle', len: 1, wid: 0.7, note: 'THICK SPONGY LEAF, PARALLEL RIBS, VELVET HAIRS' },
   form: { type: 'rosette', height: 0.45, count: 14, leafSize: 1.8, pitch: [0.5, 1.0], droop: 0.05 },

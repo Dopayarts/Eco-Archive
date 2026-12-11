@@ -11,6 +11,13 @@ EA.addSpecies('lobed-croton', {
     ["MEDICINE", "Across West Africa a leaf decoction is drunk as a strong purgative."],
     ["CAUTION", "It is very poisonous and has been used as an arrow poison."],
   ],
+  treats: ['SKIN PROBLEMS', 'RHEUMATISM & ARTHRITIS', 'SNAKEBITE & STINGS', 'CONSTIPATION'],
+  preparation: [
+    { for: ['SKIN PROBLEMS', 'RHEUMATISM & ARTHRITIS'], part: 'LEAF / SAP', method: '', note: 'In Nigeria the leaf sap is put on scorpion stings, and it is used for rashes and rheumatism.' },
+    { for: ['SNAKEBITE & STINGS'], part: 'LEAF / SAP', method: 'POULTICE', note: 'In Nigeria the leaf sap is put on scorpion stings, and it is used for rashes and rheumatism.' },
+    { for: ['CONSTIPATION'], part: 'LEAF', method: 'DECOCTION', note: 'Across West Africa a leaf decoction is drunk as a strong purgative.' },
+  ],
+  properties: ['SKIN-HEALING', 'ANTI-INFLAMMATORY', 'ANTIDOTE', 'LAXATIVE'],
   history: "In mice and rats, a leaf extract eased pain and swelling.",
   leaf: { shape: 'round', len: 1, wid: 1, note: '3-5 TOOTHED LOBES' },
   form: { type: 'herb', height: 0.7, branches: 6, nodes: 6, arrange: 'alternate', leafSize: 0.8, droop: 0.2, flower: { type: 'spike', size: 0.5, color: 1 }, fruit: { type: 'berry', size: 0.4, color: 2 } },

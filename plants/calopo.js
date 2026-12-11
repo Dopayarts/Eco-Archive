@@ -11,6 +11,11 @@ EA.addSpecies('calopo', {
     ["FODDER", "Cattle graze it late in the dry season, though they do not like it much."],
     ["MEDICINE", "Used for diarrhoea and skin infections."],
   ],
+  treats: ['DIARRHOEA', 'SKIN PROBLEMS', 'INFECTIONS'],
+  preparation: [
+    { for: ['DIARRHOEA', 'SKIN PROBLEMS', 'INFECTIONS'], part: '', method: '', note: 'Used for diarrhoea and skin infections.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'SKIN-HEALING', 'ANTIMICROBIAL'],
   history: "Also called wild groundnut. In dry areas it behaves like an annual.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, compound: 'trifoliate', note: 'HAIRY LEAFLETS' },
   form: { type: 'vine', height: 0.4, branches: 5, nodes: 8, arrange: 'alternate', leafSize: 0.8, droop: 0.5, flower: { type: 'spike', size: 0.4, color: 2 }, fruit: { type: 'pod', size: 0.4, color: 1 } },

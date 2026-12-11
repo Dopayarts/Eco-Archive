@@ -10,6 +10,11 @@ EA.addSpecies('gardenia', {
     ["MEDICINE", "Used in remedies for headache, coughs, fever and stomach complaints."],
     ["OTHER", "Branch wood makes tool handles and chewsticks; bees visit the flowers."],
   ],
+  treats: ['FEVER', 'STOMACH UPSET', 'HEADACHE', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['FEVER', 'STOMACH UPSET', 'HEADACHE', 'COUGH & COLDS'], part: '', method: '', note: 'Used in remedies for headache, coughs, fever and stomach complaints.' },
+  ],
+  properties: ['FEVER-REDUCING', 'DIGESTIVE', 'PAIN-RELIEVING', 'COUGH-EASING'],
   history: "This gardenia is a wild relative of the scented garden gardenias.",
   leaf: { shape: 'paddle', len: 1, wid: 0.55, note: 'BROAD LEAF, ROUNDED TIP, IN WHORLS OF THREE' },
   form: { type: 'shrub', height: 0.95, trunk: 0.2, branches: 8, nodes: 4, spread: 0.38, stemW: 0.04, leafSize: 1.05, arrange: 'whorl', flower: { type: 'single', size: 1.5, color: 3 }, fruit: { type: 'big', size: 0.6, color: 2 } },

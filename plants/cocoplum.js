@@ -10,6 +10,11 @@ EA.addSpecies('cocoplum', {
     ["TRADITIONAL", "Leaves are used for diabetes and diarrhoea; evidence is limited."],
     ["COASTAL", "Holds sand on beaches and lagoon edges."],
   ],
+  treats: ['DIARRHOEA', 'DIABETES'],
+  preparation: [
+    { for: ['DIARRHOEA', 'DIABETES'], part: 'LEAF', method: '', note: 'Leaves are used for diabetes and diarrhoea' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'BLOOD-SUGAR LOWERING'],
   history: "Cocoplum seeds float, which is how the plant lines Atlantic shores on both sides of the ocean. It grows along the lagoons and beaches of the Nigerian coast.",
   leaf: { shape: 'round', len: 1, wid: 0.8, note: 'SIMPLE ROUND LEAF, LEATHERY, GLOSSY, SMOOTH EDGE' },
   form: { type: 'shrub', height: 1.0, branches: 6, nodes: 5, trunk: 0.2, spread: 0.32, arrange: 'alternate', leafSize: 1.0, flower: { type: 'cluster', size: 0.7, color: 3 }, fruit: { type: 'berry', size: 0.9, hang: true, color: 2 } },

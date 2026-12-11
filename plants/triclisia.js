@@ -11,6 +11,12 @@ EA.addSpecies('triclisia', {
     ["REMEDY", "Around Abeokuta its leaf is mixed with Xylopia in a recipe used against breast cancer."],
     ["CAUTION", "It contains alkaloids and cardiac glycosides; some of its alkaloids kill cells in lab tests."],
   ],
+  treats: ['WOUNDS', 'RHEUMATISM & ARTHRITIS', 'INFLAMMATION & SWELLING', 'CANCER'],
+  preparation: [
+    { for: ['WOUNDS', 'RHEUMATISM & ARTHRITIS', 'INFLAMMATION & SWELLING'], part: '', method: '', note: 'In southwestern Nigeria it goes into remedies for inflammation, gout and internal wounds.' },
+    { for: ['CANCER'], part: 'LEAF', method: '', note: 'Around Abeokuta its leaf is mixed with Xylopia in a recipe used against breast cancer.' },
+  ],
+  properties: ['WOUND-HEALING', 'ANTI-INFLAMMATORY', 'STUDIED AGAINST CANCER'],
   history: "The plant tastes bitter and smells aromatic.",
   leaf: { shape: 'heart', len: 1, wid: 0.55, note: 'GLOSSY, LONG TIP' },
   form: { type: 'vine', height: 0.9, branches: 3, nodes: 7, arrange: 'alternate', leafSize: 0.9, droop: 0.2, flower: { type: 'cluster', size: 0.3, color: 2 }, fruit: { type: 'berry', size: 0.3, color: 2 } },

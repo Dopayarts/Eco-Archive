@@ -12,6 +12,12 @@ EA.addSpecies('ginger', {
     ['TRADITIONAL', 'Widely taken for nausea, colds and indigestion; there is reasonable evidence for nausea relief.'],
     ['CAUTION', 'Large amounts may interact with blood-thinning medicines.'],
   ],
+  treats: ['STOMACH UPSET', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'COUGH & COLDS'], part: '', method: '', note: 'Widely taken for nausea, colds and indigestion' },
+    { for: ['STOMACH UPSET'], part: '', method: '', note: 'there is reasonable evidence for nausea relief.' },
+  ],
+  properties: ['DIGESTIVE', 'COUGH-EASING'],
   history: 'Ginger came from Asia and reached West Africa centuries ago. Southern Kaduna, around Kafanchan and Kachia, became the heart of Nigerian ginger farming, and Nigeria is now one of the world\'s largest producers.',
   leaf: { shape: 'lance', len: 1, wid: 0.18, note: 'SIMPLE NARROW LANCE LEAF, POINTED, PARALLEL VEINS, IN TWO ROWS' },
   form: { type: 'herb', height: 0.85, stems: 6, nodes: 7, branches: 0, arrange: 'alternate', leafSize: 1.45, flower: { type: 'none' } },

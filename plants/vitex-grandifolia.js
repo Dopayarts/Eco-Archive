@@ -10,6 +10,12 @@ EA.addSpecies('vitex-grandifolia', {
     ["MEDICINE", "The bark is used for diarrhoea, chest complaints, sores and fever; leaves for colic and toothache."],
     ["WOOD", "The wood is used locally for light construction, drums and canoe seats, and leaf juice serves as ink."],
   ],
+  treats: ['FEVER', 'DIARRHOEA', 'WOUNDS', 'COUGH & COLDS', 'STOMACH UPSET', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['FEVER', 'DIARRHOEA', 'WOUNDS', 'COUGH & COLDS'], part: 'BARK', method: '', note: 'The bark is used for diarrhoea, chest complaints, sores and fever' },
+    { for: ['STOMACH UPSET', 'TOOTHACHE & MOUTH'], part: 'LEAF', method: '', note: 'leaves for colic and toothache.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTI-DIARRHOEAL', 'WOUND-HEALING', 'COUGH-EASING', 'DIGESTIVE', 'CLEANS TEETH AND MOUTH'],
   history: "Also called black plum. It often flowers all year, and its fruit ripens in two seasons.",
   leaf: { shape: 'oval', len: 1.2, wid: 0.5 },
   form: { type: 'tree', height: 1.3, trunk: 0.5, branches: 9, nodes: 5, spread: 0.6, stemW: 0.09, leafSize: 1.1, arrange: 'opposite', droop: 0.15, flower: { type: 'cluster', size: 0.5, color: 'white' }, fruit: { type: 'berry', size: 0.6, color: 3 } },

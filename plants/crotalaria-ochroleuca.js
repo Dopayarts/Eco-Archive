@@ -11,6 +11,11 @@ EA.addSpecies('crotalaria-ochroleuca', {
     ["FARM", "It is grown as green manure and to suppress Striga and root-knot nematodes."],
     ["CAUTION", "Its seeds contain alkaloids that may damage the liver and lungs, and eating many flowers causes drowsiness."],
   ],
+  treats: ['FEVER'],
+  preparation: [
+    { for: ['FEVER'], part: 'LEAF', method: '', note: 'The Tiv people of Nigeria use its leaves against yellow fever.' },
+  ],
+  properties: ['FEVER-REDUCING'],
   history: "Also called rattlepod or rattlebox. It is a popular leafy vegetable in Kenya, Tanzania and Uganda.",
   leaf: { shape: 'lance', len: 1, wid: 0.25, compound: 'trifoliate', leaflets: 3, note: 'NARROW LEAFLETS' },
   form: { type: 'herb', height: 0.9, branches: 8, nodes: 7, arrange: 'alternate', leafSize: 0.8, droop: 0.2, flower: { type: 'spike', size: 0.7, color: 'yellow' }, fruit: { type: 'pod', size: 0.6, color: 3 } },

@@ -10,6 +10,11 @@ EA.addSpecies('christmas-bush', {
     ["DYE", "Fishermen use leaves and fruit to dye and preserve nets."],
     ["MEDICINE", "Leaves are widely used in remedies for coughs, wounds and fever."],
   ],
+  treats: ['FEVER', 'WOUNDS', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['FEVER', 'WOUNDS', 'COUGH & COLDS'], part: 'LEAF', method: '', note: 'Leaves are widely used in remedies for coughs, wounds and fever.' },
+  ],
+  properties: ['FEVER-REDUCING', 'WOUND-HEALING', 'COUGH-EASING'],
   history: "Christmas bush is one of the most-used medicinal shrubs of West and Central Africa, and is common in moist bush fallows.",
   leaf: { shape: 'heart', len: 1, wid: 0.65, serr: 0.1, note: 'BIG OVAL LEAF, HEART-SHAPED BASE, TOOTHED' },
   form: { type: 'shrub', height: 1.05, trunk: 0.2, branches: 9, nodes: 6, spread: 0.36, stemW: 0.035, leafSize: 1.6, arrange: 'alternate', droop: 0.2, flower: { type: 'spike', size: 0.9, color: 2 }, fruit: { type: 'berry', size: 2.0, color: 3 } },

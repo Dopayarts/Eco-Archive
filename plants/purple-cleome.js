@@ -10,6 +10,12 @@ EA.addSpecies('purple-cleome', {
     ["FOOD", "The bitter, mustard-tasting leaves are cooked as a vegetable or added to soup."],
     ["CAUTION", "It is a weed of crop fields."],
   ],
+  treats: ['EPILEPSY & CONVULSIONS', 'EAR PROBLEMS'],
+  preparation: [
+    { for: ['EPILEPSY & CONVULSIONS'], part: 'LEAF', method: '', note: 'In Nigeria a leaf extract is used to treat convulsions' },
+    { for: ['EAR PROBLEMS'], part: 'LEAF / SAP', method: 'SAP', note: 'in Ghana, Gabon and DR Congo leaf sap is put in the ear for earache.' },
+  ],
+  properties: ['ANTICONVULSANT'],
   history: "Also called fringed spider flower. It flowers and fruits all year, most of all in the rainy season, and ants carry off its seeds.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'trifoliate', note: 'LONG STALK' },
   form: { type: 'herb', height: 0.5, branches: 6, nodes: 6, arrange: 'alternate', leafSize: 0.6, droop: 0.2, flower: { type: 'spike', size: 0.5, color: 'white' }, fruit: { type: 'pod', size: 0.5, color: 2 } },

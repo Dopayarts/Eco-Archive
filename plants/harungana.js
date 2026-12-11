@@ -10,6 +10,12 @@ EA.addSpecies('harungana', {
     ["MEDICINE", "Leaves and bark are used for anaemia, fever and malaria; it is part of a Nigerian herbal mix for anaemia."],
     ["WOOD", "Light poles, firewood and charcoal."],
   ],
+  treats: ['MALARIA', 'FEVER', 'ANAEMIA'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER', 'ANAEMIA'], part: 'LEAF / BARK', method: '', note: 'Leaves and bark are used for anaemia, fever and malaria' },
+    { for: ['ANAEMIA'], part: '', method: '', note: 'it is part of a Nigerian herbal mix for anaemia.' },
+  ],
+  properties: ['ANTIMALARIAL', 'FEVER-REDUCING', 'BLOOD-BUILDING'],
   history: "Harungana grows on forest margins and riverbanks. Its orange sap gives it the names orange-milk tree and blood tree.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'GLOSSY OVAL LEAF, RUSTY HAIRS BENEATH' },
   form: { type: 'tree', height: 1.1, trunk: 0.3, branches: 10, nodes: 5, spread: 0.38, stemW: 0.05, leafSize: 1.9, arrange: 'opposite', flower: { type: 'umbel', size: 1.4, color: 3 }, fruit: { type: 'berry', size: 1.8, color: 2 } },

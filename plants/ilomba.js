@@ -11,6 +11,11 @@ EA.addSpecies('ilomba', {
     ["TIMBER", "Light, soft wood for plywood, shingles, planks, canoes and paper pulp."],
     ["MEDICINE", "The bark is used for skin infections and coughs."],
   ],
+  treats: ['SKIN PROBLEMS', 'COUGH & COLDS', 'INFECTIONS'],
+  preparation: [
+    { for: ['SKIN PROBLEMS', 'COUGH & COLDS', 'INFECTIONS'], part: 'BARK', method: '', note: 'The bark is used for skin infections and coughs.' },
+  ],
+  properties: ['SKIN-HEALING', 'COUGH-EASING', 'ANTIMICROBIAL'],
   history: "Also called false nutmeg and boxboard. It is grown to shade cocoa and coffee.",
   leaf: { shape: 'lance', len: 1, wid: 0.3, note: 'LONG LEAF, RUSTY BENEATH' },
   form: { type: 'tree', height: 1.4, trunk: 0.6, branches: 9, nodes: 5, spread: 0.3, stemW: 0.08, leafSize: 1.3, arrange: 'alternate', droop: 0.2, flower: { type: 'cluster', size: 0.5, color: 2 }, fruit: { type: 'berry', size: 1.0, color: 3 } },

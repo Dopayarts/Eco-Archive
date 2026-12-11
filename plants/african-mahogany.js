@@ -11,6 +11,11 @@ EA.addSpecies('african-mahogany', {
     ["MEDICINE", "The very bitter bark is a well-known fever remedy."],
     ["SHADE", "Planted as an avenue tree in towns."],
   ],
+  treats: ['FEVER'],
+  preparation: [
+    { for: ['FEVER'], part: 'BARK', method: '', note: 'The very bitter bark is a well-known fever remedy.' },
+  ],
+  properties: ['FEVER-REDUCING'],
   history: "Dry-zone mahogany shades many northern Nigerian streets, and its bitter bark (madachi) is a traditional fever medicine.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'pinnate', leaflets: 6, note: 'PINNATE LEAF, 3-4 PAIRS OF OBLONG LEAFLETS' },
   form: { type: 'tree', height: 1.45, trunk: 0.45, branches: 9, nodes: 4, spread: 0.32, stemW: 0.07, leafSize: 1.6, arrange: 'alternate', flower: { type: 'cluster', size: 1.1, color: 3 }, fruit: { type: 'big', size: 0.9, color: 1 } },

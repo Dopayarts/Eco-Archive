@@ -9,6 +9,11 @@ EA.addSpecies('napoleonaea', {
     ["FOOD", "The fruits are eaten; the bark flavours rice and is chewed with kola nut as a stimulant."],
     ["MEDICINE", "Used in traditional medicine for pain and swelling."],
   ],
+  treats: ['PAIN', 'INFLAMMATION & SWELLING'],
+  preparation: [
+    { for: ['PAIN', 'INFLAMMATION & SWELLING'], part: '', method: '', note: 'Used in traditional medicine for pain and swelling.' },
+  ],
+  properties: ['PAIN-RELIEVING', 'ANTI-INFLAMMATORY'],
   history: "It shares its genus with Napoleon's hat.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'FIBROUS LEAF, 7.5-15 CM' },
   form: { type: 'tree', height: 0.9, trunk: 0.3, branches: 8, nodes: 5, spread: 0.36, stemW: 0.07, leafSize: 1.1, arrange: 'alternate', droop: 0.15, flower: { type: 'single', size: 0.8, color: 2 }, fruit: { type: 'berry', size: 0.9, color: 1 } },

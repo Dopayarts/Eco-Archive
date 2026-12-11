@@ -11,6 +11,11 @@ EA.addSpecies('locust-bean', {
     ['FARMING', 'Farmers leave the trees standing in their fields (parkland).'],
     ['TRADITIONAL', 'Bark and leaves are used for wounds and other complaints; evidence is weak.'],
   ],
+  treats: ['WOUNDS'],
+  preparation: [
+    { for: ['WOUNDS'], part: 'LEAF / BARK', method: '', note: 'Bark and leaves are used for wounds and other complaints' },
+  ],
+  properties: ['WOUND-HEALING'],
   history: 'Fermented locust bean seasoning was used across the West African savanna long before stock cubes arrived; medieval travellers to the Mali empire described it. Iru remains essential in Yoruba cooking.',
   leaf: { shape: 'oval', len: 1, wid: 0.35, compound: 'bipinnate', leaflets: 8, note: 'BIPINNATE LEAF, MANY TINY NARROW LEAFLETS' },
   form: { type: 'tree', height: 1.35, trunk: 0.45, branches: 7, nodes: 2, spread: 0.35, stemW: 0.05, leafSize: 1.5, arrange: 'alternate', flower: { type: 'head', size: 1.4, color: 2 }, fruit: { type: 'pod', size: 1.6, hang: true, color: 1 } },

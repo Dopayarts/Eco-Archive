@@ -10,6 +10,11 @@ EA.addSpecies('coffee-senna', {
     ['TRADITIONAL', 'Leaves and roots are used for fever, malaria and as a laxative.'],
     ['CAUTION', 'Raw seeds and pods are poisonous, harming muscles and liver; livestock and children have died after eating them.'],
   ],
+  treats: ['MALARIA', 'FEVER', 'CONSTIPATION'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER', 'CONSTIPATION'], part: 'LEAF / ROOT', method: '', note: 'Leaves and roots are used for fever, malaria and as a laxative.' },
+  ],
+  properties: ['LAXATIVE', 'ANTIMALARIAL', 'FEVER-REDUCING'],
   history: 'The roasted seeds were drunk as "negro coffee" or "mogdad coffee" in the 1800s. Today it is mainly a widespread tropical weed.',
   leaf: { shape: 'lance', len: 1, wid: 0.35, compound: 'pinnate', leaflets: 6, note: 'PINNATE LEAF, 4-6 PAIRS OF POINTED OVAL LEAFLETS' },
   form: { type: 'herb', height: 0.95, stems: 1, nodes: 6, branches: 3, arrange: 'alternate', leafSize: 1.15, flower: { type: 'cluster', size: 0.9, color: 3 }, fruit: { type: 'pod', size: 1.1, color: 1 } },

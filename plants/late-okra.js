@@ -11,6 +11,11 @@ EA.addSpecies('late-okra', {
     ["MEDICINE", "Used in Nigeria for sore throats and in childbirth."],
     ["CAUTION", "Handling the pods and plant a lot can irritate the skin."],
   ],
+  treats: ['WOUNDS', 'COUGH & COLDS', 'WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['WOUNDS', 'COUGH & COLDS', 'WOMEN\'S HEALTH'], part: '', method: '', note: 'Used in Nigeria for sore throats and in childbirth.' },
+  ],
+  properties: ['WOUND-HEALING', 'COUGH-EASING'],
   history: "It is probably a natural cross of common okra and Abelmoschus manihot, and was named a species in 1988. It flowers late and keeps through the dry season, hence the name.",
   leaf: { shape: 'lance', len: 0.9, wid: 0.45, compound: 'palmate', leaflets: 5, serr: 0.15, note: 'PALMATELY LOBED LEAF, HEART-SHAPED BASE' },
   form: { type: 'herb', height: 1.0, stems: 2, nodes: 8, branches: 4, arrange: 'alternate', leafSize: 1.4, droop: 0.2, flower: { type: 'single', size: 1.3, color: 3 }, fruit: { type: 'pod', size: 1.1, color: 1 } },

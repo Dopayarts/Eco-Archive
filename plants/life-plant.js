@@ -10,6 +10,13 @@ EA.addSpecies('life-plant', {
     ['TRADITIONAL', 'Warmed leaves are applied to boils, wounds and swellings; the juice is dropped in ears and eyes. Some lab evidence for wound healing.'],
     ['CAUTION', 'Contains bufadienolides, which affect the heart; not for drinking in quantity, and toxic to livestock.'],
   ],
+  treats: ['WOUNDS', 'SKIN PROBLEMS', 'INFLAMMATION & SWELLING', 'EYE PROBLEMS', 'EAR PROBLEMS'],
+  preparation: [
+    { for: ['WOUNDS', 'SKIN PROBLEMS', 'INFLAMMATION & SWELLING'], part: 'LEAF', method: 'DECOCTION', note: 'Warmed leaves are applied to boils, wounds and swellings' },
+    { for: ['EYE PROBLEMS', 'EAR PROBLEMS'], part: '', method: 'JUICE', note: 'the juice is dropped in ears and eyes.' },
+    { for: ['WOUNDS'], part: '', method: 'LAB STUDY', note: 'Some lab evidence for wound healing.' },
+  ],
+  properties: ['WOUND-HEALING', 'SKIN-HEALING', 'ANTI-INFLAMMATORY'],
   history: 'Native to Madagascar, life plant has spread around the tropics thanks to its leaf plantlets.',
   leaf: { shape: 'oval', len: 1, wid: 0.6, serr: 0.15, note: 'THICK FLESHY OVAL LEAF, SCALLOPED EDGE, OFTEN RED-RIMMED' },
   form: { type: 'herb', height: 0.85, stems: 1, nodes: 6, branches: 0, arrange: 'opposite', leafSize: 1.1, flower: { type: 'cluster', size: 1, color: 2 } },

@@ -10,6 +10,12 @@ EA.addSpecies('tridax', {
     ['TRADITIONAL', 'Leaf juice is pressed onto cuts to stop bleeding and help healing; lab studies support wound-healing activity.'],
     ['ANIMALS', 'Grazed by livestock and rabbits.'],
   ],
+  treats: ['WOUNDS', 'BLEEDING'],
+  preparation: [
+    { for: ['WOUNDS', 'BLEEDING'], part: 'LEAF', method: 'JUICE', note: 'Leaf juice is pressed onto cuts to stop bleeding and help healing' },
+    { for: ['WOUNDS'], part: '', method: 'LAB STUDY', note: 'lab studies support wound-healing activity.' },
+  ],
+  properties: ['WOUND-HEALING', 'STOPS BLEEDING'],
   history: 'Coat buttons spread from Central America to every warm country. In India and Africa it is one of the best-known wound herbs.',
   leaf: { shape: 'lance', len: 1, wid: 0.45, serr: 0.3, note: 'SIMPLE LANCE LEAF, COARSELY TOOTHED, HAIRY' },
   form: { type: 'vine', trailing: true, stems: 5, leafSize: 0.85, flower: { type: 'head', size: 0.9, color: 3 } },

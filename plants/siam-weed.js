@@ -11,6 +11,12 @@ EA.addSpecies('siam-weed', {
     ['FARMING', 'Fallow thickets are slashed and the leaves left to enrich the soil.'],
     ['CAUTION', 'Contains pyrrolizidine alkaloids; can poison livestock and should not be drunk.'],
   ],
+  treats: ['WOUNDS', 'BLEEDING'],
+  preparation: [
+    { for: ['WOUNDS', 'BLEEDING'], part: 'LEAF', method: 'JUICE', note: 'Fresh leaves are crushed and pressed on cuts to stop bleeding' },
+    { for: ['WOUNDS'], part: '', method: 'LAB STUDY', note: 'lab studies support wound-healing activity.' },
+  ],
+  properties: ['WOUND-HEALING', 'STOPS BLEEDING'],
   history: 'Siam weed reached West Africa in the 1930s-40s and spread rapidly. In Nigeria it was nicknamed after politicians of the time, Awolowo and Akintola, because it spread so fast and everywhere.',
   leaf: { shape: 'tri', len: 1, wid: 0.6, serr: 0.2, note: 'SIMPLE TRIANGULAR LEAF, COARSELY TOOTHED, THREE MAIN VEINS' },
   form: { type: 'shrub', height: 1.05, branches: 6, nodes: 6, trunk: 0.15, spread: 0.3, arrange: 'opposite', leafSize: 0.95, flower: { type: 'cluster', size: 1, color: 3 } },

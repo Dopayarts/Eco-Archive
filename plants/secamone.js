@@ -11,6 +11,12 @@ EA.addSpecies('secamone', {
     ["MEDICINE", "The whole plant is boiled with rice as a purgative for children."],
     ["CAUTION", "It is reported to be poisonous: a leaf infusion can cause vomiting, convulsions and sometimes death."],
   ],
+  treats: ['DYSENTERY', 'STOMACH UPSET', 'COUGH & COLDS', 'BREAST MILK', 'CONSTIPATION'],
+  preparation: [
+    { for: ['DYSENTERY', 'STOMACH UPSET', 'COUGH & COLDS', 'BREAST MILK'], part: '', method: '', note: 'In Nigerian herbal medicine it is used for stomach trouble, colic, dysentery, cough and catarrh, and to increase breast milk.' },
+    { for: ['CONSTIPATION'], part: 'WHOLE PLANT', method: 'DECOCTION', note: 'The whole plant is boiled with rice as a purgative for children.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'DIGESTIVE', 'COUGH-EASING', 'INCREASES MILK', 'LAXATIVE'],
   history: "In Cote d'Ivoire its thin, flexible stems give it a name meaning cord of the tortoise.",
   leaf: { shape: 'lance', len: 0.8, wid: 0.3, note: 'WHITE LATEX' },
   form: { type: 'vine', height: 1.3, nodes: 12, leafSize: 0.7, droop: 0.3, flower: { type: 'none' } },

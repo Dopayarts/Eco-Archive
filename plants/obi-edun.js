@@ -10,6 +10,11 @@ EA.addSpecies('obi-edun', {
     ["FOOD", "The pulp around the seeds is sucked or licked off."],
     ["MEDICINE", "Leaves are used for ringworm, scabies and dysentery."],
   ],
+  treats: ['DYSENTERY', 'WORMS', 'SKIN PROBLEMS'],
+  preparation: [
+    { for: ['DYSENTERY', 'WORMS', 'SKIN PROBLEMS'], part: 'LEAF', method: '', note: 'Leaves are used for ringworm, scabies and dysentery.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'ANTHELMINTIC (EXPELS WORMS)', 'SKIN-HEALING'],
   history: "Obi edun means kola joined together. It is one of several Nigerian monkey kolas.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'GLOSSY OVAL LEAF' },
   form: { type: 'tree', height: 1.1, trunk: 0.35, branches: 9, nodes: 5, spread: 0.36, stemW: 0.05, leafSize: 1.8, arrange: 'alternate', flower: { type: 'cluster', size: 0.8, color: 2 }, fruit: { type: 'berry', size: 2.2, color: 2 } },

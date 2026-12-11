@@ -10,6 +10,11 @@ EA.addSpecies('black-sesame', {
     ["SEEDS", "Seeds are eaten whole, toasted or ground into paste, and give an edible oil."],
     ["MEDICINE", "A leaf brew is used as a shampoo against head lice and to ease childbirth."],
   ],
+  treats: ['WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['WOMEN\'S HEALTH'], part: 'LEAF', method: 'DECOCTION', note: 'A leaf brew is used as a shampoo against head lice and to ease childbirth.' },
+  ],
+  properties: [],
   history: "Also called black benniseed. It has been grown in Africa since ancient times and is a different species from common sesame.",
   leaf: { shape: 'lance', len: 1, wid: 0.4, note: 'LANCE TO OVAL LEAF' },
   form: { type: 'herb', height: 0.85, branches: 3, nodes: 8, arrange: 'opposite', leafSize: 1.1, droop: 0.2, flower: { type: 'single', size: 0.8, color: 1 }, fruit: { type: 'pod', size: 0.6, color: 2 } },

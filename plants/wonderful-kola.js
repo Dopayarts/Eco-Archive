@@ -10,6 +10,12 @@ EA.addSpecies('wonderful-kola', {
     ["SPICE", "The peppery seeds are used in place of chilli pepper."],
     ["CAUTION", "The roots are reported to be poisonous and the bark goes into arrow poison; the seeds' safety as a spice is not yet tested."],
   ],
+  treats: ['ULCERS', 'COUGH & COLDS', 'FEVER', 'PAIN'],
+  preparation: [
+    { for: ['ULCERS', 'COUGH & COLDS'], part: 'SEED', method: '', note: 'In western Nigeria the seeds are used for cough and ulcers' },
+    { for: ['FEVER', 'PAIN'], part: '', method: '', note: 'they are also taken for fever and pain.' },
+  ],
+  properties: ['ULCER-HEALING', 'COUGH-EASING', 'FEVER-REDUCING', 'PAIN-RELIEVING'],
   history: "Despite its name it is not a true kola. In Nigeria it flowers almost all year.",
   leaf: { shape: 'oval', len: 1, wid: 0.4, note: 'LEATHERY LEAF BUNCHED AT TIPS' },
   form: { type: 'tree', height: 1.15, trunk: 0.4, branches: 11, nodes: 6, spread: 0.34, stemW: 0.06, leafSize: 1.7, arrange: 'alternate', flower: { type: 'cluster', size: 0.8, color: 3 }, fruit: { type: 'big', size: 0.9, color: 3 } },

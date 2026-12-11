@@ -10,6 +10,12 @@ EA.addSpecies('cleistopholis', {
     ["FIBRE", "The bark is made into mats, baskets, cord and hut walls."],
     ["MEDICINE", "In Nigeria the bark is used for typhoid fever and irregular periods; leaf infusions are taken for fever."],
   ],
+  treats: ['FEVER', 'TYPHOID', 'WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['FEVER', 'TYPHOID', 'WOMEN\'S HEALTH'], part: 'BARK', method: '', note: 'In Nigeria the bark is used for typhoid fever and irregular periods' },
+    { for: ['FEVER'], part: 'LEAF', method: 'INFUSION', note: 'leaf infusions are taken for fever.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTIBACTERIAL'],
   history: "It prefers flat, disturbed, wet ground along rivers, in swamps and in regrowing forest.",
   leaf: { shape: 'oval', len: 1, wid: 0.3, note: 'LONG NARROW SIMPLE LEAF' },
   form: { type: 'tree', height: 1.35, trunk: 0.65, branches: 12, nodes: 6, spread: 0.28, stemW: 0.05, leafSize: 2.3, arrange: 'alternate', flower: { type: 'single', size: 0.8, color: 3 }, fruit: { type: 'berry', size: 0.8, color: 2 } },

@@ -11,6 +11,11 @@ EA.addSpecies('bush-willow', {
     ["WOOD", "Firewood, charcoal, canoes and tool handles; the roots are woven into baskets."],
     ["CAUTION", "Its fruits are toxic, and extracts may be toxic at high doses."],
   ],
+  treats: ['WOUNDS', 'EPILEPSY & CONVULSIONS', 'PILES'],
+  preparation: [
+    { for: ['WOUNDS', 'EPILEPSY & CONVULSIONS', 'PILES'], part: '', method: '', note: 'Nigerian healers use it for epilepsy, haemorrhoids, wounds and fatigue.' },
+  ],
+  properties: ['WOUND-HEALING', 'ANTICONVULSANT'],
   history: "Also called variable combretum. In West Africa it flowers in the second half of the dry season or as the rains begin.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'SILVERY BELOW' },
   form: { type: 'tree', height: 1.2, trunk: 0.45, branches: 8, nodes: 5, spread: 0.35, stemW: 0.08, leafSize: 1.1, arrange: 'opposite', droop: 0.2, flower: { type: 'spike', size: 0.7, color: 'yellow' }, fruit: { type: 'pod', size: 0.7, color: 3 } },

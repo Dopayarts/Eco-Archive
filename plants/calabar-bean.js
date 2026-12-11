@@ -11,6 +11,11 @@ EA.addSpecies('calabar-bean', {
     ["MEDICINE", "Its alkaloid physostigmine is used in eye drops for glaucoma and for myasthenia gravis."],
     ["CAUTION", "The beans are highly poisonous and can cause seizures, breathing failure and death. Never eat them."],
   ],
+  treats: ['EYE PROBLEMS'],
+  preparation: [
+    { for: ['EYE PROBLEMS'], part: '', method: 'DROPS', note: 'Its alkaloid physostigmine is used in eye drops for glaucoma and for myasthenia gravis.' },
+  ],
+  properties: [],
   history: "The beans reached Britain in 1840 and the plant was described in 1861. In 1864 at least 46 children in Liverpool were poisoned by beans thrown out from a ship.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'LEAF OF A TWINING VINE' },
   form: { type: 'vine', height: 1.3, nodes: 12, leafSize: 1.1, droop: 0.3, arrange: 'alternate', flower: { type: 'cluster', size: 0.9, color: 1 }, fruit: { type: 'pod', size: 1.0, hang: true, color: 1 } },

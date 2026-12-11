@@ -10,6 +10,11 @@ EA.addSpecies('mobola-plum', {
     ["WOOD", "Very hard wood full of silica; good charcoal."],
     ["MEDICINE", "Leaves and bark are used for fever and wounds."],
   ],
+  treats: ['FEVER', 'WOUNDS'],
+  preparation: [
+    { for: ['FEVER', 'WOUNDS'], part: 'LEAF / BARK', method: '', note: 'Leaves and bark are used for fever and wounds.' },
+  ],
+  properties: ['FEVER-REDUCING', 'WOUND-HEALING'],
   history: "Farmers often spare mobola plum when clearing land because its fruit is so valued.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'STIFF LEATHERY LEAF, GREY HAIRS BENEATH' },
   form: { type: 'tree', height: 1.25, trunk: 0.4, branches: 11, nodes: 5, spread: 0.46, stemW: 0.07, leafSize: 1.9, arrange: 'alternate', flower: { type: 'cluster', size: 0.9, color: 3 }, fruit: { type: 'big', size: 0.8, color: 3 } },

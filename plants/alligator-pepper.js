@@ -12,6 +12,11 @@ EA.addSpecies('alligator-pepper', {
     ['TRADITIONAL', 'Chewed for stomach and other complaints; evidence is weak.'],
     ['NAMES', 'In Nigeria "alligator pepper" usually means this plant, though some botanists keep that name for related Aframomum species.'],
   ],
+  treats: ['STOMACH UPSET'],
+  preparation: [
+    { for: ['STOMACH UPSET'], part: '', method: 'CHEWED', note: 'Chewed for stomach and other complaints' },
+  ],
+  properties: ['DIGESTIVE'],
   history: 'Under the name grains of paradise, its seeds were a costly spice in medieval Europe. The West African coast where they were bought became known to traders as the Pepper Coast or Grain Coast.',
   leaf: { shape: 'lance', len: 1, wid: 0.15, note: 'SIMPLE NARROW LANCE LEAF, POINTED, IN TWO ROWS' },
   form: { type: 'herb', height: 1.0, stems: 6, nodes: 8, branches: 0, arrange: 'alternate', leafSize: 1.45, flower: { type: 'single', size: 0.9, color: 3 }, fruit: { type: 'big', size: 0.6, color: 2 } },

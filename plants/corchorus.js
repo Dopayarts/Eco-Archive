@@ -10,6 +10,12 @@ EA.addSpecies('corchorus', {
     ["FIBRE", "Its stems give a coarse jute fibre."],
     ["MEDICINE", "Leaves and roots are used for gonorrhoea; fruits and seeds for colic and pneumonia."],
   ],
+  treats: ['STIS', 'STOMACH UPSET', 'PNEUMONIA & TB'],
+  preparation: [
+    { for: ['STIS'], part: 'LEAF / ROOT', method: '', note: 'Leaves and roots are used for gonorrhoea' },
+    { for: ['STOMACH UPSET', 'PNEUMONIA & TB'], part: 'SEED / FRUIT', method: '', note: 'fruits and seeds for colic and pneumonia.' },
+  ],
+  properties: ['ANTIMICROBIAL', 'DIGESTIVE', 'ANTIBACTERIAL'],
   history: "Also called West African mallow and East Indian mallow. It is a wild cousin of ewedu.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'TOOTHED, 2 BRISTLES' },
   form: { type: 'herb', height: 0.5, branches: 6, nodes: 6, arrange: 'alternate', leafSize: 0.6, droop: 0.3, flower: { type: 'single', size: 0.3, color: 'yellow' }, fruit: { type: 'pod', size: 0.4, color: 1 } },

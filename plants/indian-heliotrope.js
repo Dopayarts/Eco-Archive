@@ -10,6 +10,12 @@ EA.addSpecies('indian-heliotrope', {
     ["SKIN", "Across Africa it is used for skin problems and as a pain reliever for rheumatism."],
     ["CAUTION", "It contains liver-damaging alkaloids; teas and medicines made from it have killed people and livestock."],
   ],
+  treats: ['ULCERS', 'EYE PROBLEMS', 'SKIN PROBLEMS', 'PAIN', 'RHEUMATISM & ARTHRITIS'],
+  preparation: [
+    { for: ['ULCERS', 'EYE PROBLEMS'], part: '', method: 'INFUSION', note: 'In Nigeria an infusion is used as an eye lotion and to clean ulcers.' },
+    { for: ['SKIN PROBLEMS', 'PAIN', 'RHEUMATISM & ARTHRITIS'], part: '', method: '', note: 'Across Africa it is used for skin problems and as a pain reliever for rheumatism.' },
+  ],
+  properties: ['ULCER-HEALING', 'SKIN-HEALING', 'PAIN-RELIEVING', 'ANTI-INFLAMMATORY'],
   history: "It has long been used on warts. Its alkaloids can pass into breast milk.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'HAIRY OVAL LEAF' },
   form: { type: 'herb', height: 0.6, stems: 3, nodes: 6, branches: 3, arrange: 'alternate', leafSize: 1.2, droop: 0.25, flower: { type: 'spike', size: 1.0, color: 3 } },

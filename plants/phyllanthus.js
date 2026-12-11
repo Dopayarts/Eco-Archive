@@ -10,6 +10,13 @@ EA.addSpecies('phyllanthus', {
     ["TEETH", "In Nigeria twigs are used as chewing sticks once the spines are removed."],
     ["FOOD", "The slightly sour fruits are eaten, and leaves season soups."],
   ],
+  treats: ['FEVER', 'JAUNDICE & LIVER', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['FEVER'], part: 'BARK / ROOT', method: 'DECOCTION', note: 'In Nigeria a root bark brew is taken for fever, and twig and root brews for jaundice.' },
+    { for: ['JAUNDICE & LIVER'], part: 'ROOT / STEM', method: 'DECOCTION', note: 'In Nigeria a root bark brew is taken for fever, and twig and root brews for jaundice.' },
+    { for: ['TOOTHACHE & MOUTH'], part: 'STEM', method: 'CHEWED', note: 'In Nigeria twigs are used as chewing sticks once the spines are removed.' },
+  ],
+  properties: ['FEVER-REDUCING', 'LIVER-PROTECTING', 'CLEANS TEETH AND MOUTH'],
   history: "In Nigeria it is also known as a weed of rice fields. Its young branches are woven into fish traps.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, note: 'SMALL LEAF ON A LEAFY SPRAY' },
   form: { type: 'shrub', height: 0.9, branches: 7, nodes: 7, trunk: 0.25, spread: 0.4, arrange: 'alternate', leafSize: 0.9, droop: 0.4, flower: { type: 'cluster', size: 0.4, color: 3 }, fruit: { type: 'berry', size: 0.5, color: 1 } },

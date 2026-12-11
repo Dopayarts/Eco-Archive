@@ -10,6 +10,11 @@ EA.addSpecies('black-jack', {
     ["MEDICINE", "In Nigeria seed powder or ash is rubbed into cuts to numb them."],
     ["BEES", "The flowers give nectar to honeybees."],
   ],
+  treats: ['WOUNDS'],
+  preparation: [
+    { for: ['WOUNDS'], part: 'SEED', method: 'POULTICE', note: 'In Nigeria seed powder or ash is rubbed into cuts to numb them.' },
+  ],
+  properties: ['WOUND-HEALING'],
   history: "Its barbed seeds travel on animals and people, which has spread it across the warm parts of the world.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, serr: 0.3, compound: 'trifoliate', leaflets: 3, note: 'TOOTHED LEAFLETS IN THREES' },
   form: { type: 'herb', height: 0.75, stems: 4, nodes: 6, branches: 4, arrange: 'opposite', leafSize: 0.85, droop: 0.25, flower: { type: 'head', size: 0.8, color: 3 } },

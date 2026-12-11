@@ -10,6 +10,13 @@ EA.addSpecies('paullinia', {
     ["MEDICINE", "In Nigeria it is used for arthritis and rheumatism."],
     ["CAUTION", "Its stems have been used to poison fish in pools."],
   ],
+  treats: ['BLEEDING', 'FEVER', 'PAIN', 'RHEUMATISM & ARTHRITIS'],
+  preparation: [
+    { for: ['BLEEDING'], part: '', method: '', note: 'In West Africa it is mainly used to stop bleeding' },
+    { for: ['FEVER', 'PAIN'], part: 'LEAF', method: 'DECOCTION', note: 'leaf brews are taken for fever with aches.' },
+    { for: ['RHEUMATISM & ARTHRITIS'], part: '', method: '', note: 'In Nigeria it is used for arthritis and rheumatism.' },
+  ],
+  properties: ['STOPS BLEEDING', 'FEVER-REDUCING', 'PAIN-RELIEVING', 'ANTI-INFLAMMATORY'],
   history: "The naturalist Henry Walter Bates described its stems being used to poison fish in shallow pools. Caterpillars of many butterflies feed on it.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, serr: 0.25, compound: 'pinnate', leaflets: 5, note: 'FIVE TOOTHED LEAFLETS, WINGED STALK' },
   form: { type: 'vine', height: 1.1, nodes: 12, leafSize: 1.2, droop: 0.3, arrange: 'alternate', flower: { type: 'cluster', size: 0.7, color: 3 }, fruit: { type: 'berry', size: 0.7, color: 1 } },

@@ -10,6 +10,11 @@ EA.addSpecies('abura', {
     ["MEDICINE", "A bark decoction is used for fever, dysentery and high blood pressure."],
     ["CAUTION", "The bark is a fish poison, and its sawdust can cause nausea, eye irritation and dizziness."],
   ],
+  treats: ['FEVER', 'DYSENTERY', 'HIGH BLOOD PRESSURE'],
+  preparation: [
+    { for: ['FEVER', 'DYSENTERY', 'HIGH BLOOD PRESSURE'], part: 'BARK', method: 'DECOCTION', note: 'A bark decoction is used for fever, dysentery and high blood pressure.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTI-DIARRHOEAL', 'BLOOD-PRESSURE LOWERING'],
   history: "Also called Mitragyna ledermannii. In Nigeria it fruits twice a year; its leaves wrap kola nuts.",
   leaf: { shape: 'round', len: 1.4, wid: 1.0, note: 'LEATHERY' },
   form: { type: 'tree', height: 1.6, trunk: 0.65, branches: 9, nodes: 5, spread: 0.4, stemW: 0.1, leafSize: 1.4, arrange: 'opposite', droop: 0.1, flower: { type: 'head', size: 0.6, color: 'white' }, fruit: { type: 'berry', size: 0.5, color: 2 } },

@@ -9,6 +9,11 @@ EA.addSpecies('mexican-poppy', {
     ['TRADITIONAL', 'The yellow sap is applied to warts, sores and skin infections.'],
     ['CAUTION', 'The seeds and their oil are poisonous; seeds mixed into mustard or other cooking oil have caused mass poisoning (epidemic dropsy) in India.'],
   ],
+  treats: ['WOUNDS', 'SKIN PROBLEMS', 'INFECTIONS'],
+  preparation: [
+    { for: ['WOUNDS', 'SKIN PROBLEMS', 'INFECTIONS'], part: 'SAP', method: 'POULTICE', note: 'The yellow sap is applied to warts, sores and skin infections.' },
+  ],
+  properties: ['WOUND-HEALING', 'SKIN-HEALING', 'ANTIMICROBIAL'],
   history: 'Mexican poppy reached Africa and Asia as a seed contaminant and is now a common weed of dry places. It thrives in the dry season on sandy riverbeds where little else grows.',
   leaf: { shape: 'lance', len: 1, wid: 0.45, serr: 0.35, note: 'DEEPLY LOBED LEAF, SPINY EDGES, BLUE-GREY WITH WHITE VEINS' },
   form: { type: 'herb', height: 0.8, stems: 1, nodes: 6, branches: 3, arrange: 'alternate', leafSize: 1, flower: { type: 'single', size: 1.2, color: 3 }, fruit: { type: 'pod', size: 0.7, color: 1 } },

@@ -11,6 +11,12 @@ EA.addSpecies('parquetina', {
     ["FIBRE", "The inner bark makes fishing nets and lines."],
     ["CAUTION", "The latex is very toxic and has caused deaths; it burns the skin and may blind."],
   ],
+  treats: ['ANAEMIA', 'DIARRHOEA', 'SKIN PROBLEMS', 'DIABETES'],
+  preparation: [
+    { for: ['ANAEMIA'], part: '', method: '', note: 'In Nigeria it is part of a herbal tonic sold for anaemia' },
+    { for: ['DIARRHOEA', 'SKIN PROBLEMS', 'DIABETES'], part: 'LEAF / ROOT', method: 'DECOCTION', note: 'leaf and root brews are used for diarrhoea, diabetes and skin disease.' },
+  ],
+  properties: ['TONIC', 'BLOOD-BUILDING', 'ANTI-DIARRHOEAL', 'SKIN-HEALING', 'BLOOD-SUGAR LOWERING'],
   history: "Its Yoruba name, ewe ogbo, is said to mean the leaf that hears, and it is used in incantations.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'GLOSSY LEAF, NEARLY STALKLESS' },
   form: { type: 'vine', height: 1.05, nodes: 12, leafSize: 1.5, droop: 0.3, flower: { type: 'cluster', size: 1.0, color: 1 }, fruit: { type: 'pod', size: 0.9, color: 2 } },

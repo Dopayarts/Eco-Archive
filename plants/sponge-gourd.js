@@ -9,6 +9,11 @@ EA.addSpecies('sponge-gourd', {
     ["HOUSEHOLD", "Dried fibres are used as bathing and dish sponges."],
     ["MEDICINE", "In Nigeria the fruit pulp is used as a soothing skin treatment."],
   ],
+  treats: ['SKIN PROBLEMS'],
+  preparation: [
+    { for: ['SKIN PROBLEMS'], part: 'FRUIT', method: '', note: 'In Nigeria the fruit pulp is used as a soothing skin treatment.' },
+  ],
+  properties: ['SKIN-HEALING'],
   history: "The luffa sponge is a household staple across Nigeria. The vines are often grown over fences and roofs.",
   leaf: { shape: 'lance', len: 0.9, wid: 0.45, compound: 'palmate', leaflets: 5, serr: 0.1, note: 'PALMATELY LOBED LEAF, 5-7 LOBES' },
   form: { type: 'vine', height: 1.3, nodes: 11, leafSize: 1.2, droop: 0.35, flower: { type: 'single', size: 1.1, color: 3 }, fruit: { type: 'pod', size: 1.6, hang: true, color: 2 } },

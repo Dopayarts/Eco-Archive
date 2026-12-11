@@ -10,6 +10,12 @@ EA.addSpecies('soursop', {
     ["TRADITIONAL", "Leaf tea is widely promoted for sleep and even cancer; there is no good evidence for cancer claims."],
     ["CAUTION", "Seeds, and heavy long-term use of leaf and fruit, contain annonacin, linked to nerve damage; do not swallow the seeds."],
   ],
+  treats: ['SLEEP & NERVES', 'CANCER'],
+  preparation: [
+    { for: ['SLEEP & NERVES', 'CANCER'], part: 'LEAF', method: 'INFUSION', note: 'Leaf tea is widely promoted for sleep and even cancer' },
+    { for: ['CANCER'], part: '', method: '', note: 'there is no good evidence for cancer claims.' },
+  ],
+  properties: ['CALMING', 'STUDIED AGAINST CANCER'],
   history: "Soursop came from the Caribbean and South America. In Nigeria it has become popular in recent years, with seedlings and leaf tea widely sold.",
   leaf: { shape: 'lance', len: 1, wid: 0.38, note: 'SIMPLE OBLONG LEAF, GLOSSY, POINTED, STRONG-SMELLING' },
   form: { type: 'tree', height: 1.2, trunk: 0.4, branches: 5, nodes: 5, spread: 0.24, stemW: 0.04, leafSize: 1.6, arrange: 'alternate', flower: { type: 'single', size: 0.8, color: 2 }, fruit: { type: 'big', size: 1.3, hang: true, color: 1 } },

@@ -10,6 +10,11 @@ EA.addSpecies('monkey-kola', {
     ["FOOD", "The sweet pulp around the seeds is eaten fresh; it is sold in markets in the south-east."],
     ["TRADITIONAL", "Seeds are studied for antimicrobial activity; evidence is early."],
   ],
+  treats: ['INFECTIONS'],
+  preparation: [
+    { for: ['INFECTIONS'], part: 'SEED', method: '', note: 'Seeds are studied for antimicrobial activity' },
+  ],
+  properties: ['ANTIMICROBIAL'],
   history: "Several wild kola relatives are called monkey kola because monkeys eat them too. They remain mostly forest and farm-edge trees, not orchard crops.",
   leaf: { shape: 'lance', len: 1, wid: 0.3, compound: 'palmate', leaflets: 5, note: 'PALMATE LEAF, 5-7 LONG LEAFLETS' },
   form: { type: 'tree', height: 1.25, trunk: 0.4, branches: 6, nodes: 4, spread: 0.28, stemW: 0.04, leafSize: 1.9, arrange: 'alternate', flower: { type: 'cluster', size: 0.6, color: 3 }, fruit: { type: 'big', size: 0.9, hang: true, color: 2 } },

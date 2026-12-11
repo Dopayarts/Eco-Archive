@@ -11,6 +11,11 @@ EA.addSpecies('wood-nettle', {
     ["MEDICINE", "In Africa it is used for worms, hernia, fever and wounds."],
     ["CAUTION", "The hairs sting on contact."],
   ],
+  treats: ['FEVER', 'WORMS', 'WOUNDS', 'HERNIA'],
+  preparation: [
+    { for: ['FEVER', 'WORMS', 'WOUNDS', 'HERNIA'], part: '', method: '', note: 'In Africa it is used for worms, hernia, fever and wounds.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTHELMINTIC (EXPELS WORMS)', 'WOUND-HEALING'],
   history: "Also called West Indian nettle. Giant African land snails love to eat it.",
   leaf: { shape: 'heart', len: 1, wid: 0.75, note: 'TOOTHED LEAF WITH STINGING HAIRS' },
   form: { type: 'herb', height: 0.6, branches: 2, nodes: 6, arrange: 'alternate', leafSize: 1.0, droop: 0.15, flower: { type: 'cluster', size: 0.4, color: 2 }, fruit: { type: 'berry', size: 0.2, color: 2 } },

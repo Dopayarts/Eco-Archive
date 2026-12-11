@@ -10,6 +10,12 @@ EA.addSpecies('trellis-vine', {
     ["RESEARCH", "A study at Ido-Ekiti tested its leaves and stems for germ-killing and antioxidant power."],
     ["CAUTION", "It contains cardenolides, heart-active compounds; do not take it without expert advice."],
   ],
+  treats: ['MALARIA', 'FEVER', 'WORMS', 'COUGH & COLDS', 'INFECTIONS'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER', 'WORMS', 'COUGH & COLDS'], part: '', method: '', note: 'It is used for worms, fever, cough, colds and malaria, including in southwest Nigeria.' },
+    { for: ['INFECTIONS'], part: 'LEAF / STEM', method: 'LAB STUDY', note: 'A study at Ido-Ekiti tested its leaves and stems for germ-killing and antioxidant power.' },
+  ],
+  properties: ['ANTIMALARIAL', 'FEVER-REDUCING', 'ANTHELMINTIC (EXPELS WORMS)', 'COUGH-EASING', 'ANTIOXIDANT', 'ANTIMICROBIAL'],
   history: "Its fruit is among the slowest to ripen of any vine in this archive.",
   leaf: { shape: 'heart', len: 1, wid: 0.9, note: 'BROAD LEAF, VELVETY BELOW' },
   form: { type: 'vine', height: 0.9, branches: 4, nodes: 9, arrange: 'opposite', leafSize: 0.9, droop: 0.2, flower: { type: 'cluster', size: 0.6, color: 3 }, fruit: { type: 'pod', size: 0.8, color: 2 } },

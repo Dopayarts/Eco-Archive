@@ -11,6 +11,11 @@ EA.addSpecies('lannea', {
     ["DYE", "Parts of the tree are used in dyeing."],
     ["MEDICINE", "Used for stomach pain, diarrhoea and rheumatism."],
   ],
+  treats: ['DIARRHOEA', 'STOMACH UPSET', 'RHEUMATISM & ARTHRITIS'],
+  preparation: [
+    { for: ['DIARRHOEA', 'STOMACH UPSET', 'RHEUMATISM & ARTHRITIS'], part: '', method: '', note: 'Used for stomach pain, diarrhoea and rheumatism.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'DIGESTIVE', 'ANTI-INFLAMMATORY'],
   history: "Lannea fruits ripen while the tree is bare, just as the rains begin.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, compound: 'pinnate', leaflets: 9, note: 'PINNATE LEAF, NARROW OVAL LEAFLETS' },
   form: { type: 'tree', height: 1.1, trunk: 0.35, branches: 9, nodes: 5, spread: 0.36, stemW: 0.06, leafSize: 1.9, arrange: 'alternate', fruit: { type: 'berry', size: 1.8, color: 2 } },

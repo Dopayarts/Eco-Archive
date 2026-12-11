@@ -9,6 +9,11 @@ EA.addSpecies('indian-squill', {
     ["MEDICINE", "Its bulb is an Ayurvedic medicine in India for chest and heart problems."],
     ["CAUTION", "A very poisonous plant: too much bulb causes nausea and vomiting. Use only under expert care."],
   ],
+  treats: ['HEART TROUBLE'],
+  preparation: [
+    { for: ['HEART TROUBLE'], part: 'TUBER', method: '', note: 'Its bulb is an Ayurvedic medicine in India for chest and heart problems.' },
+  ],
+  properties: ['HEART TONIC'],
   history: "Also called true squill and sea onion. It grows on rocky savanna.",
   leaf: { shape: 'blade', len: 1, wid: 0.1, note: 'NARROW LEAF' },
   form: { type: 'rosette', height: 0.5, count: 8, leafSize: 1.4, pitch: [0.9, 1.4], droop: 0.25, flower: { type: 'spike', size: 1.0, color: 3 } },

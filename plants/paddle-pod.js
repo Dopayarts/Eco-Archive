@@ -12,6 +12,11 @@ EA.addSpecies('paddle-pod', {
     ["CRAFT", "Its tough, termite-proof stems tie roofs and make baskets and beehives."],
     ["CAUTION", "The fruits are poisonous."],
   ],
+  treats: ['MALARIA', 'SKIN PROBLEMS', 'DIABETES', 'INFECTIONS'],
+  preparation: [
+    { for: ['MALARIA', 'SKIN PROBLEMS', 'DIABETES', 'INFECTIONS'], part: 'ROOT', method: '', note: 'In Nigeria a root extract treats malaria and skin infections, and in Akwa Ibom the roots are used for diabetes.' },
+  ],
+  properties: ['ANTIMALARIAL', 'SKIN-HEALING', 'BLOOD-SUGAR LOWERING', 'ANTIMICROBIAL'],
   history: "Also known as Hippocratea africana. In West Africa it flowers in the second half of the dry season.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'SHINY, OPPOSITE' },
   form: { type: 'vine', height: 1.2, nodes: 11, leafSize: 0.9, droop: 0.3, arrange: 'opposite', flower: { type: 'cluster', size: 0.5, color: 1 }, fruit: { type: 'pod', size: 0.8, color: 2 } },

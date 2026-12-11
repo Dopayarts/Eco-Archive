@@ -11,6 +11,11 @@ EA.addSpecies('cassytha', {
     ["DYE", "Women use its extract as a black dye."],
     ["CAUTION", "A Minna study found it slowed weight gain and raised cholesterol in rats, and it holds traces of metals."],
   ],
+  treats: ['WORMS', 'JAUNDICE & LIVER', 'BREAST MILK'],
+  preparation: [
+    { for: ['WORMS', 'JAUNDICE & LIVER', 'BREAST MILK'], part: '', method: '', note: 'In Nigeria it is used to expel worms, for jaundice and to stop milk flow after a stillbirth.' },
+  ],
+  properties: ['ANTHELMINTIC (EXPELS WORMS)', 'LIVER-PROTECTING', 'INCREASES MILK'],
   history: "It has no roots of its own once grown; it lives by tapping its host plants.",
   leaf: { shape: 'thread', len: 1, wid: 0.05, note: 'LEAFLESS STEM' },
   form: { type: 'vine', height: 0.8, branches: 6, nodes: 8, arrange: 'alternate', leafSize: 0.2, droop: 0.3, flower: { type: 'cluster', size: 0.3, color: 3 }, fruit: { type: 'berry', size: 0.3, color: 3 } },

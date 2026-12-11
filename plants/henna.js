@@ -11,6 +11,11 @@ EA.addSpecies('henna', {
     ["CUSTOM", "Ranar Kunshi, henna day, is part of Hausa wedding ceremonies."],
     ["MEDICINE", "In northern Nigeria the leaves are used in traditional treatment of sleeping sickness."],
   ],
+  treats: ['SLEEPING SICKNESS'],
+  preparation: [
+    { for: ['SLEEPING SICKNESS'], part: 'LEAF', method: '', note: 'In northern Nigeria the leaves are used in traditional treatment of sleeping sickness.' },
+  ],
+  properties: ['ANTIPARASITIC'],
   history: "Henna has been used for body art for thousands of years. In northern Nigeria brides are decorated with lalle, sometimes mixed into a scrub called dilke.",
   leaf: { shape: 'lance', len: 0.8, wid: 0.4, note: 'SMALL SMOOTH ELLIPTIC LEAF, OPPOSITE PAIRS' },
   form: { type: 'shrub', height: 0.95, trunk: 0.2, branches: 9, nodes: 6, spread: 0.3, stemW: 0.03, leafSize: 1.0, arrange: 'opposite', flower: { type: 'cluster', size: 1.3, color: 3 }, fruit: { type: 'berry', size: 1.6, color: 2 } },

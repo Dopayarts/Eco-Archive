@@ -9,6 +9,12 @@ EA.addSpecies('cow-foot-leaf', {
     ['CULINARY', 'Young leaves are cooked as a vegetable or used to wrap food in parts of West and Central Africa.'],
     ['TRADITIONAL', 'Leaves are warmed and applied to swellings and sores, and taken for stomach pain, across Africa, Asia and the Americas. Evidence is weak.'],
   ],
+  treats: ['STOMACH UPSET', 'WOUNDS', 'INFLAMMATION & SWELLING'],
+  preparation: [
+    { for: ['STOMACH UPSET'], part: 'LEAF', method: '', note: 'Leaves are warmed and applied to swellings and sores, and taken for stomach pain, across Africa, Asia and the Americas.' },
+    { for: ['WOUNDS', 'INFLAMMATION & SWELLING'], part: 'LEAF', method: 'POULTICE', note: 'Leaves are warmed and applied to swellings and sores, and taken for stomach pain, across Africa, Asia and the Americas.' },
+  ],
+  properties: ['DIGESTIVE', 'WOUND-HEALING', 'ANTI-INFLAMMATORY'],
   history: 'Cow-foot leaf is a relative of black pepper and uziza. Found on every tropical continent, it has a long record in folk medicine from Brazil to the Philippines.',
   leaf: { shape: 'heart', len: 1, wid: 1, note: 'SIMPLE ROUND LEAF, DEEP HEART-SHAPED BASE, SMOOTH EDGE' },
   form: { type: 'shrub', height: 1.05, branches: 4, nodes: 5, trunk: 0.3, spread: 0.3, arrange: 'alternate', leafSize: 1.4, flower: { type: 'umbel', size: 0.9, color: 3 } },

@@ -11,6 +11,11 @@ EA.addSpecies('sweet-broom', {
     ["BROOM", "The bushy stems are tied into quick brooms."],
     ["DRINK", "Seeds soaked overnight make a cooling drink."],
   ],
+  treats: ['SICKLE CELL'],
+  preparation: [
+    { for: ['SICKLE CELL'], part: '', method: '', note: 'Healers in Nigeria use it in recipes for sickle cell disease.' },
+  ],
+  properties: ['ANTI-SICKLING'],
   history: "Also called licorice weed and goatweed. Its compounds have been studied for antiviral activity.",
   leaf: { shape: 'lance', len: 1, wid: 0.3, note: 'SMALL LEAF' },
   form: { type: 'herb', height: 0.55, branches: 6, nodes: 7, arrange: 'opposite', leafSize: 0.7, droop: 0.1, flower: { type: 'single', size: 0.4, color: 3 }, fruit: { type: 'berry', size: 0.3, color: 2 } },

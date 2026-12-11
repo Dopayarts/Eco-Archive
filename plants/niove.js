@@ -10,6 +10,11 @@ EA.addSpecies('niove', {
     ["MEDICINE", "Bark and sap are used in Central African medicine; seeds treat skin diseases."],
     ["FOOD", "The seed aril is edible."],
   ],
+  treats: ['SKIN PROBLEMS'],
+  preparation: [
+    { for: ['SKIN PROBLEMS'], part: 'SEED', method: '', note: 'seeds treat skin diseases.' },
+  ],
+  properties: ['SKIN-HEALING'],
   history: "Its French name, arbre a pagaies, means paddle tree.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, note: 'NARROW LEAF, 5-16 CM' },
   form: { type: 'tree', height: 1.3, trunk: 0.55, branches: 9, nodes: 5, spread: 0.3, stemW: 0.08, leafSize: 1.2, arrange: 'alternate', droop: 0.15, flower: { type: 'head', size: 0.6, color: 1 }, fruit: { type: 'berry', size: 0.9, color: 3 } },

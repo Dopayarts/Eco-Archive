@@ -11,6 +11,11 @@ EA.addSpecies('velvet-tamarind', {
     ["TRADITIONAL", "Leaves and bark are used for coughs and diarrhoea; evidence is weak."],
     ["WOOD", "Hard, termite-resistant timber."],
   ],
+  treats: ['DIARRHOEA', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['DIARRHOEA', 'COUGH & COLDS'], part: 'LEAF / BARK', method: '', note: 'Leaves and bark are used for coughs and diarrhoea' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'COUGH-EASING'],
   history: "Velvet tamarind is gathered from wild and farm trees across West Africa. Its season is a highlight for school children.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'pinnate', leaflets: 5, note: 'PINNATE LEAF, 5-7 GLOSSY POINTED LEAFLETS' },
   form: { type: 'tree', height: 1.3, trunk: 0.4, branches: 8, nodes: 4, spread: 0.3, stemW: 0.045, leafSize: 1.7, arrange: 'alternate', flower: { type: 'cluster', size: 1.4, color: 3 }, fruit: { type: 'berry', size: 2.4, hang: true, color: 1 } },

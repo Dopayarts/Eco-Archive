@@ -10,6 +10,11 @@ EA.addSpecies('morning-glory', {
     ["SAND", "It binds sand dunes, and is used as tinder and to dye cloth and hair."],
     ["CAUTION", "Toxic. People and grazing animals do not eat it; fungi living in it can poison cattle, sheep and goats."],
   ],
+  treats: ['STOMACH UPSET', 'SKIN PROBLEMS'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'SKIN PROBLEMS'], part: 'STEM', method: 'DECOCTION', note: 'In Nigeria a brew of the shoots is put on boils and taken for stomach problems.' },
+  ],
+  properties: ['DIGESTIVE', 'SKIN-HEALING'],
   history: "Also called ginger-leaf morning glory. In Nigeria horses that graze it by accident can get diarrhoea.",
   leaf: { shape: 'heart', len: 1, wid: 0.9, note: 'KIDNEY-SHAPED LEAF' },
   form: { type: 'vine', height: 0.6, nodes: 12, leafSize: 0.75, droop: 0.5, arrange: 'alternate', flower: { type: 'single', size: 1.1, color: 2 }, fruit: { type: 'berry', size: 0.5, color: 1 } },

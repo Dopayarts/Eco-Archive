@@ -10,6 +10,12 @@ EA.addSpecies('forest-burr', {
     ["FOOD", "In Ghana the leaves go into soup."],
     ["CAUTION", "Unwashed leaves have caused colic, and high doses affected sperm in rat tests."],
   ],
+  treats: ['PAIN', 'URINARY & KIDNEY', 'WOMEN\'S HEALTH', 'FEVER', 'SKIN PROBLEMS', 'COUGH & COLDS', 'FRACTURES & SPRAINS'],
+  preparation: [
+    { for: ['PAIN', 'URINARY & KIDNEY', 'WOMEN\'S HEALTH'], part: '', method: '', note: 'In Nigeria it is used for urinary pain, cystitis and womb problems' },
+    { for: ['FEVER', 'SKIN PROBLEMS', 'COUGH & COLDS', 'FRACTURES & SPRAINS'], part: 'LEAF', method: 'DECOCTION', note: 'Nsukka healers use the leaves for fractures, boils, cough and fever.' },
+  ],
+  properties: ['PAIN-RELIEVING', 'DIURETIC', 'FEVER-REDUCING', 'SKIN-HEALING', 'COUGH-EASING'],
   history: "Also called creeping cock's comb. Its fluffy fruits are balled up to strain milk.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'OPPOSITE LEAF' },
   form: { type: 'herb', height: 0.8, branches: 5, nodes: 6, arrange: 'opposite', leafSize: 0.7, droop: 0.3, flower: { type: 'spike', size: 0.6, color: 3 }, fruit: { type: 'berry', size: 0.25, color: 2 } },

@@ -10,6 +10,12 @@ EA.addSpecies('holoptelea', {
     ["TIMBER", "Pale wood for furniture, flooring, joinery and crates."],
     ["SHADE", "Planted as an ornamental and roadside tree."],
   ],
+  treats: ['CONSTIPATION', 'WORMS', 'RHEUMATISM & ARTHRITIS'],
+  preparation: [
+    { for: ['CONSTIPATION', 'WORMS'], part: 'BARK / SEED', method: '', note: 'In Nigeria root and bark soaks are used for rheumatism, the bark against worms and the seeds as a laxative.' },
+    { for: ['RHEUMATISM & ARTHRITIS'], part: 'BARK / ROOT', method: '', note: 'In Nigeria root and bark soaks are used for rheumatism, the bark against worms and the seeds as a laxative.' },
+  ],
+  properties: ['LAXATIVE', 'ANTHELMINTIC (EXPELS WORMS)', 'ANTI-INFLAMMATORY'],
   history: "The iodine smell of its bark is said to keep elephants away.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'OVATE LEAF, 5-18 CM' },
   form: { type: 'tree', height: 1.5, trunk: 0.6, branches: 9, nodes: 5, spread: 0.3, stemW: 0.09, leafSize: 1.2, arrange: 'alternate', droop: 0.15, flower: { type: 'cluster', size: 0.5, color: 2 }, fruit: { type: 'pod', size: 0.8, color: 3 } },

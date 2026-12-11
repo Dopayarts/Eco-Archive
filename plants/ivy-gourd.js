@@ -9,6 +9,12 @@ EA.addSpecies('ivy-gourd', {
     ["FOOD", "The sweet red fruits are eaten raw or in stews; leaves and shoots are cooked as greens."],
     ["MEDICINE", "Used to lower high blood pressure and treat abscesses; in Niger the roots treat stomach troubles."],
   ],
+  treats: ['SKIN PROBLEMS', 'HIGH BLOOD PRESSURE', 'STOMACH UPSET'],
+  preparation: [
+    { for: ['SKIN PROBLEMS', 'HIGH BLOOD PRESSURE'], part: '', method: '', note: 'Used to lower high blood pressure and treat abscesses' },
+    { for: ['STOMACH UPSET'], part: 'ROOT', method: '', note: 'in Niger the roots treat stomach troubles.' },
+  ],
+  properties: ['SKIN-HEALING', 'BLOOD-PRESSURE LOWERING', 'DIGESTIVE'],
   history: "Also called scarlet-fruited gourd. It has become an invasive weed in Florida, Australia and the Pacific.",
   leaf: { shape: 'tri', len: 1, wid: 1, note: '3-5 LOBED LEAF' },
   form: { type: 'vine', height: 1.0, branches: 3, nodes: 8, arrange: 'alternate', leafSize: 0.8, droop: 0.2, flower: { type: 'single', size: 0.5, color: 3 }, fruit: { type: 'berry', size: 0.6, color: 2 } },

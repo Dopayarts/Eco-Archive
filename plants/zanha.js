@@ -11,6 +11,12 @@ EA.addSpecies('zanha', {
     ["MEDICINE", "A bark decoction is taken for malaria, and powdered bark is sniffed for chest problems."],
     ["CAUTION", "It is rich in saponins, and West African sources say its fruits are not eaten."],
   ],
+  treats: ['MALARIA', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['MALARIA'], part: 'BARK', method: 'DECOCTION', note: 'A bark decoction is taken for malaria, and powdered bark is sniffed for chest problems.' },
+    { for: ['COUGH & COLDS'], part: 'BARK', method: 'POWDER', note: 'A bark decoction is taken for malaria, and powdered bark is sniffed for chest problems.' },
+  ],
+  properties: ['ANTIMALARIAL', 'COUGH-EASING'],
   history: "Also called smooth-fruited zanha. It drops its leaves in the dry season.",
   leaf: { shape: 'oval', len: 1, wid: 0.4, compound: 'pinnate', note: '3-7 PAIRS OF LEAFLETS' },
   form: { type: 'tree', height: 1.6, trunk: 0.55, branches: 8, nodes: 5, spread: 0.22, stemW: 0.1, leafSize: 1.1, arrange: 'alternate', droop: 0.15, flower: { type: 'cluster', size: 0.4, color: 3 }, fruit: { type: 'berry', size: 0.4, color: 'yellow' } },

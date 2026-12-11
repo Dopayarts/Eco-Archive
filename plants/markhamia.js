@@ -10,6 +10,11 @@ EA.addSpecies('markhamia', {
     ["WOOD", "The wood is used for posts, poles, tool handles and firewood."],
     ["BEES", "The flowers give nectar to honeybees."],
   ],
+  treats: ['MALARIA', 'HEADACHE', 'TOOTHACHE & MOUTH', 'SNAKEBITE & STINGS'],
+  preparation: [
+    { for: ['MALARIA', 'HEADACHE', 'TOOTHACHE & MOUTH', 'SNAKEBITE & STINGS'], part: 'LEAF / BARK / ROOT', method: '', note: 'Roots, bark and leaves are used for toothache, headache, malaria and snakebite.' },
+  ],
+  properties: ['ANTIMALARIAL', 'PAIN-RELIEVING', 'CLEANS TEETH AND MOUTH', 'ANTIDOTE'],
   history: "In Nigeria the capsules ripen from December to January. IITA in Ibadan raises it from seed, which must be sown fresh.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'pinnate', leaflets: 9, note: 'PAPERY LEAFLETS IN PAIRS' },
   form: { type: 'tree', height: 1.25, trunk: 0.55, branches: 11, nodes: 6, spread: 0.28, stemW: 0.06, leafSize: 2.0, arrange: 'opposite', flower: { type: 'cluster', size: 1.3, color: 3 }, fruit: { type: 'pod', size: 1.2, hang: true, color: 2 } },

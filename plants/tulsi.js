@@ -10,6 +10,11 @@ EA.addSpecies('tulsi', {
     ['CULTURAL', 'Sacred in Hinduism; planted at temples and homes in India.'],
     ['TRADITIONAL', 'Used for colds, coughs and stress in Ayurveda; small human trials exist but evidence is limited.'],
   ],
+  treats: ['COUGH & COLDS'],
+  preparation: [
+    { for: ['COUGH & COLDS'], part: '', method: '', note: 'Used for colds, coughs and stress in Ayurveda' },
+  ],
+  properties: ['COUGH-EASING'],
   history: 'Holy basil has been grown in India for over 3,000 years. In Nigeria it is a less common relative of scent leaf and basil, grown in home and herb gardens.',
   leaf: { shape: 'oval', len: 1, wid: 0.55, serr: 0.1, note: 'SIMPLE OVAL LEAF, SLIGHTLY TOOTHED, SOFT AND HAIRY' },
   form: { type: 'herb', height: 0.75, stems: 3, nodes: 7, branches: 2, arrange: 'opposite', leafSize: 0.7, flower: { type: 'spike', size: 0.9, color: 2 } },

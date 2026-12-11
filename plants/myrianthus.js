@@ -10,6 +10,11 @@ EA.addSpecies('myrianthus', {
     ["MEDICINE", "In Nigeria leaf extracts are used for dysentery and vomiting, and Igala healers add the leaves to fever remedies for children."],
     ["MULCH", "The leaves make a good mulch in fallow land."],
   ],
+  treats: ['FEVER', 'DYSENTERY', 'STOMACH UPSET'],
+  preparation: [
+    { for: ['FEVER', 'DYSENTERY', 'STOMACH UPSET'], part: 'LEAF', method: '', note: 'In Nigeria leaf extracts are used for dysentery and vomiting, and Igala healers add the leaves to fever remedies for children.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTI-DIARRHOEAL', 'DIGESTIVE'],
   history: "Its names include giant yellow mulberry and bush pineapple, for the clustered fruit. In Enugu markets the leaves are sold from about February to October.",
   leaf: { shape: 'lance', len: 1, wid: 0.3, serr: 0.3, compound: 'palmate', leaflets: 6, note: 'PALMATE LEAF OF 5-7 TOOTHED LEAFLETS' },
   form: { type: 'tree', height: 1.0, trunk: 0.4, branches: 8, nodes: 5, spread: 0.36, stemW: 0.06, leafSize: 1.4, arrange: 'alternate', droop: 0.2, flower: { type: 'cluster', size: 0.7, color: 2 }, fruit: { type: 'big', size: 1.2, color: 2 } },

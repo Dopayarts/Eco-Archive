@@ -10,6 +10,11 @@ EA.addSpecies('sandbox-tree', {
     ["MEDICINE", "It is used for skin problems, stomach upsets and coughs."],
     ["CAUTION", "The milky sap and seeds are poisonous; the sap was used as fish and arrow poison."],
   ],
+  treats: ['STOMACH UPSET', 'SKIN PROBLEMS', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'SKIN PROBLEMS', 'COUGH & COLDS'], part: '', method: '', note: 'It is used for skin problems, stomach upsets and coughs.' },
+  ],
+  properties: ['DIGESTIVE', 'SKIN-HEALING', 'COUGH-EASING'],
   history: "Unripe capsules were once sawn in half to hold sand for drying ink, hence the name sandbox tree.",
   leaf: { shape: 'heart', len: 1, wid: 0.8, serr: 0.1, note: 'LARGE OVAL LEAF' },
   form: { type: 'tree', height: 1.3, trunk: 0.55, branches: 10, nodes: 6, spread: 0.36, stemW: 0.08, leafSize: 1.9, arrange: 'alternate', flower: { type: 'spike', size: 1.0, color: 1 }, fruit: { type: 'big', size: 0.8, color: 2 } },

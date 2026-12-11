@@ -11,6 +11,13 @@ EA.addSpecies('curculigo', {
     ["FOOD", "In West Africa the rhizome is used to make infant food and sorghum beer, and the seed capsule is eaten."],
     ["MEDICINE", "In Congo it is a hernia remedy."],
   ],
+  treats: ['CONSTIPATION', 'COUGH & COLDS', 'STIS', 'HERNIA'],
+  preparation: [
+    { for: ['CONSTIPATION'], part: '', method: '', note: 'In northern Nigeria it is used as a purgative' },
+    { for: ['COUGH & COLDS', 'STIS'], part: '', method: '', note: 'Nigerian records also list it for coughs and gonorrhoea.' },
+    { for: ['HERNIA'], part: '', method: '', note: 'In Congo it is a hernia remedy.' },
+  ],
+  properties: ['LAXATIVE', 'COUGH-EASING', 'ANTIMICROBIAL'],
   history: "Rhizomes are sold in Lagos markets. The rootstock is held to be non-poisonous.",
   leaf: { shape: 'blade', len: 1.2, wid: 0.15, note: 'GRASS-LIKE' },
   form: { type: 'rosette', height: 0.4, count: 12, leafSize: 1.2, pitch: [0.3, 1.3], droop: 0.2, flower: { type: 'none' } },

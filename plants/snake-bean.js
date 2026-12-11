@@ -10,6 +10,12 @@ EA.addSpecies('snake-bean', {
     ["MEDICINE", "Used for bites, stings, diarrhoea and dysentery; in Nigeria the leaves are used on infected wounds."],
     ["CAUTION", "Its fruits and roots are poisonous: used as fish poison, they can taint cattle milk and cause abortion."],
   ],
+  treats: ['DIARRHOEA', 'DYSENTERY', 'SNAKEBITE & STINGS', 'WOUNDS'],
+  preparation: [
+    { for: ['DIARRHOEA', 'DYSENTERY', 'SNAKEBITE & STINGS'], part: '', method: '', note: 'Used for bites, stings, diarrhoea and dysentery' },
+    { for: ['WOUNDS'], part: 'LEAF', method: '', note: 'in Nigeria the leaves are used on infected wounds.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'ANTIDOTE', 'WOUND-HEALING'],
   history: "Also called Bobgunnia madagascariensis. Its powdered fruits kill water snails.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, compound: 'pinnate', note: 'LEAF OF 5-9 LEAFLETS' },
   form: { type: 'tree', height: 1.0, trunk: 0.5, branches: 8, nodes: 5, spread: 0.24, stemW: 0.08, leafSize: 1.4, arrange: 'alternate', droop: 0.15, flower: { type: 'cluster', size: 0.6, color: 3 }, fruit: { type: 'pod', size: 1.2, color: 1 } },

@@ -8,6 +8,11 @@ EA.addSpecies('rhaphiostylis', {
   uses: [
     ["MEDICINE", "Bantu peoples of Africa use it as an anti-inflammatory."],
   ],
+  treats: ['INFLAMMATION & SWELLING'],
+  preparation: [
+    { for: ['INFLAMMATION & SWELLING'], part: '', method: '', note: 'Bantu peoples of Africa use it as an anti-inflammatory.' },
+  ],
+  properties: ['ANTI-INFLAMMATORY'],
   history: "It is usually a climber and only rarely a free-standing tree.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, note: 'LONG TIP' },
   form: { type: 'vine', height: 1.3, nodes: 11, leafSize: 0.9, droop: 0.35, arrange: 'alternate', flower: { type: 'cluster', size: 0.5, color: 'white' }, fruit: { type: 'berry', size: 0.5, color: 3 } },

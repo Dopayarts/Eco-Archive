@@ -11,6 +11,13 @@ EA.addSpecies('african-myrrh', {
     ["MEDICINE", "Fruits are used for stomach problems, bark for malaria, and resin to dress wounds."],
     ["LIVE FENCE", "It is planted as a live fence; goats and camels browse the new leaves."],
   ],
+  treats: ['MALARIA', 'STOMACH UPSET', 'WOUNDS'],
+  preparation: [
+    { for: ['MALARIA'], part: 'BARK', method: '', note: 'Fruits are used for stomach problems, bark for malaria, and resin to dress wounds.' },
+    { for: ['STOMACH UPSET'], part: 'FRUIT', method: '', note: 'Fruits are used for stomach problems, bark for malaria, and resin to dress wounds.' },
+    { for: ['WOUNDS'], part: 'SAP', method: 'SAP', note: 'Fruits are used for stomach problems, bark for malaria, and resin to dress wounds.' },
+  ],
+  properties: ['ANTIMALARIAL', 'DIGESTIVE', 'WOUND-HEALING'],
   history: "Its gum, bdellium, is a relative of true myrrh. The larvae of a beetle that feeds on it are used as a strong arrow poison.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, serr: 0.3, compound: 'trifoliate', leaflets: 3, note: 'ONE BIG TOOTHED LEAFLET, TWO SMALL' },
   form: { type: 'tree', height: 0.95, trunk: 0.4, branches: 9, nodes: 5, spread: 0.36, stemW: 0.05, leafSize: 1.6, arrange: 'alternate', flower: { type: 'cluster', size: 0.7, color: 1 }, fruit: { type: 'berry', size: 0.7, color: 1 } },

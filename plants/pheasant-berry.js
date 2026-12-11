@@ -11,6 +11,11 @@ EA.addSpecies('pheasant-berry', {
     ["FARM", "Extracts killed cattle ticks in trials, and the dried leaves feed sheep."],
     ["CAUTION", "It contains securinine and phyllochrysine, which stimulate the nervous system."],
   ],
+  treats: ['CONSTIPATION', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['CONSTIPATION', 'TOOTHACHE & MOUTH'], part: 'BARK', method: '', note: 'Bark is a purgative in West Africa and is used for toothache.' },
+  ],
+  properties: ['LAXATIVE', 'CLEANS TEETH AND MOUTH'],
   history: "Also called egossa red pear and bushveld peacock-berry. Guineafowl and francolins eat its seeds.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, note: 'LEAVES IN ONE PLANE' },
   form: { type: 'tree', height: 1.4, trunk: 0.5, branches: 8, nodes: 5, spread: 0.24, stemW: 0.08, leafSize: 1.0, arrange: 'alternate', droop: 0.15, flower: { type: 'cluster', size: 0.4, color: 3 }, fruit: { type: 'berry', size: 0.4, color: 1 } },

@@ -10,6 +10,11 @@ EA.addSpecies('deinbollia', {
     ["MEDICINE", "Its leaves and root are used for cough and bronchial asthma."],
     ["FUEL", "It is cut for brushwood fuel in Ghana."],
   ],
+  treats: ['COUGH & COLDS', 'ASTHMA'],
+  preparation: [
+    { for: ['COUGH & COLDS', 'ASTHMA'], part: 'LEAF / ROOT', method: '', note: 'Its leaves and root are used for cough and bronchial asthma.' },
+  ],
+  properties: ['COUGH-EASING'],
   history: "Its fruit is used in charms and magic.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'pinnate', note: '5-6 PAIRS OF LEAFLETS' },
   form: { type: 'tree', height: 0.9, trunk: 0.45, branches: 7, nodes: 5, spread: 0.22, stemW: 0.07, leafSize: 1.0, arrange: 'alternate', droop: 0.2, flower: { type: 'cluster', size: 0.4, color: 3 }, fruit: { type: 'berry', size: 0.4, color: 2 } },

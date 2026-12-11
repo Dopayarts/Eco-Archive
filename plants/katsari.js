@@ -11,6 +11,13 @@ EA.addSpecies('katsari', {
     ["MEDICINE", "In Borno it is used as a purgative and for diarrhoea, worms and coughs."],
     ["CRAFT", "The bark is used to tan hides."],
   ],
+  treats: ['DIABETES', 'DYSENTERY', 'DIARRHOEA', 'CONSTIPATION', 'WORMS', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['DIABETES'], part: 'LEAF', method: '', note: 'In Sokoto and Niger the leaf extract is used for diabetes' },
+    { for: ['DYSENTERY'], part: 'LEAF', method: 'DECOCTION', note: 'in Northern Nigeria a leaf decoction treats dysentery.' },
+    { for: ['DIARRHOEA', 'CONSTIPATION', 'WORMS', 'COUGH & COLDS'], part: '', method: '', note: 'In Borno it is used as a purgative and for diarrhoea, worms and coughs.' },
+  ],
+  properties: ['BLOOD-SUGAR LOWERING', 'ANTI-DIARRHOEAL', 'LAXATIVE', 'ANTHELMINTIC (EXPELS WORMS)', 'COUGH-EASING'],
   history: "Known in Zarma as nkolo.",
   leaf: { shape: 'lance', len: 1, wid: 0.3, compound: 'bipinnate', note: 'TINY LEAFLETS' },
   form: { type: 'tree', height: 1.1, trunk: 0.35, branches: 9, nodes: 5, spread: 0.45, stemW: 0.08, leafSize: 1.0, arrange: 'alternate', droop: 0.1, flower: { type: 'head', size: 0.6, color: 3 }, fruit: { type: 'pod', size: 0.9, color: 2 } },

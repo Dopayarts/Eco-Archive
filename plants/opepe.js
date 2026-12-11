@@ -10,6 +10,11 @@ EA.addSpecies('opepe', {
     ["SHADE", "A good shade tree."],
     ["MEDICINE", "Bark and leaves are used in traditional remedies, including for anaemia."],
   ],
+  treats: ['ANAEMIA'],
+  preparation: [
+    { for: ['ANAEMIA'], part: 'LEAF / BARK', method: '', note: 'Bark and leaves are used in traditional remedies, including for anaemia.' },
+  ],
+  properties: ['BLOOD-BUILDING'],
   history: "Opepe is listed as Near Threatened because of heavy logging and forest loss.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'SHINY ELLIPTIC LEAF, LEAFY STIPULES AT THE BASE' },
   form: { type: 'tree', height: 1.6, trunk: 0.65, branches: 8, nodes: 4, spread: 0.32, stemW: 0.09, leafSize: 1.8, arrange: 'opposite', flower: { type: 'head', size: 1.0, color: 3 }, fruit: { type: 'berry', size: 2.2, color: 3 } },

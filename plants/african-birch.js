@@ -10,6 +10,11 @@ EA.addSpecies('african-birch', {
     ["LEATHER", "Its ash is used in tanning in northern Nigeria."],
     ["TEETH", "Roots are sold in Nigerian markets as chewing sticks."],
   ],
+  treats: ['TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['TOOTHACHE & MOUTH'], part: 'ROOT / STEM', method: 'CHEWED', note: 'Roots are sold in Nigerian markets as chewing sticks.' },
+  ],
+  properties: ['CLEANS TEETH AND MOUTH'],
   history: "The African birch is one of the most useful savanna trees; its leaves give a yellow dye used to make bogolan mud cloth in Mali.",
   leaf: { shape: 'lance', len: 0.8, wid: 0.4, note: 'SMALL POINTED LEAF, SILKY WHEN YOUNG' },
   form: { type: 'tree', height: 1.35, trunk: 0.45, branches: 9, nodes: 5, spread: 0.36, stemW: 0.06, leafSize: 1.7, arrange: 'alternate', droop: 0.3, flower: { type: 'head', size: 1.1, color: 3 }, fruit: { type: 'berry', size: 1.8, color: 2 } },

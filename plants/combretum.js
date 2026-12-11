@@ -11,6 +11,11 @@ EA.addSpecies('combretum', {
     ["MEDICINE", "The roots are a purgative and used against worms."],
     ["CAUTION", "Its tannins can lower how much sheep eat and how fast they gain weight."],
   ],
+  treats: ['CONSTIPATION', 'WORMS'],
+  preparation: [
+    { for: ['CONSTIPATION', 'WORMS'], part: 'ROOT', method: '', note: 'The roots are a purgative and used against worms.' },
+  ],
+  properties: ['LAXATIVE', 'ANTHELMINTIC (EXPELS WORMS)'],
   history: "In some areas it is called goat's groundnut. It flowers at the end of the dry season or the start of the rains.",
   leaf: { shape: 'oval', len: 0.8, wid: 0.6, note: 'SOFT HAIRS' },
   form: { type: 'shrub', height: 1.0, branches: 6, nodes: 4, trunk: 0.3, spread: 0.45, arrange: 'alternate', leafSize: 0.6, flower: { type: 'cluster', size: 0.5, color: 'white' }, fruit: { type: 'pod', size: 0.5, color: 3 } },

@@ -11,6 +11,11 @@ EA.addSpecies('cryptolepis', {
     ["FOOD", "In Burkina Faso the leaves are eaten as a vegetable."],
     ["CAUTION", "Its main compound, cryptolepine, damages cells and DNA in lab tests; its safety in local medicine is not yet known."],
   ],
+  treats: ['DYSENTERY', 'STOMACH UPSET', 'RHEUMATISM & ARTHRITIS', 'HIGH BLOOD PRESSURE', 'INFECTIONS'],
+  preparation: [
+    { for: ['DYSENTERY', 'STOMACH UPSET', 'RHEUMATISM & ARTHRITIS', 'HIGH BLOOD PRESSURE', 'INFECTIONS'], part: 'BARK / ROOT', method: '', note: 'In Nigeria the root bark is used for high blood pressure, infections, colic, dysentery and rheumatism, and as a tonic.' },
+  ],
+  properties: ['TONIC', 'ANTI-DIARRHOEAL', 'DIGESTIVE', 'ANTI-INFLAMMATORY', 'BLOOD-PRESSURE LOWERING', 'ANTIMICROBIAL'],
   history: "In Uganda the stems are used as rope in house building. The roots are bitter.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, note: 'OPPOSITE' },
   form: { type: 'vine', height: 1.3, nodes: 12, leafSize: 1, droop: 0.3, arrange: 'opposite', flower: { type: 'cluster', size: 0.6, color: 'yellow' }, fruit: { type: 'pod', size: 0.8, color: 2 } },

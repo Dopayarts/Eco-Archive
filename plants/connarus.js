@@ -10,6 +10,12 @@ EA.addSpecies('connarus', {
     ["FISHING", "Its seeds are sometimes used to bait hooks."],
     ["HEDGE", "It is occasionally planted as a hedge."],
   ],
+  treats: ['ULCERS', 'WORMS', 'WOUNDS'],
+  preparation: [
+    { for: ['ULCERS', 'WOUNDS'], part: 'BARK', method: '', note: 'In West Africa the bark treats ulcers and wounds, and the root bark and seeds are used against tapeworm.' },
+    { for: ['WORMS'], part: 'BARK / ROOT / SEED', method: '', note: 'In West Africa the bark treats ulcers and wounds, and the root bark and seeds are used against tapeworm.' },
+  ],
+  properties: ['ULCER-HEALING', 'ANTHELMINTIC (EXPELS WORMS)', 'WOUND-HEALING'],
   history: "Its flowers come in two forms with different style lengths. Seeds sprout with the seed leaves kept underground.",
   leaf: { shape: 'oval', len: 1.2, wid: 0.5, compound: 'trifoliate', note: 'PAPERY' },
   form: { type: 'vine', height: 1.3, nodes: 11, leafSize: 1.2, droop: 0.3, flower: { type: 'plume', size: 0.7, color: 2 }, fruit: { type: 'pod', size: 0.6, color: 3 } },

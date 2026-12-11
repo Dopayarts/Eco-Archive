@@ -11,6 +11,12 @@ EA.addSpecies('anthocleista', {
     ["CRAFT", "In Nigeria the stems are hollowed out for quivers."],
     ["CAUTION", "The roots are used to cause abortion and the seeds as a purgative."],
   ],
+  treats: ['FEVER', 'MALARIA', 'ULCERS', 'DIABETES'],
+  preparation: [
+    { for: ['FEVER'], part: 'BARK / SEED', method: '', note: 'In Nigeria the bark and seed are taken for fever and as a tonic' },
+    { for: ['MALARIA', 'ULCERS', 'DIABETES'], part: '', method: '', note: 'it is also used for malaria, ulcers and diabetes.' },
+  ],
+  properties: ['TONIC', 'FEVER-REDUCING', 'ANTIMALARIAL', 'ULCER-HEALING', 'BLOOD-SUGAR LOWERING'],
   history: "Also called cabbage tree, like its cousin Anthocleista djalonensis.",
   leaf: { shape: 'paddle', len: 1, wid: 0.5, note: 'HUGE LEAF TO 45 CM' },
   form: { type: 'tree', height: 1.4, trunk: 0.55, branches: 5, nodes: 4, spread: 0.22, stemW: 0.08, leafSize: 1.6, arrange: 'opposite', droop: 0.15, flower: { type: 'cluster', size: 0.6, color: 3 }, fruit: { type: 'berry', size: 0.6, color: 2 } },

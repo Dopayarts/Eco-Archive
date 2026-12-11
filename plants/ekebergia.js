@@ -10,6 +10,12 @@ EA.addSpecies('ekebergia', {
     ["TIMBER", "Its wood is used as timber."],
     ["MEDICINE", "Bark and leaves are used for fever, malaria and stomach problems; it is also an emetic for dysentery and cough."],
   ],
+  treats: ['MALARIA', 'FEVER', 'STOMACH UPSET', 'DYSENTERY', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER', 'STOMACH UPSET'], part: 'LEAF / BARK', method: '', note: 'Bark and leaves are used for fever, malaria and stomach problems' },
+    { for: ['DYSENTERY', 'COUGH & COLDS'], part: '', method: '', note: 'it is also an emetic for dysentery and cough.' },
+  ],
+  properties: ['ANTIMALARIAL', 'FEVER-REDUCING', 'DIGESTIVE', 'EMETIC (CAUSES VOMITING)', 'ANTI-DIARRHOEAL', 'COUGH-EASING'],
   history: "Also called Senegal mahogany. Its leaves, bark and roots all held back bacteria in a Zaria study.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'pinnate', note: 'TOOTHED LEAFLETS' },
   form: { type: 'tree', height: 1.3, trunk: 0.5, branches: 8, nodes: 5, spread: 0.22, stemW: 0.08, leafSize: 1.1, arrange: 'alternate', droop: 0.15, flower: { type: 'cluster', size: 0.5, color: 'white' }, fruit: { type: 'berry', size: 0.4, color: 2 } },

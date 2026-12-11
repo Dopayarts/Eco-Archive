@@ -10,6 +10,11 @@ EA.addSpecies('kinkeliba', {
     ["MEDICINE", "Leaf tea is used for coughs, malaria and digestion."],
     ["FODDER", "In northern Nigeria it is dry-season forage, and its twigs make baskets."],
   ],
+  treats: ['MALARIA', 'STOMACH UPSET', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['MALARIA', 'STOMACH UPSET', 'COUGH & COLDS'], part: 'LEAF', method: 'INFUSION', note: 'Leaf tea is used for coughs, malaria and digestion.' },
+  ],
+  properties: ['ANTIMALARIAL', 'DIGESTIVE', 'COUGH-EASING'],
   history: "Kinkeliba leaves are sold in bundles in West African markets in the dry season.",
   leaf: { shape: 'oval', len: 1, wid: 0.55, note: 'OVAL LEAF, BROWN SCALES BENEATH' },
   form: { type: 'shrub', height: 0.9, trunk: 0.12, branches: 10, nodes: 6, spread: 0.36, stemW: 0.03, leafSize: 1.5, arrange: 'opposite', flower: { type: 'spike', size: 0.9, color: 3 }, fruit: { type: 'berry', size: 1.8, color: 2 } },

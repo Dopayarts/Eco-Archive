@@ -10,6 +10,11 @@ EA.addSpecies('small-rattan', {
     ["MEDICINE", "In Nigeria and Ghana the powdered root is taken for syphilis."],
     ["CAUTION", "The leaf thorns can injure collectors."],
   ],
+  treats: ['STIS'],
+  preparation: [
+    { for: ['STIS'], part: 'ROOT', method: 'POWDER', note: 'In Nigeria and Ghana the powdered root is taken for syphilis.' },
+  ],
+  properties: ['ANTIMICROBIAL'],
   history: "Also called large-fruit rattan palm. Its young form is said to be the best small-diameter cane in Africa.",
   leaf: { shape: 'lance', len: 1, wid: 0.15, compound: 'pinnate', note: 'LEAFLETS 22-35 CM' },
   form: { type: 'vine', height: 1.3, branches: 3, nodes: 7, arrange: 'alternate', leafSize: 0.9, droop: 0.3, flower: { type: 'spike', size: 0.6, color: 3 }, fruit: { type: 'berry', size: 0.5, color: 2 } },

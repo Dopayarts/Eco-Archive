@@ -10,6 +10,11 @@ EA.addSpecies('saba', {
     ["LATEX", "The latex was once tapped for rubber and is still used as glue and to mend tyres and footballs."],
     ["MEDICINE", "Leaves, bark and roots are used for diarrhoea, wounds and headaches."],
   ],
+  treats: ['DIARRHOEA', 'WOUNDS', 'HEADACHE'],
+  preparation: [
+    { for: ['DIARRHOEA', 'WOUNDS', 'HEADACHE'], part: 'LEAF / BARK / ROOT', method: '', note: 'Leaves, bark and roots are used for diarrhoea, wounds and headaches.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'WOUND-HEALING', 'PAIN-RELIEVING'],
   history: "The pulp's sharp taste has been compared to tamarind and mango. In the rainy season the fruit can be a staple food.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'OVAL LEAF' },
   form: { type: 'vine', height: 1.15, nodes: 13, leafSize: 1.6, droop: 0.3, flower: { type: 'cluster', size: 0.9, color: 3 }, fruit: { type: 'big', size: 1.0, color: 3 } },

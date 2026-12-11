@@ -10,6 +10,11 @@ EA.addSpecies('commelina', {
     ["MEDICINE", "In southern Nigeria it is used as a poultice for sore feet."],
     ["FODDER", "Pigs and poultry eat it."],
   ],
+  treats: ['WOUNDS'],
+  preparation: [
+    { for: ['WOUNDS'], part: '', method: 'POULTICE', note: 'In southern Nigeria it is used as a poultice for sore feet.' },
+  ],
+  properties: ['WOUND-HEALING'],
   history: "Dayflower is a stubborn farm weed: hidden underground flowers make seeds that sprout readily, so pulling the plant rarely gets rid of it.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'SOFT OVAL LEAF, WAVY EDGE, SHEATH AT BASE' },
   form: { type: 'vine', height: 0.55, nodes: 12, leafSize: 1.3, droop: 0.2, trailing: true, flower: { type: 'single', size: 1.1, color: 3 } },

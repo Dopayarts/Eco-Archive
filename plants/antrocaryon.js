@@ -10,6 +10,11 @@ EA.addSpecies('antrocaryon', {
     ["WOOD", "Its timber is used for carpentry, house planks and furniture."],
     ["MEDICINE", "The fruit is used for chest and stomach pain and toothache."],
   ],
+  treats: ['STOMACH UPSET', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'TOOTHACHE & MOUTH'], part: 'FRUIT', method: '', note: 'The fruit is used for chest and stomach pain and toothache.' },
+  ],
+  properties: ['DIGESTIVE', 'CLEANS TEETH AND MOUTH'],
   history: "Trees are male or female. In Nigeria it fruits from September to October.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, compound: 'pinnate', note: '5-10 PAIRS' },
   form: { type: 'tree', height: 1.6, trunk: 0.6, branches: 9, nodes: 5, spread: 0.35, stemW: 0.1, leafSize: 1.2, arrange: 'spiral', droop: 0.2, flower: { type: 'plume', size: 0.6, color: 1 }, fruit: { type: 'big', size: 0.8, color: 'yellow' } },

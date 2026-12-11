@@ -10,6 +10,11 @@ EA.addSpecies('dahoma', {
     ["MEDICINE", "The Baka people of Cameroon use the bark for stomach pains; in Congo and Ghana it is used for back pain."],
     ["TONIC", "Some healers give leaf extracts as a tonic."],
   ],
+  treats: ['STOMACH UPSET'],
+  preparation: [
+    { for: ['STOMACH UPSET'], part: 'BARK', method: '', note: 'The Baka people of Cameroon use the bark for stomach pains' },
+  ],
+  properties: ['DIGESTIVE', 'TONIC'],
   history: "It is the only species in its genus. A tree measured in Ghana stood 60.7 m tall.",
   leaf: { shape: 'blade', len: 1, wid: 0.25, compound: 'bipinnate', leaflets: 21, note: 'BIPINNATE LEAF, MANY TINY LEAFLETS' },
   form: { type: 'tree', height: 1.4, trunk: 0.6, branches: 11, nodes: 6, spread: 0.32, stemW: 0.08, leafSize: 1.0, arrange: 'alternate', droop: 0.1, flower: { type: 'cluster', size: 0.8, color: 3 }, fruit: { type: 'pod', size: 1.1, hang: true, color: 1 } },

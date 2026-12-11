@@ -11,6 +11,12 @@ EA.addSpecies('bitter-gourd', {
     ['CULINARY', 'The cultivated large-fruited form is cooked as a vegetable in Asia.'],
     ['CAUTION', 'Can lower blood sugar too far with diabetes medicines; avoid in pregnancy. The ripe seeds\' red coat is reported to be toxic to children.'],
   ],
+  treats: ['FEVER', 'DIABETES'],
+  preparation: [
+    { for: ['FEVER', 'DIABETES'], part: 'LEAF', method: 'DECOCTION', note: 'Leaves (ewe ejirin) are boiled into bitter herbal drinks (agbo) for fever and blood sugar.' },
+    { for: ['DIABETES'], part: '', method: 'LAB STUDY', note: 'Some studies suggest a modest blood-sugar effect.' },
+  ],
+  properties: ['FEVER-REDUCING', 'BLOOD-SUGAR LOWERING'],
   history: 'Bitter gourd climbs over fences and bushes across tropical Africa and Asia. In Nigeria the small wild form is mostly a medicinal herb, sold fresh and dried by herb sellers.',
   leaf: { shape: 'lance', len: 0.9, wid: 0.5, compound: 'palmate', leaflets: 5, serr: 0.2, note: 'PALMATELY LOBED LEAF, 5-7 DEEP TOOTHED LOBES' },
   form: { type: 'vine', height: 1.2, nodes: 10, leafSize: 0.9, droop: 0.4, flower: { type: 'single', size: 0.8, color: 3 }, fruit: { type: 'pod', size: 0.8, hang: true, color: 2 } },

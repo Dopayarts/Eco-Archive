@@ -10,6 +10,13 @@ EA.addSpecies('t-glaucescens', {
     ["TEETH", "The twigs are chewed to clean the teeth."],
     ["RESEARCH", "Stem bark from Lokoja was tested at the University of Ibadan for germ-killing power."],
   ],
+  treats: ['DYSENTERY', 'WOUNDS', 'INFECTIONS', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['DYSENTERY', 'WOUNDS', 'INFECTIONS'], part: 'BARK', method: '', note: 'In West Africa the bark goes on wounds and is used for dysentery and infections.' },
+    { for: ['TOOTHACHE & MOUTH'], part: 'STEM', method: 'CHEWED', note: 'The twigs are chewed to clean the teeth.' },
+    { for: ['INFECTIONS'], part: 'BARK / STEM', method: 'LAB STUDY', note: 'Stem bark from Lokoja was tested at the University of Ibadan for germ-killing power.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'WOUND-HEALING', 'ANTIMICROBIAL', 'CLEANS TEETH AND MOUTH'],
   history: "Its one-winged fruits spin to the ground like a helicopter seed.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'PALE BELOW, 9-15 CM' },
   form: { type: 'tree', height: 1.0, trunk: 0.5, branches: 8, nodes: 5, spread: 0.28, stemW: 0.07, leafSize: 0.85, arrange: 'alternate', droop: 0.15, flower: { type: 'spike', size: 0.5, color: 3 }, fruit: { type: 'pod', size: 0.8, color: 2 } },

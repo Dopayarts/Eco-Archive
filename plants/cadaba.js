@@ -12,6 +12,11 @@ EA.addSpecies('cadaba', {
     ["MEDICINE", "Crushed leaves with millet flour are used for coughs."],
     ["SOIL", "It helps hold sand dunes."],
   ],
+  treats: ['COUGH & COLDS'],
+  preparation: [
+    { for: ['COUGH & COLDS'], part: 'LEAF', method: 'POULTICE', note: 'Crushed leaves with millet flour are used for coughs.' },
+  ],
+  properties: ['COUGH-EASING'],
   history: "Also called cadaba bush and herd-boy's fruit. It flowers at the end of the dry season or as the rains begin.",
   leaf: { shape: 'oval', len: 0.6, wid: 0.45, note: 'GREYISH' },
   form: { type: 'shrub', height: 1.0, branches: 6, nodes: 4, trunk: 0.3, spread: 0.35, arrange: 'alternate', leafSize: 0.6, flower: { type: 'cluster', size: 0.7, color: 'white' }, fruit: { type: 'pod', size: 0.5, color: 3 } },

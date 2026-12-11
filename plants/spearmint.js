@@ -9,6 +9,11 @@ EA.addSpecies('spearmint', {
     ['CULINARY', 'Leaves flavour tea, drinks, salads and some stews; popular in northern Nigerian green tea.'],
     ['TRADITIONAL', 'Taken for indigestion and wind; evidence is modest.'],
   ],
+  treats: ['STOMACH UPSET'],
+  preparation: [
+    { for: ['STOMACH UPSET'], part: '', method: '', note: 'Taken for indigestion and wind' },
+  ],
+  properties: ['DIGESTIVE'],
   history: 'Spearmint is an old garden plant, spread around the world by traders. In northern Nigeria it is a favourite flavouring for sweet green tea, as across the Sahel.',
   leaf: { shape: 'lance', len: 1, wid: 0.45, serr: 0.2, note: 'SIMPLE LANCE LEAF, TOOTHED, WRINKLED, STALKLESS' },
   form: { type: 'herb', height: 0.7, stems: 4, nodes: 7, branches: 1, arrange: 'opposite', leafSize: 0.75, flower: { type: 'spike', size: 0.9, color: 3 } },

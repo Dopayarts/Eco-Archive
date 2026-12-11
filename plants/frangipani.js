@@ -9,6 +9,11 @@ EA.addSpecies('frangipani', {
     ["GARDEN", "Planted for shade and scent around homes and churches."],
     ["RESEARCH", "Leaves and bark collected in Jos have been tested for antimicrobial activity."],
   ],
+  treats: ['INFECTIONS'],
+  preparation: [
+    { for: ['INFECTIONS'], part: 'LEAF / BARK', method: 'LAB STUDY', note: 'Leaves and bark collected in Jos have been tested for antimicrobial activity.' },
+  ],
+  properties: ['ANTIMICROBIAL'],
   history: "Frangipani is named after an Italian nobleman whose family made a perfume that its scent was said to resemble.",
   leaf: { shape: 'lance', len: 1, wid: 0.3, note: 'LONG LEATHERY LEAF, CLUSTERED AT BRANCH TIPS' },
   form: { type: 'tree', height: 1.0, trunk: 0.35, branches: 9, nodes: 3, spread: 0.36, stemW: 0.07, leafSize: 2.3, arrange: 'whorl', flower: { type: 'cluster', size: 1.5, color: 3 } },

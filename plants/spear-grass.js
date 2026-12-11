@@ -11,6 +11,11 @@ EA.addSpecies('spear-grass', {
     ['TRADITIONAL', 'Roots are boiled for fever and urinary complaints.'],
     ['FARMING', 'A stubborn weed that farmers fight with hoes; it chokes crops and spreads fire.'],
   ],
+  treats: ['FEVER', 'URINARY & KIDNEY'],
+  preparation: [
+    { for: ['FEVER', 'URINARY & KIDNEY'], part: 'ROOT', method: 'DECOCTION', note: 'Roots are boiled for fever and urinary complaints.' },
+  ],
+  properties: ['FEVER-REDUCING', 'DIURETIC'],
   history: 'Spear grass is among the world\'s worst weeds and dominates fallows across southern and central Nigeria. Its sharp leaf tips can pierce bare feet, hence the name.',
   leaf: { shape: 'blade', len: 1, wid: 0.12, note: 'LONG NARROW BLADE, SHARP POINT, ROUGH EDGES' },
   form: { type: 'grass', height: 0.95, count: 18, droop: 0.25, flower: { type: 'plume', size: 1.1, color: 3 } },

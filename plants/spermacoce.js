@@ -10,6 +10,12 @@ EA.addSpecies('spermacoce', {
     ["FODDER", "It is used as animal food."],
     ["CAUTION", "It is an invasive weed that competes with crops and plantations in Africa."],
   ],
+  treats: ['DIARRHOEA', 'ULCERS', 'WOUNDS', 'SKIN PROBLEMS'],
+  preparation: [
+    { for: ['DIARRHOEA'], part: 'LEAF', method: 'INFUSION', note: 'In Africa its leaves are used for leprous sores, boils and ulcers, and an infusion for diarrhoea.' },
+    { for: ['ULCERS', 'WOUNDS', 'SKIN PROBLEMS'], part: 'LEAF', method: 'DECOCTION', note: 'In Africa its leaves are used for leprous sores, boils and ulcers, and an infusion for diarrhoea.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'ULCER-HEALING', 'WOUND-HEALING', 'SKIN-HEALING'],
   history: "Also called Borreria verticillata. In wet places it can flower almost all year.",
   leaf: { shape: 'lance', len: 0.7, wid: 0.15, note: 'ROUGH BELOW' },
   form: { type: 'herb', height: 0.6, branches: 7, nodes: 6, arrange: 'whorl', leafSize: 0.5, droop: 0.2, flower: { type: 'head', size: 0.45, color: 'white' }, fruit: { type: 'berry', size: 0.15, color: 2 } },

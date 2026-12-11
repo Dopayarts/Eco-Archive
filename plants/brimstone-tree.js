@@ -11,6 +11,12 @@ EA.addSpecies('brimstone-tree', {
     ["DYE", "Root bark dyes cloth scarlet red in Nigeria."],
     ["CHEWSTICK", "Twigs are used as chewsticks."],
   ],
+  treats: ['FEVER', 'MALARIA'],
+  preparation: [
+    { for: ['FEVER'], part: '', method: '', note: 'One of the four most used fever remedies in Nigeria' },
+    { for: ['MALARIA'], part: 'LEAF', method: 'LAB STUDY', note: 'leaf extracts killed malaria parasites in lab tests.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTIMALARIAL'],
   history: "Yoruba healers boil oruwo leaves and bark into fever remedies. Its roots taste very bitter.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'SHINY OVAL LEAF IN PAIRS' },
   form: { type: 'tree', height: 1.2, trunk: 0.35, branches: 9, nodes: 5, spread: 0.38, stemW: 0.06, leafSize: 1.8, arrange: 'opposite', flower: { type: 'head', size: 0.9, color: 3 }, fruit: { type: 'berry', size: 1.9, color: 1 } },

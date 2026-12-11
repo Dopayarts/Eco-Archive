@@ -11,6 +11,11 @@ EA.addSpecies('torpedo-grass', {
     ["MEDICINE", "In Indonesia its rhizomes are used for irregular periods."],
     ["CAUTION", "It is an invasive weed that crowds out native plants and becomes too tough for livestock."],
   ],
+  treats: ['WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['WOMEN\'S HEALTH'], part: 'TUBER', method: '', note: 'In Indonesia its rhizomes are used for irregular periods.' },
+  ],
+  properties: [],
   history: "Its pointed rhizomes give it the name torpedo grass. In Sierra Leone it sets seed in June.",
   leaf: { shape: 'blade', len: 1.1, wid: 0.12, note: 'STIFF' },
   form: { type: 'grass', height: 0.8, branches: 8, nodes: 3, leafSize: 0.9, droop: 0.2, flower: { type: 'plume', size: 0.6, color: 'white' }, fruit: { type: 'berry', size: 0.15, color: 2 } },

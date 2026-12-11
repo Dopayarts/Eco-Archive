@@ -10,6 +10,12 @@ EA.addSpecies('bridelia', {
     ["MEDICINE", "The bark (eepo ira) is used by Yoruba people for diarrhoea, fever and diabetes; it may upset the stomach."],
     ["CRAFT", "The wood builds granaries, and extracts glaze pottery and dye cloth."],
   ],
+  treats: ['FEVER', 'DIARRHOEA', 'DIABETES', 'STOMACH UPSET'],
+  preparation: [
+    { for: ['FEVER', 'DIARRHOEA', 'DIABETES'], part: 'BARK', method: '', note: 'The bark (eepo ira) is used by Yoruba people for diarrhoea, fever and diabetes' },
+    { for: ['STOMACH UPSET'], part: '', method: '', note: 'it may upset the stomach.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTI-DIARRHOEAL', 'BLOOD-SUGAR LOWERING', 'DIGESTIVE'],
   history: "Yoruba people also use ira in religious rites. Its species name ferruginea means rusty.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'SIMPLE OVAL LEAF' },
   form: { type: 'tree', height: 1.15, trunk: 0.3, branches: 9, nodes: 5, spread: 0.38, stemW: 0.06, leafSize: 1.8, arrange: 'alternate', droop: 0.15 },

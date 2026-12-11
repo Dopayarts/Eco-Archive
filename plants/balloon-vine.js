@@ -10,6 +10,12 @@ EA.addSpecies('balloon-vine', {
     ["MEDICINE", "The root is used for rheumatism; leaves for chest complaints."],
     ["CAUTION", "The root is described as causing vomiting. It is also a declared weed in several countries."],
   ],
+  treats: ['RHEUMATISM & ARTHRITIS', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['RHEUMATISM & ARTHRITIS'], part: 'ROOT', method: '', note: 'The root is used for rheumatism' },
+    { for: ['COUGH & COLDS'], part: 'LEAF', method: '', note: 'leaves for chest complaints.' },
+  ],
+  properties: ['ANTI-INFLAMMATORY', 'COUGH-EASING'],
   history: "Also called love in a puff and heartseed, after the white heart on each black seed.",
   leaf: { shape: 'tri', len: 1, wid: 0.8, note: 'TOOTHED COMPOUND LEAF' },
   form: { type: 'vine', height: 0.8, branches: 4, nodes: 8, arrange: 'alternate', leafSize: 0.8, droop: 0.2, flower: { type: 'cluster', size: 0.4, color: 3 }, fruit: { type: 'big', size: 0.7, color: 2 } },

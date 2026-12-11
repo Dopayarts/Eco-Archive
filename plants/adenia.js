@@ -11,6 +11,11 @@ EA.addSpecies('adenia', {
     ["FIBRE", "The stems give rope and fibre, and in Cameroon stem pieces are used as sponges."],
     ["CAUTION", "Its stem and leaves contain cyanide compounds; the sap is used as an arrow and fish poison."],
   ],
+  treats: ['CONSTIPATION', 'STIS'],
+  preparation: [
+    { for: ['CONSTIPATION', 'STIS'], part: 'FRUIT / STEM', method: '', note: 'In Nigeria and Cote d\'Ivoire the stem pulp is used as an enema and taken for gonorrhoea.' },
+  ],
+  properties: ['LAXATIVE', 'ANTIMICROBIAL'],
   history: "In West Africa it flowers all year, and fruits are mainly seen from July to November.",
   leaf: { shape: 'heart', len: 1, wid: 0.9, note: '3-5 LOBES' },
   form: { type: 'vine', height: 1.4, nodes: 13, leafSize: 1.2, droop: 0.3, flower: { type: 'cluster', size: 0.5, color: 'yellow' }, fruit: { type: 'big', size: 0.7, color: 'yellow' } },

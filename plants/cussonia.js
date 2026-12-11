@@ -9,6 +9,13 @@ EA.addSpecies('cussonia', {
     ["MEDICINE", "In Nigeria a bark decoction treats malaria; leaves are boiled for rheumatism and swelling."],
     ["MEDICINE", "In Ghana, Malawi and Zimbabwe its extracts are used for mental health problems."],
   ],
+  treats: ['MALARIA', 'RHEUMATISM & ARTHRITIS', 'INFLAMMATION & SWELLING', 'SLEEP & NERVES'],
+  preparation: [
+    { for: ['MALARIA'], part: 'BARK', method: 'DECOCTION', note: 'In Nigeria a bark decoction treats malaria' },
+    { for: ['RHEUMATISM & ARTHRITIS', 'INFLAMMATION & SWELLING'], part: 'LEAF', method: 'DECOCTION', note: 'leaves are boiled for rheumatism and swelling.' },
+    { for: ['SLEEP & NERVES'], part: '', method: '', note: 'In Ghana, Malawi and Zimbabwe its extracts are used for mental health problems.' },
+  ],
+  properties: ['ANTIMALARIAL', 'ANTI-INFLAMMATORY', 'CALMING'],
   history: "Also called octopus cabbage tree. It contains rutin and saponins called cussonosides.",
   leaf: { shape: 'lance', len: 1.2, wid: 0.4, compound: 'palmate', note: '3-9 LEAFLETS' },
   form: { type: 'tree', height: 1.1, trunk: 0.5, branches: 7, nodes: 4, spread: 0.4, stemW: 0.1, leafSize: 1.2, arrange: 'spiral', droop: 0.1, flower: { type: 'spike', size: 0.9, color: 1 }, fruit: { type: 'berry', size: 0.3, color: 3 } },

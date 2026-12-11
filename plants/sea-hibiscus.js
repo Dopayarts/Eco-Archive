@@ -11,6 +11,11 @@ EA.addSpecies('sea-hibiscus', {
     ["MEDICINE", "In Tanzania a root decoction is taken for high blood pressure."],
     ["CAUTION", "Its seed oil contains acids known to cause physiological disorders in animals."],
   ],
+  treats: ['HIGH BLOOD PRESSURE'],
+  preparation: [
+    { for: ['HIGH BLOOD PRESSURE'], part: 'ROOT', method: 'DECOCTION', note: 'In Tanzania a root decoction is taken for high blood pressure.' },
+  ],
+  properties: ['BLOOD-PRESSURE LOWERING'],
   history: "Also called beach hibiscus and coastal cottonwood. It is planted as living fences and windbreaks on seashores.",
   leaf: { shape: 'heart', len: 1.2, wid: 1.1 },
   form: { type: 'tree', height: 0.9, trunk: 0.35, branches: 8, nodes: 5, spread: 0.6, stemW: 0.08, leafSize: 1.2, arrange: 'alternate', droop: 0.3, flower: { type: 'single', size: 0.9, color: 'yellow' }, fruit: { type: 'pod', size: 0.5, color: 2 } },

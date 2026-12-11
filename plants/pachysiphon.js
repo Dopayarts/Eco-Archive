@@ -11,6 +11,11 @@ EA.addSpecies('pachysiphon', {
     ["WOUNDS", "The latex is put on fresh cuts to stop bleeding, and mends cracked pots."],
     ["CAUTION", "Its alkaloids cause convulsions at high doses."],
   ],
+  treats: ['WOUNDS', 'HEADACHE'],
+  preparation: [
+    { for: ['WOUNDS', 'HEADACHE'], part: 'LEAF', method: '', note: 'leaves are used for headache and sores.' },
+  ],
+  properties: ['WOUND-HEALING', 'PAIN-RELIEVING'],
   history: "Its latex was once mixed into rubber, and thickened into birdlime.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'LEATHERY LEAF IN PAIRS' },
   form: { type: 'tree', height: 1.0, trunk: 0.4, branches: 8, nodes: 5, spread: 0.33, stemW: 0.07, leafSize: 1.2, arrange: 'opposite', droop: 0.15, flower: { type: 'cluster', size: 0.9, color: 3 }, fruit: { type: 'big', size: 1.0, color: 2 } },

@@ -10,6 +10,12 @@ EA.addSpecies('guiera', {
     ["FODDER", "Livestock browse the leaves and fruits in the dry season."],
     ["OTHER", "Roots are chewsticks, the fruit gives a black dye and the flowers feed bees."],
   ],
+  treats: ['FEVER', 'DIARRHOEA', 'COUGH & COLDS', 'PAIN'],
+  preparation: [
+    { for: ['FEVER', 'DIARRHOEA', 'COUGH & COLDS'], part: 'LEAF', method: '', note: 'Leaf teas are used for diarrhoea, fever and cough' },
+    { for: ['PAIN'], part: 'STEM', method: 'LAB STUDY', note: 'the Hausa use the stem for pain, which mouse tests supported.' },
+  ],
+  properties: ['FEVER-REDUCING', 'ANTI-DIARRHOEAL', 'COUGH-EASING', 'PAIN-RELIEVING'],
   history: "Guiera is one of the most common shrubs of Sahel fallows. It often flowers twice a year.",
   leaf: { shape: 'oval', len: 1, wid: 0.65, note: 'SMALL SOFT GREY-GREEN LEAF, BLACK DOTS' },
   form: { type: 'shrub', height: 0.85, trunk: 0.12, branches: 11, nodes: 6, spread: 0.35, stemW: 0.03, leafSize: 1.4, arrange: 'opposite', flower: { type: 'head', size: 1.0, color: 3 }, fruit: { type: 'berry', size: 1.8, color: 2 } },

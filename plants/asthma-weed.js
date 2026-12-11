@@ -9,6 +9,12 @@ EA.addSpecies('asthma-weed', {
     ['TRADITIONAL', 'Used for asthma and coughs, diarrhoea and dysentery, and the sap for warts and sores. Evidence is weak.'],
     ['CAUTION', 'The milky sap irritates skin and eyes.'],
   ],
+  treats: ['DIARRHOEA', 'DYSENTERY', 'WOUNDS', 'SKIN PROBLEMS', 'COUGH & COLDS', 'ASTHMA'],
+  preparation: [
+    { for: ['DIARRHOEA', 'DYSENTERY', 'COUGH & COLDS', 'ASTHMA'], part: 'SAP', method: '', note: 'Used for asthma and coughs, diarrhoea and dysentery, and the sap for warts and sores.' },
+    { for: ['WOUNDS', 'SKIN PROBLEMS'], part: 'SAP', method: 'SAP', note: 'Used for asthma and coughs, diarrhoea and dysentery, and the sap for warts and sores.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'WOUND-HEALING', 'SKIN-HEALING', 'COUGH-EASING'],
   history: 'Asthma weed spread from the Americas to every warm country. Its common name reflects its long use as a cough and asthma remedy in Asia, Australia and Africa.',
   leaf: { shape: 'oval', len: 1, wid: 0.45, serr: 0.15, note: 'SIMPLE OVAL LEAF, FINELY TOOTHED, LOPSIDED BASE, HAIRY' },
   form: { type: 'herb', height: 0.45, stems: 3, nodes: 6, branches: 2, arrange: 'opposite', leafSize: 0.8, flower: { type: 'cluster', size: 0.7, color: 2 } },

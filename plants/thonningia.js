@@ -10,6 +10,11 @@ EA.addSpecies('thonningia', {
     ["MEDICINE", "In Nigeria it is taken as an aphrodisiac, and in central Nigeria it is made into an ointment."],
     ["CUSTOM", "Flower heads are tied to the ankles of infants."],
   ],
+  treats: ['MEN\'S HEALTH'],
+  preparation: [
+    { for: ['MEN\'S HEALTH'], part: '', method: '', note: 'In Nigeria it is taken as an aphrodisiac, and in central Nigeria it is made into an ointment.' },
+  ],
+  properties: ['APHRODISIAC'],
   history: "Also called ground pineapple, for the look of its scaly red flower heads.",
   leaf: { shape: 'lance', len: 0.6, wid: 0.3, note: 'RED SCALE LEAF, NOT GREEN' },
   form: { type: 'rosette', height: 0.25, branches: 1, nodes: 3, arrange: 'spiral', leafSize: 0.5, droop: 0.1, flower: { type: 'head', size: 1.2, color: 1 }, fruit: { type: 'berry', size: 0.3, color: 1 } },

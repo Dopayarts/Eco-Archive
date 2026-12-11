@@ -10,6 +10,11 @@ EA.addSpecies('spiral-ginger', {
     ["CUSTOM", "It is used in ceremonies and religious rites, and grown as an ornamental."],
     ["OTHER", "Stem sap is used to set rubber latex."],
   ],
+  treats: ['STOMACH UPSET', 'RHEUMATISM & ARTHRITIS', 'COUGH & COLDS'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'RHEUMATISM & ARTHRITIS', 'COUGH & COLDS'], part: '', method: '', note: 'Widely used in tropical Africa for cough, rheumatism and stomach complaints.' },
+  ],
+  properties: ['DIGESTIVE', 'ANTI-INFLAMMATORY', 'COUGH-EASING'],
   history: "In southern Nigeria it forms hybrids with its cousin Costus afer, the ginger lily. Its rhizome is rich in diosgenin.",
   leaf: { shape: 'oval', len: 1, wid: 0.4, note: 'SIMPLE LEAF IN A SPIRAL' },
   form: { type: 'herb', height: 1.1, branches: 2, nodes: 9, arrange: 'spiral', leafSize: 0.9, droop: 0.15, flower: { type: 'head', size: 0.9, color: 3 }, fruit: { type: 'berry', size: 0.5, color: 1 } },

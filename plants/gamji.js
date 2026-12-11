@@ -10,6 +10,11 @@ EA.addSpecies('gamji', {
     ["MEDICINE", "In Nigeria the stem bark is used for depression, epilepsy and psychosis, and to expel worms."],
     ["ANTIDOTE", "It is used as an antidote to poison in several cultures."],
   ],
+  treats: ['WORMS', 'EPILEPSY & CONVULSIONS'],
+  preparation: [
+    { for: ['WORMS', 'EPILEPSY & CONVULSIONS'], part: 'BARK / STEM', method: '', note: 'In Nigeria the stem bark is used for depression, epilepsy and psychosis, and to expel worms.' },
+  ],
+  properties: ['ANTHELMINTIC (EXPELS WORMS)', 'ANTICONVULSANT'],
   history: "In Dungung, Plateau State, where it is used for epilepsy, a recent survey warned that the remaining gamji trees face local extinction.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'LARGE BROAD FIG LEAF' },
   form: { type: 'tree', height: 1.2, trunk: 0.45, branches: 12, nodes: 6, spread: 0.42, stemW: 0.08, leafSize: 2.0, arrange: 'alternate', flower: { type: 'none' }, fruit: { type: 'berry', size: 0.7, color: 1 } },

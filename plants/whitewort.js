@@ -9,6 +9,11 @@ EA.addSpecies('whitewort', {
     ["MEDICINE", "In northern Nigeria healers use it for diarrhoea, skin rashes, epilepsy, cholera, malaria and pain in pregnancy."],
     ["MOSQUITOES", "It is used as a mosquito repellent."],
   ],
+  treats: ['MALARIA', 'DIARRHOEA', 'CHOLERA', 'SKIN PROBLEMS', 'PAIN', 'EPILEPSY & CONVULSIONS', 'WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['MALARIA', 'DIARRHOEA', 'CHOLERA', 'SKIN PROBLEMS', 'PAIN', 'EPILEPSY & CONVULSIONS', 'WOMEN\'S HEALTH'], part: '', method: '', note: 'In northern Nigeria healers use it for diarrhoea, skin rashes, epilepsy, cholera, malaria and pain in pregnancy.' },
+  ],
+  properties: ['ANTIMALARIAL', 'ANTI-DIARRHOEAL', 'SKIN-HEALING', 'PAIN-RELIEVING', 'ANTICONVULSANT'],
   history: "Its leaf has been studied at Ahmadu Bello University for treating ulcers.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, note: 'HAIRY MINT-SCENTED LEAF' },
   form: { type: 'herb', height: 0.6, branches: 2, nodes: 7, arrange: 'opposite', leafSize: 1.0, droop: 0.15, flower: { type: 'head', size: 0.6, color: 3 }, fruit: { type: 'berry', size: 0.3, color: 2 } },

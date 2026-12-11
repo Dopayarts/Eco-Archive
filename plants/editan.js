@@ -10,6 +10,11 @@ EA.addSpecies('editan', {
     ['CULINARY', 'Washed, squeezed leaves make editan soup, a speciality of the Efik and Ibibio, cooked with palm oil and periwinkle.'],
     ['TRADITIONAL', 'Leaf preparations are used for stomach troubles; laboratory studies are early and evidence is weak.'],
   ],
+  treats: ['STOMACH UPSET'],
+  preparation: [
+    { for: ['STOMACH UPSET'], part: 'LEAF', method: '', note: 'Leaf preparations are used for stomach troubles' },
+  ],
+  properties: ['DIGESTIVE'],
   history: 'Editan is mostly gathered from forest and fallow land in south-eastern Nigeria. It is little known outside the Cross River region, but it is a valued part of Efik and Ibibio cooking.',
   leaf: { shape: 'lance', len: 1, wid: 0.4, note: 'SIMPLE ELLIPTIC LEAF, POINTED TIP, GLOSSY, SMOOTH EDGE' },
   form: { type: 'shrub', height: 1.15, branches: 5, nodes: 7, trunk: 0.25, spread: 0.3, arrange: 'alternate', leafSize: 1.0, flower: { type: 'cluster', size: 0.7, color: 3 }, fruit: { type: 'berry', size: 0.8, color: 2 } },

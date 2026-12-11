@@ -10,6 +10,12 @@ EA.addSpecies('bush-tea', {
     ['TRADITIONAL', 'Taken for fever, colds and high blood pressure; a small trial suggested a mild blood-pressure effect.'],
     ['HOUSEHOLD', 'Dried leaves are burnt or laid in rooms to keep insects away.'],
   ],
+  treats: ['FEVER', 'COUGH & COLDS', 'HIGH BLOOD PRESSURE'],
+  preparation: [
+    { for: ['FEVER', 'COUGH & COLDS', 'HIGH BLOOD PRESSURE'], part: '', method: '', note: 'Taken for fever, colds and high blood pressure' },
+    { for: ['HIGH BLOOD PRESSURE'], part: '', method: '', note: 'a small trial suggested a mild blood-pressure effect.' },
+  ],
+  properties: ['FEVER-REDUCING', 'COUGH-EASING', 'BLOOD-PRESSURE LOWERING'],
   history: 'Bush tea grows wild in the savanna from Senegal to Cameroon. Several West African countries have tried to develop it as a commercial herbal tea.',
   leaf: { shape: 'lance', len: 1, wid: 0.35, serr: 0.15, note: 'SIMPLE LANCE LEAF, ROUGH, FINELY TOOTHED, IN WHORLS OF THREE' },
   form: { type: 'shrub', height: 1.1, branches: 6, nodes: 6, trunk: 0.2, spread: 0.2, arrange: 'whorl', leafSize: 0.8, flower: { type: 'head', size: 0.7, color: 3 } },

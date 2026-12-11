@@ -10,6 +10,11 @@ EA.addSpecies('heart-fruit', {
     ["WOOD", "Hard, termite-proof wood for poles and pestles; bark tans leather."],
     ["FOOD", "Children eat the sour fruit."],
   ],
+  treats: ['PAIN', 'HEADACHE', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['PAIN', 'HEADACHE', 'TOOTHACHE & MOUTH'], part: 'BARK / ROOT', method: '', note: 'The Hausa of northern Nigeria use the root bark for headache, toothache and other pains' },
+  ],
+  properties: ['PAIN-RELIEVING', 'CLEANS TEETH AND MOUTH'],
   history: "Heart-fruit flowers late in the dry season as its new leaves open.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'THIN LEATHERY LEAF, GOLDEN GLANDS BENEATH' },
   form: { type: 'tree', height: 1.0, trunk: 0.3, branches: 10, nodes: 5, spread: 0.36, stemW: 0.05, leafSize: 1.8, arrange: 'alternate', flower: { type: 'spike', size: 0.8, color: 2 }, fruit: { type: 'berry', size: 1.9, color: 2 } },

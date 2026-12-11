@@ -10,6 +10,11 @@ EA.addSpecies('burweed', {
     ["FOOD", "Bark slime thickens soups; young leaves are cooked as a vegetable."],
     ["MEDICINE", "Leaf brews are used for dysentery, diarrhoea, ulcers and indigestion."],
   ],
+  treats: ['DIARRHOEA', 'DYSENTERY', 'STOMACH UPSET', 'ULCERS'],
+  preparation: [
+    { for: ['DIARRHOEA', 'DYSENTERY', 'STOMACH UPSET', 'ULCERS'], part: 'LEAF', method: 'DECOCTION', note: 'Leaf brews are used for dysentery, diarrhoea, ulcers and indigestion.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'DIGESTIVE', 'ULCER-HEALING'],
   history: "Also called cordleaf burbark. Bees visit it for nectar and pollen.",
   leaf: { shape: 'heart', len: 1, wid: 0.75, note: 'DOUBLE-TOOTHED LEAF' },
   form: { type: 'shrub', height: 0.8, branches: 6, nodes: 6, trunk: 0.25, spread: 0.35, arrange: 'alternate', leafSize: 0.7, droop: 0.2, flower: { type: 'cluster', size: 0.6, color: 3 }, fruit: { type: 'berry', size: 0.6, color: 1 } },

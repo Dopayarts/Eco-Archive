@@ -11,6 +11,12 @@ EA.addSpecies('monkey-orange', {
     ["MEDICINE", "Roots are used for gonorrhoea and snakebite; fruit pulp for dysentery."],
     ["CAUTION", "The seeds and bark hold toxic alkaloids such as strychnine, and too much fruit upsets the stomach."],
   ],
+  treats: ['STIS', 'SNAKEBITE & STINGS', 'DYSENTERY'],
+  preparation: [
+    { for: ['STIS', 'SNAKEBITE & STINGS'], part: 'ROOT', method: '', note: 'Roots are used for gonorrhoea and snakebite' },
+    { for: ['DYSENTERY'], part: 'FRUIT', method: '', note: 'fruit pulp for dysentery.' },
+  ],
+  properties: ['ANTIMICROBIAL', 'ANTIDOTE', 'ANTI-DIARRHOEAL'],
   history: "Its fruit takes about a year to ripen after flowering.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'LEATHERY LEAF, 3-7 BASE VEINS' },
   form: { type: 'tree', height: 0.9, trunk: 0.45, branches: 8, nodes: 5, spread: 0.3, stemW: 0.07, leafSize: 0.85, arrange: 'opposite', droop: 0.15, flower: { type: 'cluster', size: 0.5, color: 3 }, fruit: { type: 'big', size: 1.1, color: 3 } },

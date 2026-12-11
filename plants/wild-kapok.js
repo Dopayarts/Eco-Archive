@@ -10,6 +10,11 @@ EA.addSpecies('wild-kapok', {
     ["FIBRE", "The seed floss stuffs pillows and mattresses but cannot be spun."],
     ["MEDICINE", "In Nupeland, north-central Nigeria, the bark was used against sleeping sickness."],
   ],
+  treats: ['SLEEPING SICKNESS'],
+  preparation: [
+    { for: ['SLEEPING SICKNESS'], part: 'BARK', method: '', note: 'In Nupeland, north-central Nigeria, the bark was used against sleeping sickness.' },
+  ],
+  properties: ['ANTIPARASITIC'],
   history: "It was named in 1816. Its cup-shaped flowers can fill with rainwater and become homes for tiny water animals.",
   leaf: { shape: 'oval', len: 1, wid: 0.4, compound: 'palmate', leaflets: 7, note: 'HAND-LIKE LEAF OF 5-9 LEAFLETS' },
   form: { type: 'tree', height: 1.4, trunk: 0.65, branches: 9, nodes: 5, spread: 0.32, stemW: 0.09, leafSize: 1.3, arrange: 'alternate', droop: 0.15, flower: { type: 'single', size: 1.3, color: 1 }, fruit: { type: 'pod', size: 1.2, hang: true, color: 1 } },

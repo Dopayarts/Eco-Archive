@@ -10,6 +10,11 @@ EA.addSpecies('purslane', {
     ["MEDICINE", "In Nigeria the wild plant is used as a diuretic and for urinary problems and heart palpitations."],
     ["CAUTION", "Large amounts can cause oxalate poisoning; people with kidney stones should avoid it."],
   ],
+  treats: ['HEART TROUBLE', 'URINARY & KIDNEY'],
+  preparation: [
+    { for: ['HEART TROUBLE', 'URINARY & KIDNEY'], part: '', method: '', note: 'In Nigeria the wild plant is used as a diuretic and for urinary problems and heart palpitations.' },
+  ],
+  properties: ['DIURETIC', 'HEART TONIC'],
   history: "Purslane is on the World Health Organization's list of widely used medicinal plants.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'THICK SPOON-SHAPED LEAF' },
   form: { type: 'herb', height: 0.25, stems: 7, nodes: 6, branches: 3, arrange: 'alternate', leafSize: 0.9, droop: 0.5, flower: { type: 'single', size: 0.5, color: 3 } },

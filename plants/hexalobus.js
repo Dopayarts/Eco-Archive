@@ -10,6 +10,12 @@ EA.addSpecies('hexalobus', {
     ["WOOD", "Used for house building, knife handles, paddles and roof shingles."],
     ["MEDICINE", "Bark is used for fever and skin problems; in tests its bark compounds acted against malaria."],
   ],
+  treats: ['FEVER', 'SKIN PROBLEMS', 'MALARIA'],
+  preparation: [
+    { for: ['FEVER', 'SKIN PROBLEMS'], part: 'BARK', method: '', note: 'Bark is used for fever and skin problems' },
+    { for: ['MALARIA'], part: 'BARK', method: 'LAB STUDY', note: 'in tests its bark compounds acted against malaria.' },
+  ],
+  properties: ['FEVER-REDUCING', 'SKIN-HEALING', 'ANTIMALARIAL'],
   history: "Its name crispiflorus means crinkled flower.",
   leaf: { shape: 'lance', len: 1, wid: 0.38, note: 'GLOSSY LEATHERY LEAF' },
   form: { type: 'tree', height: 1.3, trunk: 0.55, branches: 9, nodes: 5, spread: 0.3, stemW: 0.08, leafSize: 1.3, arrange: 'alternate', droop: 0.15, flower: { type: 'single', size: 0.9, color: 3 }, fruit: { type: 'big', size: 0.8, color: 3 } },

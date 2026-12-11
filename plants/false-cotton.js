@@ -9,6 +9,12 @@ EA.addSpecies('false-cotton', {
     ["DYE", "The rootstock gives a yellow dye; Hausa dyers add indigo to make green."],
     ["MEDICINE", "The Hausa use the rootstock for pain, and it is used for jaundice and malaria; rat tests supported its pain relief."],
   ],
+  treats: ['MALARIA', 'PAIN', 'JAUNDICE & LIVER'],
+  preparation: [
+    { for: ['MALARIA', 'PAIN', 'JAUNDICE & LIVER'], part: '', method: '', note: 'The Hausa use the rootstock for pain, and it is used for jaundice and malaria' },
+    { for: ['PAIN'], part: '', method: 'LAB STUDY', note: 'rat tests supported its pain relief.' },
+  ],
+  properties: ['ANTIMALARIAL', 'PAIN-RELIEVING', 'LIVER-PROTECTING'],
   history: "False cotton's underground rootstock lets it survive savanna fires and regrow each year.",
   leaf: { shape: 'heart', len: 1, wid: 0.9, compound: 'palmate', leaflets: 5, note: 'HAND-LOBED LEAF' },
   form: { type: 'shrub', height: 0.8, trunk: 0.05, branches: 6, nodes: 5, spread: 0.3, stemW: 0.03, leafSize: 1.6, arrange: 'alternate', flower: { type: 'single', size: 1.6, color: 3 }, fruit: { type: 'big', size: 0.6, color: 2 } },

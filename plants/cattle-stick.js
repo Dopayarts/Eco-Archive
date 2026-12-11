@@ -11,6 +11,13 @@ EA.addSpecies('cattle-stick', {
     ["FOOD", "The leaves are eaten as a vegetable and the fruit is edible."],
     ["MEDICINE", "In Nigeria the root is used for childbirth, worms and headache, and the bark as a snuff for migraine."],
   ],
+  treats: ['TOOTHACHE & MOUTH', 'WORMS', 'HEADACHE', 'WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['TOOTHACHE & MOUTH'], part: 'STEM', method: 'CHEWED', note: 'Its stems are chewing sticks' },
+    { for: ['TOOTHACHE & MOUTH'], part: 'ROOT / STEM', method: 'CHEWED', note: 'in the Efik area men chew the roots and stems at night.' },
+    { for: ['WORMS', 'HEADACHE', 'WOMEN\'S HEALTH'], part: 'ROOT', method: '', note: 'In Nigeria the root is used for childbirth, worms and headache, and the bark as a snuff for migraine.' },
+  ],
+  properties: ['CLEANS TEETH AND MOUTH', 'ANTHELMINTIC (EXPELS WORMS)', 'PAIN-RELIEVING'],
   history: "Also called poor man's candle. Its wood is made into household utensils.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, note: 'SMALL LEAF, 2-7.5 CM' },
   form: { type: 'shrub', height: 0.8, branches: 7, nodes: 6, trunk: 0.25, spread: 0.38, arrange: 'alternate', leafSize: 0.85, droop: 0.2, flower: { type: 'single', size: 0.6, color: 1 }, fruit: { type: 'berry', size: 0.7, color: 3 } },

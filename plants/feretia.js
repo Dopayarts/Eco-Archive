@@ -10,6 +10,13 @@ EA.addSpecies('feretia', {
     ["MEDICINE", "The Hausa of Kano boil the root for stomach upset and to help men; it is also used for urinary infections, wounds and syphilis."],
     ["RESEARCH", "A Nigerian study found the root bark reduced inflammation in tests."],
   ],
+  treats: ['STOMACH UPSET', 'SKIN PROBLEMS', 'WOUNDS', 'URINARY & KIDNEY', 'STIS', 'INFECTIONS', 'INFLAMMATION & SWELLING'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'SKIN PROBLEMS'], part: 'ROOT', method: 'DECOCTION', note: 'The Hausa of Kano boil the root for stomach upset and to help men' },
+    { for: ['WOUNDS', 'URINARY & KIDNEY', 'STIS', 'INFECTIONS'], part: '', method: '', note: 'it is also used for urinary infections, wounds and syphilis.' },
+    { for: ['INFLAMMATION & SWELLING'], part: 'BARK / ROOT', method: 'LAB STUDY', note: 'A Nigerian study found the root bark reduced inflammation in tests.' },
+  ],
+  properties: ['DIGESTIVE', 'SKIN-HEALING', 'WOUND-HEALING', 'DIURETIC', 'ANTIMICROBIAL', 'ANTI-INFLAMMATORY'],
   history: "Its root contains harman, an alkaloid that was only slightly toxic to cells in tests.",
   leaf: { shape: 'oval', len: 1, wid: 0.6, note: 'SIMPLE OVAL LEAF' },
   form: { type: 'shrub', height: 0.9, branches: 7, nodes: 5, arrange: 'opposite', leafSize: 0.6, droop: 0.15, flower: { type: 'cluster', size: 0.4, color: 3 }, fruit: { type: 'berry', size: 0.3, color: 1 } },

@@ -11,6 +11,12 @@ EA.addSpecies('dragon-tree', {
     ["SOAP", "Leaf ash is used to make soap."],
     ["CAUTION", "The bark is used as an arrow poison and the ripe fruit as a fish poison."],
   ],
+  treats: ['STOMACH UPSET', 'COUGH & COLDS', 'PAIN'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'COUGH & COLDS'], part: 'ROOT', method: 'INFUSION', note: 'Roots are soaked in cold water for stomach-ache and chest pains' },
+    { for: ['PAIN'], part: 'LEAF', method: '', note: 'leaf extracts are used for pain.' },
+  ],
+  properties: ['DIGESTIVE', 'COUGH-EASING', 'PAIN-RELIEVING'],
   history: "Its English name is small-leaved dragon tree. It was first collected in Senegambia in 1829.",
   leaf: { shape: 'blade', len: 1, wid: 0.14, note: 'NARROW LEAF TO 40 CM' },
   form: { type: 'tree', height: 1.5, trunk: 0.55, branches: 7, nodes: 5, spread: 0.22, stemW: 0.08, leafSize: 2.0, arrange: 'spiral', droop: 0.3, flower: { type: 'plume', size: 0.6, color: 3 }, fruit: { type: 'berry', size: 0.5, color: 2 } },

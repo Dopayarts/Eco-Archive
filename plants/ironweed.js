@@ -10,6 +10,11 @@ EA.addSpecies('ironweed', {
     ["MEDICINE", "In Nigeria it is used for malaria, fever, piles, dysentery, stomach worms and eczema, and as a blood tonic."],
     ["WOUNDS", "The whole plant is used on skin disease and wounds; leaves for snake bite and scorpion sting."],
   ],
+  treats: ['MALARIA', 'FEVER', 'DYSENTERY', 'STOMACH UPSET', 'WORMS', 'SKIN PROBLEMS', 'ANAEMIA', 'PILES'],
+  preparation: [
+    { for: ['MALARIA', 'FEVER', 'DYSENTERY', 'STOMACH UPSET', 'WORMS', 'SKIN PROBLEMS', 'ANAEMIA', 'PILES'], part: '', method: '', note: 'In Nigeria it is used for malaria, fever, piles, dysentery, stomach worms and eczema, and as a blood tonic.' },
+  ],
+  properties: ['TONIC', 'ANTIMALARIAL', 'FEVER-REDUCING', 'ANTI-DIARRHOEAL', 'DIGESTIVE', 'ANTHELMINTIC (EXPELS WORMS)', 'SKIN-HEALING', 'BLOOD-BUILDING'],
   history: "Also called little ironweed and purple fleabane, and now often named Cyanthillium cinereum.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, note: 'TOOTHED LEAF' },
   form: { type: 'herb', height: 0.6, branches: 6, nodes: 6, arrange: 'alternate', leafSize: 0.6, droop: 0.15, flower: { type: 'head', size: 0.35, color: 2 }, fruit: { type: 'berry', size: 0.15, color: 3 } },

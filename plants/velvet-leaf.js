@@ -12,6 +12,12 @@ EA.addSpecies('velvet-leaf', {
     ["CRAFT", "The stems bind baskets."],
     ["CAUTION", "In Nigeria the rhizome is sometimes used in arrow poison, and it is used to cause abortion."],
   ],
+  treats: ['DIARRHOEA', 'WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['DIARRHOEA'], part: '', method: 'INFUSION', note: 'In Plateau State an infusion treats diarrhoea' },
+    { for: ['WOMEN\'S HEALTH'], part: 'LEAF', method: '', note: 'Bini women use the leaves to help a baby grow in the womb.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL'],
   history: "Lab tests found its extract active against bacteria and diarrhoea.",
   leaf: { shape: 'round', len: 1, wid: 1, note: 'ROUND SHIELD LEAF' },
   form: { type: 'vine', height: 0.9, branches: 3, nodes: 7, arrange: 'alternate', leafSize: 0.8, droop: 0.2, flower: { type: 'cluster', size: 0.3, color: 3 }, fruit: { type: 'berry', size: 0.3, color: 2 } },

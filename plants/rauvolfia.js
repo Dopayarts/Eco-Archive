@@ -11,6 +11,12 @@ EA.addSpecies('rauvolfia', {
     ['MEDICINE', 'Its roots contain reserpine and related alkaloids, once a major source of blood-pressure and antipsychotic drugs.'],
     ['CAUTION', 'Powerful and poisonous in excess: it can cause depression, very low blood pressure and vomiting (its Latin name means "vomit-inducing").'],
   ],
+  treats: ['HIGH BLOOD PRESSURE', 'SLEEP & NERVES'],
+  preparation: [
+    { for: ['HIGH BLOOD PRESSURE', 'SLEEP & NERVES'], part: 'BARK / ROOT', method: '', note: 'The root bark is used in Nigeria for mental illness, insomnia and high blood pressure.' },
+    { for: ['HIGH BLOOD PRESSURE'], part: 'ROOT', method: '', note: 'Its roots contain reserpine and related alkaloids, once a major source of blood-pressure and antipsychotic drugs.' },
+  ],
+  properties: ['BLOOD-PRESSURE LOWERING', 'CALMING'],
   history: 'Rauvolfia roots were exported from West Africa, including Nigeria, as a raw material for reserpine drugs in the mid-1900s. Yoruba healers used it for madness long before.',
   leaf: { shape: 'lance', len: 1, wid: 0.38, note: 'SIMPLE ELLIPTIC LEAF, POINTED, SMOOTH, IN WHORLS' },
   form: { type: 'shrub', height: 1.2, branches: 5, nodes: 5, trunk: 0.4, spread: 0.26, arrange: 'whorl', leafSize: 1.1, flower: { type: 'cluster', size: 0.9, color: 3 }, fruit: { type: 'berry', size: 0.7, color: 2 } },

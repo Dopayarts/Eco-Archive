@@ -10,6 +10,11 @@ EA.addSpecies('turkey-berry', {
     ["FARMING", "Used as a rootstock for eggplant on soils with root-knot nematodes."],
     ["RESEARCH", "Fruit extracts showed wide antimicrobial activity in Nigerian tests."],
   ],
+  treats: ['INFECTIONS'],
+  preparation: [
+    { for: ['INFECTIONS'], part: 'FRUIT', method: 'LAB STUDY', note: 'Fruit extracts showed wide antimicrobial activity in Nigerian tests.' },
+  ],
+  properties: ['ANTIMICROBIAL'],
   history: "Turkey berry is a relative of the garden egg. It came from the Americas and now grows wild across the tropics.",
   leaf: { shape: 'oval', len: 1, wid: 0.7, compound: 'palmate', leaflets: 5, note: 'LARGE SOFT LEAF, SHALLOWLY LOBED, PRICKLES ON VEINS' },
   form: { type: 'shrub', height: 1.0, trunk: 0.2, branches: 9, nodes: 5, spread: 0.34, stemW: 0.035, leafSize: 1.5, arrange: 'alternate', flower: { type: 'cluster', size: 1.2, color: 3 }, fruit: { type: 'berry', size: 2.0, color: 2 } },

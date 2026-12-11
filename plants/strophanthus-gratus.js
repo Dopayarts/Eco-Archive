@@ -10,6 +10,11 @@ EA.addSpecies('strophanthus-gratus', {
     ["MEDICINE", "A leaf infusion is used for constipation and fever."],
     ["CAUTION", "Very poisonous. Its seeds hold ouabain, a heart poison that causes vomiting, convulsions and cardiac arrest."],
   ],
+  treats: ['FEVER', 'CONSTIPATION'],
+  preparation: [
+    { for: ['FEVER', 'CONSTIPATION'], part: 'LEAF', method: 'INFUSION', note: 'A leaf infusion is used for constipation and fever.' },
+  ],
+  properties: ['FEVER-REDUCING', 'LAXATIVE'],
   history: "Ouabain from its seeds was used in medicine as a heart drug.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'GLOSSY SIMPLE LEAF' },
   form: { type: 'vine', height: 1.3, branches: 4, nodes: 9, arrange: 'opposite', leafSize: 0.9, droop: 0.2, flower: { type: 'cluster', size: 1.0, color: 3 }, fruit: { type: 'pod', size: 1.2, color: 2 } },

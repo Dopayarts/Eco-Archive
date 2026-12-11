@@ -10,6 +10,11 @@ EA.addSpecies('caesar-weed', {
     ["MEDICINE", "In Nigeria a root preparation is rubbed on for rheumatism."],
     ["FODDER", "Leaves from southern Nigeria contain about 15% protein."],
   ],
+  treats: ['RHEUMATISM & ARTHRITIS'],
+  preparation: [
+    { for: ['RHEUMATISM & ARTHRITIS'], part: 'ROOT', method: 'POULTICE', note: 'In Nigeria a root preparation is rubbed on for rheumatism.' },
+  ],
+  properties: ['ANTI-INFLAMMATORY'],
   history: "It is also called Congo jute. A well-known West African fibre selection, ex Mokwa, came from Niger State.",
   leaf: { shape: 'heart', len: 1, wid: 0.9, serr: 0.25, note: 'LOBED LEAF, TOOTHED EDGE' },
   form: { type: 'shrub', height: 0.75, trunk: 0.05, branches: 7, nodes: 6, spread: 0.3, stemW: 0.025, leafSize: 1.2, arrange: 'alternate', flower: { type: 'single', size: 0.9, color: 2 }, fruit: { type: 'berry', size: 0.5, color: 2 } },

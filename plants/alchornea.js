@@ -11,6 +11,12 @@ EA.addSpecies('alchornea', {
     ["MEDICINE", "A leaf brew is taken for malaria and for inflammatory and infectious diseases."],
     ["TEETH", "Small branches are chewing sticks, and straight stems make fence poles."],
   ],
+  treats: ['MALARIA', 'INFLAMMATION & SWELLING', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['MALARIA', 'INFLAMMATION & SWELLING'], part: 'LEAF', method: 'DECOCTION', note: 'A leaf brew is taken for malaria and for inflammatory and infectious diseases.' },
+    { for: ['TOOTHACHE & MOUTH'], part: 'STEM', method: 'CHEWED', note: 'Small branches are chewing sticks, and straight stems make fence poles.' },
+  ],
+  properties: ['ANTIMALARIAL', 'ANTI-INFLAMMATORY', 'CLEANS TEETH AND MOUTH'],
   history: "A cousin of Christmas bush, its leaves are a common ingredient in Nigerian herbal malaria remedies.",
   leaf: { shape: 'lance', len: 1, wid: 0.35, note: 'ELLIPTIC TO OBLONG LEAF' },
   form: { type: 'shrub', height: 0.95, branches: 6, nodes: 6, trunk: 0.3, spread: 0.35, arrange: 'alternate', leafSize: 1.2, droop: 0.25, flower: { type: 'spike', size: 0.7, color: 2 }, fruit: { type: 'berry', size: 0.7, color: 1 } },

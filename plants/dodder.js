@@ -10,6 +10,11 @@ EA.addSpecies('dodder', {
     ["MEDICINE", "In Nigeria its seeds and stems are taken as a dietary supplement for infertility."],
     ["CAUTION", "It is a parasite of crops and wild plants. In a rat study its extract lowered fertility hormones and needed caution with poor nutrition."],
   ],
+  treats: ['WOMEN\'S HEALTH'],
+  preparation: [
+    { for: ['WOMEN\'S HEALTH'], part: 'SEED / STEM', method: '', note: 'In Nigeria its seeds and stems are taken as a dietary supplement for infertility.' },
+  ],
+  properties: [],
   history: "Also called Australian dodder. It parasitises both native and exotic plants.",
   leaf: { shape: 'thread', len: 0.4, wid: 0.1, note: 'TWINING STEMS' },
   form: { type: 'vine', height: 0.7, nodes: 10, leafSize: 0.3, droop: 0.4, arrange: 'spiral', flower: { type: 'cluster', size: 0.5, color: 'white' }, fruit: { type: 'pod', size: 0.3, color: 2 } },

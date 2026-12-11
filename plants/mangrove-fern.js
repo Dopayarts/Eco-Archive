@@ -10,6 +10,12 @@ EA.addSpecies('mangrove-fern', {
     ["RESEARCH", "A Lagos study found its leaf extract protected the liver and kidneys of rats."],
     ["FOOD", "Young fronds are eaten as a vegetable in parts of Asia."],
   ],
+  treats: ['STOMACH UPSET', 'SKIN PROBLEMS', 'HEADACHE', 'JAUNDICE & LIVER', 'URINARY & KIDNEY'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'SKIN PROBLEMS', 'HEADACHE'], part: '', method: '', note: 'In Nigeria it is used for stomach-ache, skin diseases and migraine.' },
+    { for: ['JAUNDICE & LIVER', 'URINARY & KIDNEY'], part: 'LEAF', method: 'LAB STUDY', note: 'A Lagos study found its leaf extract protected the liver and kidneys of rats.' },
+  ],
+  properties: ['DIGESTIVE', 'SKIN-HEALING', 'PAIN-RELIEVING', 'LIVER-PROTECTING', 'DIURETIC'],
   history: "Also called golden leather fern, swamp fern and tiger fern.",
   leaf: { shape: 'lance', len: 1, wid: 0.25, compound: 'pinnate', note: 'LEATHERY FROND' },
   form: { type: 'fern', height: 1.1, count: 14, leafSize: 2.0, droop: 0.45 },

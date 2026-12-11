@@ -9,6 +9,11 @@ EA.addSpecies('tsauri-grass', {
     ["MEDICINE", "In Cameroon its leaves and flowers are boiled for cough and high blood pressure."],
     ["REPELLENT", "Its essential oil killed malaria mosquitoes in a study in Benin."],
   ],
+  treats: ['COUGH & COLDS', 'HIGH BLOOD PRESSURE'],
+  preparation: [
+    { for: ['COUGH & COLDS', 'HIGH BLOOD PRESSURE'], part: 'LEAF / FLOWER', method: 'DECOCTION', note: 'In Cameroon its leaves and flowers are boiled for cough and high blood pressure.' },
+  ],
+  properties: ['COUGH-EASING', 'BLOOD-PRESSURE LOWERING'],
   history: "A Nigerian sample of its oil was about a quarter neral.",
   leaf: { shape: 'blade', len: 1.4, wid: 0.15, note: 'AROMATIC' },
   form: { type: 'grass', height: 1.2, branches: 9, nodes: 3, leafSize: 1.2, droop: 0.35, flower: { type: 'plume', size: 0.8, color: 2 }, fruit: { type: 'berry', size: 0.2, color: 2 } },

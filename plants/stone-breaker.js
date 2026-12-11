@@ -11,6 +11,12 @@ EA.addSpecies('stone-breaker', {
     ["MEDICINE", "The ripe fruit is eaten to expel worms."],
     ["CAUTION", "High doses damaged the kidneys of rats, and leaves from Nigeria held minerals high enough to threaten animals. It is also a troublesome weed of crops."],
   ],
+  treats: ['DIARRHOEA', 'DYSENTERY', 'JAUNDICE & LIVER', 'URINARY & KIDNEY', 'WORMS'],
+  preparation: [
+    { for: ['DIARRHOEA', 'DYSENTERY', 'JAUNDICE & LIVER', 'URINARY & KIDNEY'], part: '', method: '', note: 'It is widely used for diarrhoea, dysentery, jaundice and urinary problems.' },
+    { for: ['WORMS'], part: 'FRUIT', method: 'EATEN', note: 'The ripe fruit is eaten to expel worms.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'LIVER-PROTECTING', 'DIURETIC', 'ANTHELMINTIC (EXPELS WORMS)'],
   history: "Also called black catnip. In West Africa it is used in medico-magical ceremonies. Its Efik name is Oyomokeisoamankedem.",
   leaf: { shape: 'oval', len: 0.5, wid: 0.3, note: 'TINY, IN TWO ROWS' },
   form: { type: 'herb', height: 0.45, branches: 7, nodes: 8, arrange: 'alternate', leafSize: 0.35, droop: 0.15, flower: { type: 'single', size: 0.2, color: 2 }, fruit: { type: 'berry', size: 0.15, color: 2 } },

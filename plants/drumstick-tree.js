@@ -10,6 +10,12 @@ EA.addSpecies('drumstick-tree', {
     ["CHEWSTICK", "Root wood makes chewsticks, and the hard wood makes tools and mortars."],
     ["CAUTION", "Roots and seeds are used as fish poison in Nigeria; strong root doses are risky."],
   ],
+  treats: ['FEVER', 'STOMACH UPSET', 'WORMS', 'CONSTIPATION'],
+  preparation: [
+    { for: ['FEVER', 'STOMACH UPSET', 'WORMS'], part: 'LEAF / ROOT / FRUIT', method: '', note: 'Roots, leaves and pods are widely used against fever, stomach-ache and worms' },
+    { for: ['CONSTIPATION'], part: 'FRUIT', method: '', note: 'the pod pulp is a laxative.' },
+  ],
+  properties: ['FEVER-REDUCING', 'DIGESTIVE', 'ANTHELMINTIC (EXPELS WORMS)', 'LAXATIVE'],
   history: "The drumstick tree is named for its long black pods. It is also planted along avenues for its yellow flowers.",
   leaf: { shape: 'oval', len: 1, wid: 0.45, compound: 'pinnate', leaflets: 12, note: 'PINNATE LEAF, OVAL LEAFLETS, SHINY ABOVE' },
   form: { type: 'tree', height: 1.25, trunk: 0.35, branches: 9, nodes: 5, spread: 0.38, stemW: 0.06, leafSize: 1.8, arrange: 'alternate', flower: { type: 'plume', size: 1.4, color: 3 }, fruit: { type: 'pod', size: 1.6, hang: true, color: 1 } },

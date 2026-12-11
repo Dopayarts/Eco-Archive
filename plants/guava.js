@@ -11,6 +11,12 @@ EA.addSpecies('guava', {
     ["TRADITIONAL", "Young leaves are chewed or boiled for diarrhoea and toothache; some studies support anti-diarrhoeal effects."],
     ["WOOD", "The hard wood makes tool handles and good firewood."],
   ],
+  treats: ['DIARRHOEA', 'TOOTHACHE & MOUTH'],
+  preparation: [
+    { for: ['DIARRHOEA', 'TOOTHACHE & MOUTH'], part: 'LEAF', method: 'DECOCTION', note: 'Young leaves are chewed or boiled for diarrhoea and toothache' },
+    { for: ['DIARRHOEA'], part: '', method: 'LAB STUDY', note: 'some studies support anti-diarrhoeal effects.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'CLEANS TEETH AND MOUTH'],
   history: "Guava came from tropical America with Portuguese and Spanish ships and now grows wild and planted all over the tropics. In Nigeria birds spread its seeds, so it springs up in many yards.",
   leaf: { shape: 'oval', len: 1, wid: 0.5, note: 'SIMPLE OVAL LEAF, STIFF, DEEP PARALLEL SIDE VEINS' },
   form: { type: 'tree', height: 1.2, trunk: 0.35, branches: 6, nodes: 4, spread: 0.3, stemW: 0.04, leafSize: 1.3, arrange: 'opposite', flower: { type: 'single', size: 0.8, color: 3 }, fruit: { type: 'big', size: 0.8, hang: true, color: 2 } },

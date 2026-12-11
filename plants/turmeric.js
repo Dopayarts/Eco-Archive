@@ -12,6 +12,11 @@ EA.addSpecies('turmeric', {
     ['TRADITIONAL', 'Used for inflammation and stomach complaints; curcumin is heavily studied but poorly absorbed, and benefits in people are uncertain.'],
     ['CAUTION', 'Concentrated supplements may interact with blood thinners and have been linked to rare liver injury.'],
   ],
+  treats: ['STOMACH UPSET', 'INFLAMMATION & SWELLING'],
+  preparation: [
+    { for: ['STOMACH UPSET', 'INFLAMMATION & SWELLING'], part: '', method: '', note: 'Used for inflammation and stomach complaints' },
+  ],
+  properties: ['DIGESTIVE', 'ANTI-INFLAMMATORY'],
   history: 'Turmeric has been used in India for over 4,000 years. In Nigeria it is grown on a small scale, often by ginger farmers, and has received growing attention as an export crop.',
   leaf: { shape: 'lance', len: 1, wid: 0.38, note: 'LARGE SIMPLE LANCE LEAF, LONG STALK, PARALLEL VEINS' },
   form: { type: 'broadleaf', height: 0.85, count: 7, leafSize: 1.4, leafPitch: -0.2, droop: 0.15, flower: { type: 'spike', size: 0.9, color: 3 } },
