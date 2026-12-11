@@ -10,7 +10,16 @@ started when Eco-Archive went live, so everyone sees the same garden.
 
 ## Using it
 - Click a plant to open its record: a spinning turntable (drag to spin, `[PLANT]`/`[LEAF]`),
-  and tabs for INFO, USES, HISTORY and CYCLE.
+  and tabs for INFO, USES, REMEDY (plants used as medicine), HISTORY and CYCLE.
+- Search an illness (`search malaria`, `treat cough`) and the garden gives way to a grid of
+  small live turntables of the plants used for it. Pick one to read its REMEDY tab: what it is
+  used for, the part and how it is prepared, the source sentence, its properties and any caution.
+  `illnesses` lists every illness. The data is in each plant's `treats`, `preparation` and
+  `properties` fields (`node tools/remedies.cjs` fills them in from `uses`; see js/remedies.js).
+- `[BROWSE USES]` under the garden (or `browse`, `browse dyeing`) opens sections to read
+  through: disease treatment, cooking, gardening & farming, cloth dyeing, pest eviction,
+  decoration, craft & fibre, wood & building, culture & trade, nature. Same grid; picking a
+  plant opens its USES tab with that section's uses first. Esc goes back.
 - Hover near a bird and it, and its neighbours, scatter. They come back later.
 - `[SCAN]` (or the `scan` command, or dropping a photo on the window) names a plant from a photo, fully
   offline on the device. See `tools/plant_id/README.md`.

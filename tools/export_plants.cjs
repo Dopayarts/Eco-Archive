@@ -9,6 +9,7 @@ EA.addModels = () => {};
 const ctx = vm.createContext({ EA, window: {} });
 const run = f => vm.runInContext(fs.readFileSync(path.join(root, f), 'utf8'), ctx, { filename: f });
 run('js/species.js');
+run('js/remedies.js');
 for (const id in EA.species) EA.species[id].id = id;
 const listed = (f, re) => { const m = fs.readFileSync(path.join(root, f), 'utf8').match(re); return m ? JSON.parse(m[1]) : []; };
 for (const id of listed('specimens/index.js', /loadAll\((\[.*?\])\)/s)) run(`specimens/${id}/species.js`);
@@ -20,6 +21,9 @@ const rows = Object.values(EA.species).map(s => ({
   summary: s.summary, facts: (s.facts || []).join('; '),
   uses: (s.uses || []).map(([k, v]) => `${k}: ${v}`).join(' | '), history: s.history,
   leaf: s.leaf && s.leaf.note || '',
+  treats: EA.remedies.of(s.id).treats.join('; '),
+  preparation: EA.remedies.of(s.id).preparation.map(x => `${x.for.join(', ')}: ${[x.part, x.method].filter(Boolean).join(' ') || 'not recorded'}`).join(' | '),
+  properties: EA.remedies.of(s.id).properties.join('; '),
   life_cycle: (s.stages || s.seasons || []).map(x => x.label + (x.days ? ` (${x.days} days)` : x.from != null ? ` (day ${x.from}-${x.to})` : '')).join(' > '),
 }));
 const esc = v => /[",\n]/.test(String(v)) ? '"' + String(v).replace(/"/g, '""') + '"' : String(v);

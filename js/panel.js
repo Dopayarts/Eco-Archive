@@ -8,6 +8,7 @@ EA.panel = (function () {
   let typing = null; // {el, text, i}
   let follow = true; // scroll to the newest line (commands) or stay at the top (records)
   let bodyEl = null;
+  let focus = null; // {illnesses: [...]} or {section: key}: what the browse grid was showing
 
   // ---------- output ----------
   function clear() { out.textContent = ''; typing = null; queue.length = 0; }
@@ -48,9 +49,15 @@ EA.panel = (function () {
         sp.facts.map(f => '* ' + f).join('\n') + `\n\nLEAF: ${sp.leaf.note}`;
     }
     if (tab === 'uses') {
-      return sp.uses.map(([k, v]) => `> ${k}\n  ${v}`).join('\n\n') +
+      // opened from a browse section: that section's uses come first
+      const first = focus && focus.section ? EA.remedies.usesIn(p.spec.species, focus.section) : [];
+      const S = first.length && EA.remedies.SECTIONS.find(x => x.key === focus.section);
+      const rest = sp.uses.filter(u => !first.includes(u));
+      return (S ? `[ ${S.title} ]\n` + first.map(([k, v]) => `> ${k}\n  ${v}`).join('\n\n') + (rest.length ? '\n\n[ OTHER USES ]\n' : '') : '') +
+        rest.map(([k, v]) => `> ${k}\n  ${v}`).join('\n\n') +
         '\n\n-- RECORDED FOR EDUCATION ONLY. NOT MEDICAL ADVICE. --';
     }
+    if (tab === 'remedy') return remedy(p);
     if (tab === 'history') return sp.history;
     // life cycle
     const now = EA.clock.now();
@@ -76,6 +83,24 @@ EA.panel = (function () {
     return s;
   }
 
+  // Illnesses a plant is used for, how it is prepared, and the actions those uses point to.
+  function remedy(p) {
+    const sp = EA.species[p.spec.species], r = EA.remedies.of(p.spec.species);
+    const caution = sp.uses.filter(([k]) => k === 'CAUTION' || k === 'WARNING').map(([, v]) => '! ' + v);
+    if (!r.treats.length) return 'NO MEDICINAL USE RECORDED FOR THIS PLANT.' + (caution.length ? '\n\nCAUTION\n' + caution.join('\n') : '');
+    const want = (focus && focus.illnesses) || [];
+    const preps = r.preparation.slice().sort((a, b) => want.some(w => b.for.includes(w)) - want.some(w => a.for.includes(w)));
+    let s = 'USED FOR\n  ' + r.treats.map(t => want.includes(t) ? `[${t}]` : t).join(' · ') + '\n\n';
+    if (r.properties.length) s += 'PROPERTIES (ACTIONS THESE USES POINT TO)\n' + r.properties.map(x => '  * ' + x).join('\n') + '\n\n';
+    s += 'PREPARATION\n' + preps.map(x => {
+      const how = x.method ? `${x.method}: ${EA.remedies.methodInfo(x.method)}` : 'NOT RECORDED';
+      return `> FOR ${x.for.join(', ')}\n  PART    ${x.part || 'NOT RECORDED'}\n  METHOD  ${how}\n  SOURCE  "${x.note}"`;
+    }).join('\n\n');
+    if (caution.length) s += '\n\nCAUTION\n' + caution.join('\n');
+    return s + '\n\n-- RECORDED FOR EDUCATION ONLY. NOT MEDICAL ADVICE. ' +
+      (want.length ? `SEE A HEALTH WORKER FOR ${want[0]}.` : 'SEE A HEALTH WORKER BEFORE USING ANY PLANT AS MEDICINE.') + ' --';
+  }
+
   function show(p, animate = true) {
     clear(); queue.length = 0; follow = false; bodyEl = null;
     if (EA.access) EA.access.stop();
@@ -89,20 +114,27 @@ EA.panel = (function () {
     viewer.querySelector('[data-mode=flower]').hidden = !photos.flower;
     if ((mode === 'photo' && !gal.length) || (mode === 'flower' && !photos.flower)) mode = 'plant';
     for (const b of viewer.querySelectorAll('[data-step]')) b.hidden = !(mode === 'photo' && gal.length > 1);
+    const healing = EA.remedies.of(p.spec.species).treats.length > 0;
+    tabs.querySelector('[data-tab=remedy]').hidden = !healing;
+    if (tab === 'remedy' && !healing) tab = 'uses';
     for (const b of tabs.querySelectorAll('button[data-tab]')) { b.classList.toggle('on', b.dataset.tab === tab); b.setAttribute('aria-pressed', b.dataset.tab === tab); }
     for (const b of viewer.querySelectorAll('button[data-mode]')) { b.classList.toggle('on', b.dataset.mode === mode); b.setAttribute('aria-pressed', b.dataset.mode === mode); }
     if (animate) { say(header(p), 'hd'); say(body(p), '', el => { bodyEl = el; }); }
     else { type(header(p), 'hd'); flush(); bodyEl = type(body(p)); flush(); }
   }
 
-  function select(p) {
+  // o: { tab, illnesses, section } when opened from the browse grid
+  function select(p, o) {
     EA.identify.stop();
     EA.selected = p;
+    focus = o && (o.illnesses || o.section) ? o : null;
+    if (o && o.tab) tab = o.tab;
+    if (EA.browse) EA.browse.mark(p);
     queue.length = 0;
     asking = null;
     if (p) { theta = 0.6; pic = 0; EA.garden.showPlant(p); }
     show(p);
-    if (!p) welcome();
+    if (!p) { if (EA.browse && EA.browse.open) EA.browse.describe(); else welcome(); }
   }
 
   function welcome() {
@@ -119,7 +151,7 @@ EA.panel = (function () {
     if (plotOnly) ps = ps.filter(p => EA.garden.plotOf(p) === EA.garden.plot);
     return '  #  BED   SPECIMEN       STAGE\n' + ps.map(p => p.spec).map(s => {
       const st = EA.lifecycle.state(s, now);
-      return `${String(s.n).padStart(3)}  ${s.bed.padEnd(5)} ${EA.species[s.species].name.padEnd(14)} ${st.label}`;
+      return `${String(s.n).padStart(3)}  ${s.bed.padEnd(5)} ${EA.species[s.species].name.padEnd(14)} ${st ? st.label : ''}`;
     }).join('\n');
   }
 
@@ -127,10 +159,14 @@ EA.panel = (function () {
   const HELP = `COMMANDS
   LS            LIST ALL SPECIMENS
   OPEN <N|NAME> OPEN A SPECIMEN (EG. OPEN 3, OPEN MINT)
-  INFO USES HISTORY CYCLE   SWITCH TAB
+  INFO USES REMEDY HISTORY CYCLE   SWITCH TAB
   PLANT | LEAF  SWITCH TURNTABLE MODE
   SEARCH <WORDS> FIND PLANTS BY NAME, LOCAL NAME, LATIN OR USE
                 (EG. SEARCH UGU, SEARCH MALARIA). FIND WORKS TOO
+  TREAT <ILLNESS> PLANTS USED FOR AN ILLNESS, AS A GRID OF TURNTABLES
+  ILLNESSES     LIST EVERY ILLNESS IN THE ARCHIVE
+  BROWSE [NAME] READ BY USE: TREATMENT, COOKING, GARDENING, DYEING,
+                PESTS, DECORATION, CRAFT, WOOD, CULTURE, NATURE
   SCAN          NAME A PLANT FROM A PHOTO (OFFLINE)
   LISTEN | STOP READ THE OPEN RECORD ALOUD, OR STOP READING
   CSV           DOWNLOAD EVERY PLANT'S DETAILS AS A SPREADSHEET
@@ -141,6 +177,8 @@ EA.panel = (function () {
   const SEARCH_HELP = `SEARCH <WORDS>
   LOOKS THROUGH EVERY PLANT'S NAME, LOCAL NAMES (YORUBA, IGBO, HAUSA...), LATIN NAME,
   FAMILY, USES AND HISTORY. NAME MATCHES COME FIRST.
+  AN ILLNESS (MALARIA, COUGH, DIABETES...) OR A USE (COOKING, DYEING, PESTS...)
+  OPENS A GRID OF THE PLANTS AS TURNTABLES. PICK ONE TO READ HOW IT IS USED.
   E.G. SEARCH EWEDU · SEARCH OCIMUM · SEARCH MALARIA · SEARCH SOUP LEAF`;
   // Plants whose text holds every word, best first: a match in the name beats one in the uses.
   function search(q) {
@@ -156,6 +194,15 @@ EA.panel = (function () {
     return EA.garden.visible().filter(p => score[p.spec.species]).sort((a, b) => score[b.spec.species] - score[a.spec.species]);
   }
 
+  function illnesses() {
+    const ill = EA.remedies.CONDITIONS.map(c => [c[0], EA.browse.count({ illnesses: [c[0]] })]).filter(x => x[1]);
+    return 'ILLNESSES (PLANTS)\n' + ill.map(([n, k]) => `  ${n.padEnd(24)} ${String(k).padStart(3)}`).join('\n') + '\nTYPE TREAT <ILLNESS>, EG. TREAT MALARIA.';
+  }
+  function sections() {
+    return 'BROWSE BY USE (PLANTS)\n' + EA.remedies.SECTIONS.map(S => `  ${S.key.toUpperCase().padEnd(12)} ${S.title.padEnd(22)} ${String(EA.browse.count({ section: S.key })).padStart(3)}`).join('\n') +
+      '\nTYPE BROWSE <NAME>, EG. BROWSE DYEING.';
+  }
+
   // A question typed into the terminal: the next line entered answers it.
   let asking = null;
   function ask(question, cb) { asking = cb; follow = true; say(question); input.focus(); }
@@ -165,7 +212,7 @@ EA.panel = (function () {
     const arg = rest.join(' ');
     if (!c) return;
     // Commands that switch the view redraw the record instead of echoing.
-    if (['info', 'uses', 'history', 'cycle'].includes(c)) {
+    if (['info', 'uses', 'remedy', 'history', 'cycle'].includes(c) && !(c === 'remedy' && arg)) {
       tab = c; if (EA.selected) return show(EA.selected, false);
     } else if (c === 'plant' || c === 'leaf') {
       mode = c; if (EA.selected) return show(EA.selected, false);
@@ -179,8 +226,24 @@ EA.panel = (function () {
       const a = document.createElement('a'); a.href = 'plants.csv'; a.download = 'eco-archive-plants.csv'; a.click();
       return say('DOWNLOADING PLANTS.CSV.');
     }
+    if (c === 'treat' || c === 'remedy' || c === 'cure' || c === 'illness' || c === 'disease') {
+      if (!arg) return say(illnesses());
+      const ill = EA.remedies.match(arg);
+      return ill.length ? EA.browse.illness(ill) : say(`NO ILLNESS CALLED ${arg.toUpperCase()} IN THE ARCHIVE.\n` + illnesses());
+    }
+    if (c === 'illnesses' || c === 'diseases' || c === 'conditions') return say(illnesses());
+    if (c === 'browse' || c === 'sections' || c === 'section') {
+      if (!arg) { EA.browse.home(); return say(sections()); }
+      const S = EA.remedies.section(arg);
+      return S ? EA.browse.section(S.key) : say('NO SUCH SECTION.\n' + sections());
+    }
     if (c === 'find' || c === 'search') {
       if (!arg) return say(SEARCH_HELP);
+      // an illness or a use opens the grid; anything else lists the plants
+      const ill = EA.remedies.match(arg);
+      if (ill.length && EA.browse.count({ illnesses: ill })) return EA.browse.illness(ill);
+      const S = EA.remedies.section(arg);
+      if (S && !search(arg).some(p => EA.species[p.spec.species].name.toLowerCase().startsWith(arg))) return EA.browse.section(S.key);
       const hits = search(arg);
       return say(hits.length ? list(false, hits) + '\nTYPE OPEN <#> TO VIEW ONE.' : 'NOTHING FOUND. TRY ANOTHER NAME, OR A USE LIKE MALARIA OR SOUP.');
     }
@@ -291,12 +354,19 @@ EA.panel = (function () {
       EA.scene.recolor(tctx, TW, TH);
       return;
     }
+    drawModel(tctx, TW, TH, p, theta, mode);
+  }
+
+  // The 3D model of a specimen, spinning on its pedestal: used by the turntable and by
+  // the browse grid's small turntables. Sizes are for a 128 px canvas and scale with W.
+  function drawModel(tctx, TW, TH, p, theta, mode = 'plant', cache) {
+    const k = TW / 128, pal = EA.config.PAL_HEX;
     let prims, scale, cy;
     if (mode === 'leaf') {
-      prims = EA.model.leafModel(p.spec.species); scale = 92; cy = TH / 2 + 4;
+      prims = EA.model.leafModel(p.spec.species); scale = 92 * k; cy = TH / 2 + 4 * k;
     } else {
       const st = EA.lifecycle.state(p.spec, EA.clock.now());
-      prims = EA.model.plant(p.spec, st);
+      prims = cache ? cache(st) : EA.model.plant(p.spec, st);
       let top = 0.2, wide = 0.2;
       const reach = v => { top = Math.max(top, v[1]); wide = Math.max(wide, Math.hypot(v[0], v[2])); };
       for (const q of prims) {
@@ -304,29 +374,29 @@ EA.panel = (function () {
         if (q.t === 'leaf') reach([q.base[0] + q.dir[0] * q.len, q.base[1] + q.dir[1] * q.len, q.base[2] + q.dir[2] * q.len]);
         if (q.t === 'blob') reach(q.p);
       }
-      scale = Math.min(110, (TH - 30) / top, (TW / 2 - 6) / wide); cy = TH - 16;
+      scale = Math.min(110 * k, (TH - 30 * k) / top, (TW / 2 - 6 * k) / wide); cy = TH - 16 * k;
       // pedestal
-      tctx.fillStyle = pal[1]; tctx.beginPath(); tctx.ellipse(TW / 2, cy + 3, 30, 7, 0, 0, 7); tctx.fill();
-      tctx.fillStyle = pal[2]; tctx.beginPath(); tctx.ellipse(TW / 2, cy, 30, 7, 0, 0, 7); tctx.fill();
-      tctx.fillStyle = pal[1]; tctx.beginPath(); tctx.ellipse(TW / 2, cy, 22, 4.5, 0, 0, 7); tctx.fill();
+      tctx.fillStyle = pal[1]; tctx.beginPath(); tctx.ellipse(TW / 2, cy + 3 * k, 30 * k, 7 * k, 0, 0, 7); tctx.fill();
+      tctx.fillStyle = pal[2]; tctx.beginPath(); tctx.ellipse(TW / 2, cy, 30 * k, 7 * k, 0, 0, 7); tctx.fill();
+      tctx.fillStyle = pal[1]; tctx.beginPath(); tctx.ellipse(TW / 2, cy, 22 * k, 4.5 * k, 0, 0, 7); tctx.fill();
       tctx.fillStyle = pal[0];
-      for (let i = 0; i < 8; i++) { const a = theta + i * Math.PI / 4; tctx.fillRect(Math.round(TW / 2 + Math.cos(a) * 26), Math.round(cy + Math.sin(a) * 5.5), 1, 1); }
+      for (let i = 0; i < 8; i++) { const a = theta + i * Math.PI / 4; tctx.fillRect(Math.round(TW / 2 + Math.cos(a) * 26 * k), Math.round(cy + Math.sin(a) * 5.5 * k), 1, 1); }
       if (st.id === 'unsown') EA.font.draw(tctx, 'NOT YET SOWN', TW / 2 - 23, TH / 2, 2);
     }
     const id = p.spec.species, st = EA.lifecycle.state(p.spec, EA.clock.now());
     const leafFile = mode === 'leaf' && EA.archive.scenes[id] && EA.archive.scenes[id].leaf;
     if (leafFile || (mode === 'plant' && EA.archive.has(id) && !['unsown', 'seed', 'sprout'].includes(st.id))) {
       // a species archived from a 3D file
-      if (leafFile) EA.archive.draw(tctx, TW, TH, leafFile, { theta, tilt: 0.15, scale: 92, cx: TW / 2, cy: TH / 2 + 4, levels: [1, 2, 3] });
+      if (leafFile) EA.archive.draw(tctx, TW, TH, leafFile, { theta, tilt: 0.15, scale: 92 * k, cx: TW / 2, cy: TH / 2 + 4 * k, levels: [1, 2, 3] });
       else if (EA.archive.ready(id)) EA.archive.draw(tctx, TW, TH, EA.archive.modelFor(id, st.id),
-        { theta, tilt: 0.3, scale: TH - 34, cx: TW / 2, cy, g: st.g, levels: [1, 2, 3] });
+        { theta, tilt: 0.3, scale: TH - 34 * k, cx: TW / 2, cy, g: st.g, levels: [1, 2, 3] });
       else EA.font.draw(tctx, 'LOADING MODEL', TW / 2 - 25, TH / 2, 2);
     } else {
       EA.r3d.render(tctx, prims, { theta, tilt: mode === 'leaf' ? 0.15 : 0.3, scale, cx: TW / 2, cy, sway: 0, shade: { lo: 1, hi: 2, top: 3 } });
     }
     EA.r3d.quantize(tctx, TW, TH, null);
     const deg = String(Math.round(((theta * 180 / Math.PI) % 360 + 360) % 360)).padStart(3, '0');
-    EA.font.draw(tctx, (mode === 'leaf' ? 'LEAF' : 'PLANT') + ' ROT ' + deg, 6, TH - 9, 2);
+    if (k === 1) EA.font.draw(tctx, (mode === 'leaf' ? 'LEAF' : 'PLANT') + ' ROT ' + deg, 6, TH - 9, 2);
     EA.scene.recolor(tctx, TW, TH);
   }
 
@@ -334,6 +404,7 @@ EA.panel = (function () {
   function update(dt, t) {
     pump(); tick();
     drawTurntable(dt, t);
+    if (EA.browse) EA.browse.update(dt);
     $('clk').textContent = EA.clock.stamp() + (EA.clock.peek ? '  [PEEK]' : '');
     // keep the life-cycle tab live once it has finished typing
     sinceRefresh += dt;
@@ -344,6 +415,6 @@ EA.panel = (function () {
   }
 
   welcome();
-  return { select, update, run, say, clear, ask, search, refresh: () => EA.selected && show(EA.selected, false),
+  return { select, update, run, say, clear, ask, search, drawModel, list, welcome, refresh: () => EA.selected && show(EA.selected, false),
     text: () => EA.selected ? header(EA.selected) + '\n\n' + body(EA.selected) : '' };
 })();
