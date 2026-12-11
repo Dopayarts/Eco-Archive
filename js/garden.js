@@ -47,25 +47,32 @@ EA.garden = (function () {
   function rebuild(t, day) {
     const swayStep = Math.floor(t * 6);
     for (const p of shown()) {
-      p.state = EA.lifecycle.state(p.spec, day);
-      const sway = Math.sin(swayStep * 0.7 + p.spec.seed) * 0.04;
-      const id = p.spec.species, fromFile = EA.archive.has(id) && !['unsown', 'seed', 'sprout'].includes(p.state.id);
-      const key = p.state.id + ':' + p.state.g.toFixed(3) + ':' + (fromFile ? EA.archive.ready(id) : swayStep);
-      if (key === p.key) continue;
-      p.key = key;
-      p.ctx.clearRect(0, 0, SPR_W, SPR_H);
-      if (fromFile) {
-        if (EA.archive.ready(id)) EA.archive.draw(p.ctx, SPR_W, SPR_H, EA.archive.modelFor(id, p.state.id),
-          { theta: p.theta, scale: SCALE * (EA.species[id].height || 1), cx: BASE_X, cy: BASE_Y, g: p.state.g, levels: [0, 1, 2, 3], outline: 0 });
-        p.img = p.ctx.getImageData(0, 0, SPR_W, SPR_H);
-      } else {
-        const prims = EA.model.plant(p.spec, p.state);
-        EA.r3d.render(p.ctx, prims, { theta: p.theta, scale: fitScale(prims), cx: BASE_X, cy: BASE_Y, sway, shade: { lo: 0, hi: 1, top: 2 }, map: [0, 0, 1, 3] });
-        p.img = EA.r3d.quantize(p.ctx, SPR_W, SPR_H, 0);
+      try { drawSprite(p, day, swayStep); } catch (e) { // one bad plant must never stop the garden
+        if (!p.failed) console.warn('Eco-Archive: could not draw', p.spec.species, e);
+        p.failed = true; p.key = 'failed';
+        p.state = p.state || { id: 'vegetative', label: '', g: 1, progress: 0, daysLeft: 0, age: 0, cycle: 1, next: { label: '' } };
       }
-      measure(p);
     }
     lastSway = swayStep;
+  }
+  function drawSprite(p, day, swayStep) {
+    p.state = EA.lifecycle.state(p.spec, day);
+    const sway = Math.sin(swayStep * 0.7 + p.spec.seed) * 0.04;
+    const id = p.spec.species, fromFile = EA.archive.has(id) && !['unsown', 'seed', 'sprout'].includes(p.state.id);
+    const key = p.state.id + ':' + p.state.g.toFixed(3) + ':' + (fromFile ? EA.archive.ready(id) : swayStep);
+    if (key === p.key) return;
+    p.key = key;
+    p.ctx.clearRect(0, 0, SPR_W, SPR_H);
+    if (fromFile) {
+      if (EA.archive.ready(id)) EA.archive.draw(p.ctx, SPR_W, SPR_H, EA.archive.modelFor(id, p.state.id),
+        { theta: p.theta, scale: SCALE * (EA.species[id].height || 1), cx: BASE_X, cy: BASE_Y, g: p.state.g, levels: [0, 1, 2, 3], outline: 0 });
+      p.img = p.ctx.getImageData(0, 0, SPR_W, SPR_H);
+    } else {
+      const prims = EA.model.plant(p.spec, p.state);
+      EA.r3d.render(p.ctx, prims, { theta: p.theta, scale: fitScale(prims), cx: BASE_X, cy: BASE_Y, sway, shade: { lo: 0, hi: 1, top: 2 }, map: [0, 0, 1, 3] });
+      p.img = EA.r3d.quantize(p.ctx, SPR_W, SPR_H, 0);
+    }
+    measure(p);
   }
   // Every plant has a fixed space above its bed (CELL_H tall, CELL_W each side of
   // centre); big plants shrink to fit it, so no plant overlaps another or a name.
