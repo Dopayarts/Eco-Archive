@@ -94,23 +94,24 @@ EA.lifecycle = {
     }
     // Perennials follow the seasons of the archive calendar.
     const doy = EA.clock.doy(day);
-    const list = sp.seasons;
-    for (let i = 0; i < list.length; i++) {
-      const s = list[i];
-      if (doy >= s.from && doy < s.to) {
-        const progress = (doy - s.from) / (s.to - s.from);
-        // Young plants skip flowering until they are old enough.
-        const flowering = ['bud', 'bloom', 'seeding'];
-        const tooYoung = spec.juvenile && flowering.includes(s.id);
-        return {
-          id: tooYoung ? list.find(x => !flowering.includes(x.id)).id : s.id,
-          label: tooYoung ? 'TOO YOUNG TO FLOWER' : s.label, idx: i, progress,
-          g: (s.g[0] + (s.g[1] - s.g[0]) * progress) * vigor,
-          daysLeft: s.to - doy, next: list[(i + 1) % list.length],
-          age: day - spec.plantedDay, cycle: Math.floor(EA.clock.cal(day) / EA.config.YEAR_DAYS) + 1,
-        };
-      }
-    }
+    const list = sp.seasons, Y = EA.config.YEAR_DAYS;
+    // A season may wrap past the year end (from 330 to 180), and a plant's
+    // seasons may leave a gap; then the season that started last carries on.
+    const since = s => ((doy - s.from) % Y + Y) % Y, span = s => ((s.to - s.from) % Y + Y) % Y || Y;
+    let pick = list.findIndex(s => since(s) < span(s));
+    if (pick < 0) pick = list.reduce((b, s, i) => (since(s) < since(list[b]) ? i : b), 0);
+    const i = pick, s = list[i];
+    const progress = Math.min(1, since(s) / span(s));
+    // Young plants skip flowering until they are old enough.
+    const flowering = ['bud', 'bloom', 'seeding'];
+    const tooYoung = spec.juvenile && flowering.includes(s.id);
+    return {
+      id: tooYoung ? list.find(x => !flowering.includes(x.id)).id : s.id,
+      label: tooYoung ? 'TOO YOUNG TO FLOWER' : s.label, idx: i, progress,
+      g: (s.g[0] + (s.g[1] - s.g[0]) * progress) * vigor,
+      daysLeft: Math.max(0, span(s) - since(s)), next: list[(i + 1) % list.length],
+      age: day - spec.plantedDay, cycle: Math.floor(EA.clock.cal(day) / EA.config.YEAR_DAYS) + 1,
+    };
   },
 };
 

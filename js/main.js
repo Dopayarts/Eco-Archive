@@ -41,6 +41,10 @@
   });
 
   function frame(now) {
+    requestAnimationFrame(frame); // queue the next frame first, so an error can't freeze the page
+    try { step(now); } catch (e) { if (!frame.warned) console.error('Eco-Archive frame error', e); frame.warned = true; }
+  }
+  function step(now) {
     const dt = Math.min(0.1, (now - last) / 1000), t = (now - t0) / 1000;
     last = now;
     const day = EA.clock.now();
@@ -53,7 +57,6 @@
     EA.r3d.quantize(ctx, EA.W, EA.H, null);
     EA.scene.recolor(ctx, EA.W, EA.H);
     EA.panel.update(dt, t);
-    requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
   // keep an offline copy of the website (and the SCAN model once used) on this device
