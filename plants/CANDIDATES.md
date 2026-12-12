@@ -810,3 +810,9 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Azolla africana (skipped 2026-12-11: Nigeria confirmed, no species description)
 - [ ] Ceratopteris cornuta (skipped 2026-12-11: Nigeria confirmed, no species description)
 - [ ] Ipomoea involucrata (skipped 2026-12-11: no description found)
+
+## Extra plants researched 2026-12-12 (added from outside the list)
+- [x] Bridelia micrantha
+- [ ] Grewia villosa (skipped 2026-12-12: Nigeria not confirmed)
+- [ ] Cola cordifolia (skipped 2026-12-12: Nigeria not confirmed, no leaf description)
+- [ ] Christiana africana (skipped 2026-12-12: Nigeria not confirmed)
