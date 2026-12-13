@@ -816,3 +816,9 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Grewia villosa (skipped 2026-12-12: Nigeria not confirmed)
 - [ ] Cola cordifolia (skipped 2026-12-12: Nigeria not confirmed, no leaf description)
 - [ ] Christiana africana (skipped 2026-12-12: Nigeria not confirmed)
+
+## Extra plants researched 2026-12-13 (none passed)
+- [ ] Klainedoxa gabonensis (skipped 2026-12-13: Nigeria not named in sources, no fruit description)
+- [ ] Antidesma venosum (skipped 2026-12-13: Nigeria not named in sources)
+- [ ] Ficus vogeliana (skipped 2026-12-13: Nigeria not named in sources)
+- [ ] Vismia guineensis (skipped 2026-12-13: Nigeria not named, no leaf or flower description)
