@@ -822,3 +822,8 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Antidesma venosum (skipped 2026-12-13: Nigeria not named in sources)
 - [ ] Ficus vogeliana (skipped 2026-12-13: Nigeria not named in sources)
 - [ ] Vismia guineensis (skipped 2026-12-13: Nigeria not named, no leaf or flower description)
+
+## Extra plants researched 2026-12-14 (added from outside the list)
+- [x] Salvinia molesta
+- [ ] Sterculia tragacantha (skipped 2026-12-14: Nigeria not confirmed, no description found)
+- [ ] Spondianthus preussii (skipped 2026-12-14: Nigeria confirmed, no description found)
