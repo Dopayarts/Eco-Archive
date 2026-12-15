@@ -21,7 +21,9 @@ EA.credits = (function () {
   const css = document.createElement('style');
   css.textContent = `
     .ala-mark, .ala-logo { display: inline-block; background: currentColor; -webkit-mask: var(--m) center / contain no-repeat; mask: var(--m) center / contain no-repeat; }
-    #credit { display: flex; align-items: center; gap: 8px; color: var(--c2); padding: 0 4px; margin-left: 18px; }
+    #stage { position: relative; }
+    #credit { position: absolute; right: 14px; bottom: 10px; display: flex; align-items: center; gap: 8px; color: var(--c2); padding: 0 4px; }
+    @media (max-width: 760px) { #stage { padding-bottom: 44px; } }
     #credit .ala-mark { width: 20px; height: 18px; }
     #credits[hidden] { display: none; }
     #credits { position: fixed; inset: 0; background: rgba(15, 56, 15, 0.85); background: color-mix(in srgb, var(--c0) 85%, transparent); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 11; }
@@ -37,12 +39,12 @@ EA.credits = (function () {
     #credits .foot { display: flex; justify-content: flex-end; border-top: 2px solid var(--c1); padding-top: 6px; }`;
   document.head.appendChild(css);
 
-  // the credit, at the end of the season buttons' row
+  // the credit, set apart at the bottom right of the garden pane
   const line = document.createElement('button');
   line.id = 'credit'; line.type = 'button';
   line.title = 'Who made Eco-Archive';
   line.innerHTML = `<span class="ala-mark" aria-hidden="true" style="--m:url(${MARK})"></span><span>BY ${NAME}</span>`;
-  document.getElementById('scenes').appendChild(line); // same row as the season buttons, so the garden keeps its size
+  document.getElementById('stage').appendChild(line); // pinned to the bottom right, so the garden keeps its size
 
   const box = document.createElement('div');
   box.id = 'credits'; box.hidden = true;
