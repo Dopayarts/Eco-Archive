@@ -172,6 +172,7 @@ EA.panel = (function () {
   CSV           DOWNLOAD EVERY PLANT'S DETAILS AS A SPREADSHEET
   TIME          SHOW THE CLOCK AND LAGOS WEATHER
   PEEK <DAYS>   PREVIEW THE GARDEN AHEAD (PEEK 0 TO RETURN)
+  CREDITS       WHO MADE ECO-ARCHIVE
   CLOSE         BACK TO THE INDEX
   CLEAR         CLEAR THE SCREEN`;
   const SEARCH_HELP = `SEARCH <WORDS>
@@ -221,6 +222,7 @@ EA.panel = (function () {
     say('> ' + cmd, 'echo');
     if (c === 'help' || c === '?') return say(arg === 'search' || arg === 'find' ? SEARCH_HELP : arg === 'scan' ? EA.identify.about() : HELP);
     if (c === 'ls' || c === 'list') return say(list(false));
+    if (c === 'credits' || c === 'credit' || c === 'about') { if (EA.credits) EA.credits.open(); return say(EA.credits ? EA.credits.TEXT : 'ECO-ARCHIVE BY ALA PRAXIS.'); }
     if (c === 'csv' || c === 'export') {
       if (location.protocol === 'file:') return say('THE SPREADSHEET IS BUILT FOR THE WEBSITE: ' + EA.config.SYNC_URL + '/plants.csv');
       const a = document.createElement('a'); a.href = 'plants.csv'; a.download = 'eco-archive-plants.csv'; a.click();
