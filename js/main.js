@@ -10,7 +10,7 @@
 
   function fit() { // integer scaling keeps pixels square and sharp
     const box = document.getElementById('stage').getBoundingClientRect();
-    const s = Math.max(1, Math.floor(Math.min(box.width / EA.W, (box.height - 124) / EA.H)));
+    const s = Math.max(1, Math.floor(Math.min(box.width / EA.W, (box.height - 90) / EA.H)));
     cv.style.width = EA.W * s + 'px'; cv.style.height = EA.H * s + 'px';
   }
   addEventListener('resize', fit); fit();
