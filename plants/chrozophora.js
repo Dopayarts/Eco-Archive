@@ -1,0 +1,33 @@
+EA.addSpecies('chrozophora', {
+  name: "DAMAGI", latin: "Chrozophora senegalensis", family: "Euphorbiaceae (spurge family)",
+  origin: "West Africa, from Mauritania east to Nigeria",
+  local: "DAMAGI, BAUREN KIYASHI (HAUSA)",
+  added: '2026-12-15',
+  kind: 'perennial',
+  summary: "A shrubby herb up to 60 cm with a stout, very long taproot and much-branched stems. Alternate, angular to triangular leaves 2.5-4 cm have a deeply heart-shaped base and wavy edges, and are densely short-haired below. Deep red flowers, male and female together, give 3-lobed capsules about 1 cm covered in shiny white scales.",
+  facts: ["SHRUBBY HERB", "LONG TAPROOT", "TRIANGULAR LEAVES", "DEEP RED FLOWERS", "SCALY CAPSULES"],
+  uses: [
+    ["MEDICINE", "In northern Nigeria an infusion of the whole plant is taken with cereals for diarrhoea; it is also used for boils."],
+    ["MEDICINE", "Across West Africa a leaf macerate is used for tapeworm and roundworm, and an infusion is rubbed on for rheumatism."],
+    ["DYE", "It gives a black dye for mats."],
+    ["CAUTION", "Livestock avoid it because it causes vomiting and diarrhoea."],
+  ],
+  treats: ['DIARRHOEA', 'SKIN PROBLEMS', 'WORMS', 'RHEUMATISM & ARTHRITIS'],
+  preparation: [
+    { for: ['DIARRHOEA'], part: 'WHOLE PLANT', method: 'INFUSION', note: 'In northern Nigeria an infusion of the whole plant is taken with cereals for diarrhoea' },
+    { for: ['SKIN PROBLEMS'], part: 'WHOLE PLANT', method: '', note: 'it is also used for boils.' },
+    { for: ['WORMS'], part: 'LEAF', method: '', note: 'Across West Africa a leaf macerate is used for tapeworm and roundworm, and an infusion is rubbed on for rheumatism.' },
+    { for: ['RHEUMATISM & ARTHRITIS'], part: '', method: 'INFUSION', note: 'Across West Africa a leaf macerate is used for tapeworm and roundworm, and an infusion is rubbed on for rheumatism.' },
+  ],
+  properties: ['ANTI-DIARRHOEAL', 'SKIN-HEALING', 'ANTHELMINTIC (EXPELS WORMS)', 'ANTI-INFLAMMATORY'],
+  history: "Its Hausa names also include Walkin machiji. It is chiefly used as a remedy for syphilis.",
+  leaf: { shape: 'tri', len: 0.6, wid: 0.5, note: 'WAVY, HAIRY BELOW' },
+  form: { type: 'herb', height: 0.45, branches: 8, nodes: 6, arrange: 'alternate', leafSize: 0.55, droop: 0.15, flower: { type: 'cluster', size: 0.35, color: 3 }, fruit: { type: 'berry', size: 0.3, color: 'white' } },
+  seasons: [
+    { id: 'vegetative', label: "LEAFY GROWTH", from: 150, to: 240, g: [0.8, 1], desc: "Stems branch." },
+    { id: 'bloom', label: "IN FLOWER", from: 240, to: 300, g: [1, 1], desc: "Deep red flowers." },
+    { id: 'fruiting', label: "FRUITING", from: 300, to: 30, g: [1, 1], desc: "Scaly capsules." },
+    { id: 'rest', label: "DRY REST", from: 30, to: 150, g: [1, 0.7], desc: "Taproot rests." },
+  ],
+  beds: [{ plantedDay: -500 }],
+});

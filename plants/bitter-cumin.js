@@ -1,0 +1,33 @@
+EA.addSpecies('bitter-cumin', {
+  name: "BITTER CUMIN", short: "BITCUMIN", latin: "Glinus oppositifolius", family: "Molluginaceae (carpetweed family)",
+  origin: "Tropical Africa and Asia; across West Africa from Senegal to southern Nigeria",
+  added: '2026-12-15',
+  kind: 'annual',
+  summary: "A slender, spreading or upright annual herb with stems up to 40 cm. Spoon-shaped to oblong leaves 1-3 cm grow in pairs or seem whorled in threes to fives. Small white flowers cluster at the nodes on stalks up to 1 cm, giving small oval capsules.",
+  facts: ["SLENDER ANNUAL", "WHORLED LEAVES", "WHITE FLOWERS", "BITTER TASTE", "POT HERB"],
+  uses: [
+    ["FOOD", "The whole plant without roots is eaten as a vegetable, but it is very bitter if not cooked properly."],
+    ["MEDICINE", "In Mali the aerial parts are used for abdominal pain and jaundice, and a decoction of the powder for malaria."],
+    ["MEDICINE", "Pounded plant soaked in oil or water is used on wounds."],
+  ],
+  treats: ['MALARIA', 'STOMACH UPSET', 'JAUNDICE & LIVER', 'WOUNDS'],
+  preparation: [
+    { for: ['MALARIA'], part: 'WHOLE PLANT', method: 'DECOCTION', note: 'In Mali the aerial parts are used for abdominal pain and jaundice, and a decoction of the powder for malaria.' },
+    { for: ['STOMACH UPSET', 'JAUNDICE & LIVER'], part: 'WHOLE PLANT', method: '', note: 'In Mali the aerial parts are used for abdominal pain and jaundice, and a decoction of the powder for malaria.' },
+    { for: ['WOUNDS'], part: 'WHOLE PLANT', method: '', note: 'Pounded plant soaked in oil or water is used on wounds.' },
+  ],
+  properties: ['ANTIMALARIAL', 'DIGESTIVE', 'LIVER-PROTECTING', 'WOUND-HEALING'],
+  history: "Also called slender carpetweed.",
+  leaf: { shape: 'paddle', len: 0.5, wid: 0.25 },
+  form: { type: 'herb', height: 0.3, branches: 7, nodes: 6, arrange: 'whorl', leafSize: 0.4, droop: 0.4, flower: { type: 'cluster', size: 0.25, color: 'white' }, fruit: { type: 'berry', size: 0.15, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Spoon leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Spreading stems." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "White flowers." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Small capsules." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1594 }],
+});

@@ -827,3 +827,9 @@ Peace can add, remove or reorder lines at any time.
 - [x] Salvinia molesta
 - [ ] Sterculia tragacantha (skipped 2026-12-14: Nigeria not confirmed, no description found)
 - [ ] Spondianthus preussii (skipped 2026-12-14: Nigeria confirmed, no description found)
+
+## Extra plants researched 2026-12-15 (added from outside the list)
+- [x] Chrozophora senegalensis
+- [x] Glinus oppositifolius
+- [ ] Hygrophila auriculata (skipped 2026-12-15: Nigeria confirmed, description too thin)
+- [ ] Ipomoea carnea (skipped 2026-12-15: Nigeria not confirmed)
