@@ -833,3 +833,9 @@ Peace can add, remove or reorder lines at any time.
 - [x] Glinus oppositifolius
 - [ ] Hygrophila auriculata (skipped 2026-12-15: Nigeria confirmed, description too thin)
 - [ ] Ipomoea carnea (skipped 2026-12-15: Nigeria not confirmed)
+
+## Extra plants researched 2026-12-16 (added from outside the list)
+- [x] Tephrosia purpurea
+- [ ] Monechma ciliatum (skipped 2026-12-16: Nigeria listed, no description found)
+- [ ] Mollugo nudicaulis (skipped 2026-12-16: Nigeria listed, no description found)
+- [ ] Corchorus fascicularis (skipped 2026-12-16: Nigeria confirmed, no species description found)
