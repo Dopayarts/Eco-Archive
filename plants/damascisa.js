@@ -1,0 +1,33 @@
+EA.addSpecies('damascisa', {
+  name: "DAMASCISA", latin: "Glinus lotoides", family: "Molluginaceae (carpetweed family)",
+  origin: "Tropics and subtropics, especially Nigeria, Egypt, Sudan and South Africa",
+  added: '2026-12-17',
+  kind: 'annual',
+  summary: "A low, sprawling or upright annual herb with stems up to 30-40 cm, its stems and leaves soft and woolly. Small round to oval or spade-shaped leaves 0.6-2 cm grow in whorls. Tight clusters of 3-15 small flowers with woolly sepals and no petals sit in the leaf joints, followed by small oval capsules about 4-6 mm.",
+  facts: ["WOOLLY HERB", "WHORLED LEAVES", "NO PETALS", "SMALL CAPSULES", "POT HERB"],
+  uses: [
+    ["FOOD", "Its tender shoots are eaten as a pot herb."],
+    ["MEDICINE", "A leaf decoction is mostly used for abdominal disorders; it is also used for diarrhoea and boils."],
+    ["MEDICINE", "In Ethiopia its seeds are used against tapeworm."],
+  ],
+  treats: ['STOMACH UPSET', 'DIARRHOEA', 'SKIN PROBLEMS', 'WORMS'],
+  preparation: [
+    { for: ['STOMACH UPSET'], part: 'LEAF', method: 'DECOCTION', note: 'A leaf decoction is mostly used for abdominal disorders; it is also used for diarrhoea and boils.' },
+    { for: ['DIARRHOEA', 'SKIN PROBLEMS'], part: '', method: '', note: 'it is also used for diarrhoea and boils.' },
+    { for: ['WORMS'], part: 'SEED', method: '', note: 'In Ethiopia its seeds are used against tapeworm.' },
+  ],
+  properties: ['DIGESTIVE', 'ANTI-DIARRHOEAL', 'SKIN-HEALING', 'ANTHELMINTIC (EXPELS WORMS)'],
+  history: "Also called carpet weed or lotus sweet juice. It flowers between February and May. Leaves collected in Oyo State have been chemically profiled.",
+  leaf: { shape: 'round', len: 0.4, wid: 0.35, note: 'WOOLLY' },
+  form: { type: 'herb', height: 0.25, branches: 7, nodes: 5, arrange: 'whorl', leafSize: 0.35, droop: 0.5, flower: { type: 'cluster', size: 0.2, color: 'white' }, fruit: { type: 'berry', size: 0.15, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Woolly leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Sprawling stems." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Tiny flower clusters." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Small capsules." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1642 }],
+});

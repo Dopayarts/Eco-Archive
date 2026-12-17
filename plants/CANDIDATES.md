@@ -839,3 +839,9 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Monechma ciliatum (skipped 2026-12-16: Nigeria listed, no description found)
 - [ ] Mollugo nudicaulis (skipped 2026-12-16: Nigeria listed, no description found)
 - [ ] Corchorus fascicularis (skipped 2026-12-16: Nigeria confirmed, no species description found)
+
+## Extra plants researched 2026-12-17 (added from outside the list)
+- [x] Evolvulus alsinoides
+- [x] Glinus lotoides
+- [x] Rhamphicarpa fistulosa
+- [ ] Stylosanthes erecta (skipped 2026-12-17: Nigeria confirmed, no description found)
