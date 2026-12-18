@@ -845,3 +845,9 @@ Peace can add, remove or reorder lines at any time.
 - [x] Glinus lotoides
 - [x] Rhamphicarpa fistulosa
 - [ ] Stylosanthes erecta (skipped 2026-12-17: Nigeria confirmed, no description found)
+
+## Extra plants researched 2026-12-18 (none passed)
+- [ ] Zaleya pentandra (skipped 2026-12-18: Nigeria not named in sources)
+- [ ] Nymphoides indica (skipped 2026-12-18: Nigeria not named in sources)
+- [ ] Blepharis linariifolia (skipped 2026-12-18: Nigeria not named, no description)
+- [ ] Polycarpaea linearifolia (skipped 2026-12-18: Nigeria listed, no description)
