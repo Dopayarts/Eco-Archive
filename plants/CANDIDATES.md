@@ -851,3 +851,10 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Nymphoides indica (skipped 2026-12-18: Nigeria not named in sources)
 - [ ] Blepharis linariifolia (skipped 2026-12-18: Nigeria not named, no description)
 - [ ] Polycarpaea linearifolia (skipped 2026-12-18: Nigeria listed, no description)
+
+## Extra plants researched 2026-12-19 (added from outside the list)
+- [x] Dalechampia ipomoeifolia
+- [x] Lemna minor
+- [ ] Tragia benthamii (skipped 2026-12-19: Nigeria not named, no leaf or flower description)
+- [ ] Hypoestes forskaolii (skipped 2026-12-19: Nigeria not named in sources)
+- [ ] Lemna aequinoctialis (skipped 2026-12-19: Nigeria not named in sources)
