@@ -858,3 +858,9 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Tragia benthamii (skipped 2026-12-19: Nigeria not named, no leaf or flower description)
 - [ ] Hypoestes forskaolii (skipped 2026-12-19: Nigeria not named in sources)
 - [ ] Lemna aequinoctialis (skipped 2026-12-19: Nigeria not named in sources)
+
+## Extra plants researched 2026-12-20 (added from outside the list)
+- [x] Spirodela polyrhiza
+- [x] Bacopa monnieri
+- [ ] Erythrococca anomala (skipped 2026-12-20: Nigeria confirmed, only one description found)
+- [ ] Desplatsia dewevrei (skipped 2026-12-20: Nigeria not named in sources)
