@@ -864,3 +864,9 @@ Peace can add, remove or reorder lines at any time.
 - [x] Bacopa monnieri
 - [ ] Erythrococca anomala (skipped 2026-12-20: Nigeria confirmed, only one description found)
 - [ ] Desplatsia dewevrei (skipped 2026-12-20: Nigeria not named in sources)
+
+## Extra plants researched 2026-12-21 (added from outside the list)
+- [x] Marsilea minuta
+- [ ] Trapa natans (skipped 2026-12-21: Nigeria not named in sources)
+- [ ] Limnophila indica (skipped 2026-12-21: Nigeria not named in sources)
+- [ ] Ottelia ulvifolia (skipped 2026-12-21: Nigeria not named, one description only)
