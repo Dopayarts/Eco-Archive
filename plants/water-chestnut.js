@@ -1,0 +1,30 @@
+EA.addSpecies('water-chestnut', {
+  name: "WATER CHESTNUT", short: "WATCHESTNT", latin: "Eleocharis dulcis", family: "Cyperaceae (sedge family)",
+  origin: "Tropical Africa, including Nigeria, and Asia to Australia and the western Pacific",
+  added: '2026-12-22',
+  kind: 'perennial',
+  summary: "A tufted, rush-like perennial sedge of marshes and shallow water. Its leafless green stems are round, hollow and spongy, 40-90 cm or taller and 3-7 mm wide. A narrow golden spikelet 2-5 cm long tops each flowering stem. Creeping underground runners end in round, slightly flattened starchy corms with crisp white flesh, only 5-7 mm wide on wild plants but 2-5 cm on cultivated ones.",
+  facts: ["RUSH-LIKE SEDGE", "HOLLOW STEMS", "GOLDEN SPIKELETS", "CRISP CORMS", "MARSH PLANT"],
+  uses: [
+    ["FOOD", "The corms are eaten raw or cooked, added to soups, salads and vegetable dishes, and ground into a starch used to thicken sauces and coat fried foods."],
+    ["MEDICINE", "In traditional Chinese medicine the corms are used for measles and eye diseases, and the plant for abdominal pain and liver problems. The corm juice kills bacteria."],
+    ["CRAFT", "The stems are woven into mats, bags, baskets and hats, and the leaves are used for cattle feed, mulch or compost."],
+    ["CAUTION", "If eaten raw and unwashed, the surface of the corms can pass on a parasitic intestinal fluke (fasciolopsiasis)."],
+  ],
+  treats: ['PAIN', 'JAUNDICE & LIVER', 'EYE PROBLEMS', 'MEASLES & POX', 'INFECTIONS'],
+  preparation: [
+    { for: ['PAIN', 'JAUNDICE & LIVER', 'EYE PROBLEMS', 'MEASLES & POX'], part: '', method: '', note: 'In traditional Chinese medicine the corms are used for measles and eye diseases, and the plant for abdominal pain and liver problems.' },
+    { for: ['INFECTIONS'], part: 'TUBER', method: 'JUICE', note: 'The corm juice kills bacteria.' },
+  ],
+  properties: ['ANTIMICROBIAL'],
+  history: "Also called Chinese water chestnut. It is not related to the water caltrop, which is also called water chestnut. Its corms contain puchiin, an antibiotic that stays stable when heated.",
+  leaf: { shape: 'blade', len: 1.0, wid: 0.09, note: 'HOLLOW STEM' },
+  form: { type: 'grass', height: 0.9, count: 24, droop: 0.15, stems: 5, flower: { type: 'spike', size: 0.4, color: 'yellow' }, fruit: { type: 'berry', size: 0.2, color: 2 } },
+  seasons: [
+    { id: 'vegetative', label: "LEAFY GROWTH", from: 150, to: 240, g: [0.9, 1], desc: "Hollow stems rise." },
+    { id: 'bloom', label: "IN FLOWER", from: 240, to: 300, g: [1, 1], desc: "Golden spikelets." },
+    { id: 'fruiting', label: "CORMS FORM", from: 300, to: 360, g: [1, 1], desc: "Corms swell underground." },
+    { id: 'rest', label: "DRY REST", from: 0, to: 150, g: [1, 0.7], desc: "Stems brown; corms rest." },
+  ],
+  beds: [{ plantedDay: -300 }],
+});

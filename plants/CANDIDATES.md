@@ -870,3 +870,9 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Trapa natans (skipped 2026-12-21: Nigeria not named in sources)
 - [ ] Limnophila indica (skipped 2026-12-21: Nigeria not named in sources)
 - [ ] Ottelia ulvifolia (skipped 2026-12-21: Nigeria not named, one description only)
+
+## Extra plants researched 2026-12-22 (added from outside the list)
+- [x] Eleocharis dulcis
+- [x] Pteris vittata
+- [ ] Sphenoclea zeylanica (skipped 2026-12-22: Nigeria not named, no description found)
+- [ ] Adiantum philippense (skipped 2026-12-22: Nigeria confirmed, only one thin description)
