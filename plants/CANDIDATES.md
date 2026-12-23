@@ -876,3 +876,9 @@ Peace can add, remove or reorder lines at any time.
 - [x] Pteris vittata
 - [ ] Sphenoclea zeylanica (skipped 2026-12-22: Nigeria not named, no description found)
 - [ ] Adiantum philippense (skipped 2026-12-22: Nigeria confirmed, only one thin description)
+
+## Extra plants researched 2026-12-23 (none passed)
+- [ ] Dicliptera verticillata (skipped 2026-12-23: Nigeria confirmed, no description found)
+- [ ] Drypetes gossweileri (skipped 2026-12-23: Nigeria confirmed, only one description found)
+- [ ] Drypetes staudtii (skipped 2026-12-23: Nigeria listed, no description found)
+- [ ] Drypetes gilgiana (skipped 2026-12-23: Nigeria not named in sources)
