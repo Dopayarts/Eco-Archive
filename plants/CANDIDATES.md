@@ -882,3 +882,9 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Drypetes gossweileri (skipped 2026-12-23: Nigeria confirmed, only one description found)
 - [ ] Drypetes staudtii (skipped 2026-12-23: Nigeria listed, no description found)
 - [ ] Drypetes gilgiana (skipped 2026-12-23: Nigeria not named in sources)
+
+## Extra plants researched 2026-12-24 (added from outside the list)
+- [x] Wolffia arrhiza
+- [ ] Thalia geniculata (skipped 2026-12-24: Nigeria not named, one description only)
+- [ ] Striga asiatica (skipped 2026-12-24: Nigeria not named in sources)
+- [ ] Utricularia inflexa (skipped 2026-12-24: Nigeria not named in sources)
