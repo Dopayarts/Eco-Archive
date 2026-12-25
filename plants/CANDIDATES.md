@@ -888,3 +888,8 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Thalia geniculata (skipped 2026-12-24: Nigeria not named, one description only)
 - [ ] Striga asiatica (skipped 2026-12-24: Nigeria not named in sources)
 - [ ] Utricularia inflexa (skipped 2026-12-24: Nigeria not named in sources)
+
+## Extra plants researched 2026-12-25 (added from outside the list)
+- [x] Setaria pumila
+- [ ] Aponogeton subconjugatus (skipped 2026-12-25: Nigeria confirmed, only one description found)
+- [ ] Crinum ornatum (skipped 2026-12-25: no species pages found)
