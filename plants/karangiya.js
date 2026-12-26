@@ -1,0 +1,27 @@
+EA.addSpecies('karangiya', {
+  name: "KARANGIYA", latin: "Cenchrus biflorus", family: "Poaceae (grass family)",
+  origin: "Sahel savannas of Africa from Mauritania to Nigeria, and Arabia to India",
+  local: "KARANGIYA (HAUSA), NGIBBI (KANURI)",
+  added: '2026-12-26',
+  kind: 'annual',
+  summary: "A tufted annual grass up to about 1 m tall with rough, narrow leaf blades 2-35 cm long. Its spike-like heads, 3-15 cm long, are packed with burs: each holds 1-3 small spikelets inside a diamond-shaped ring of prickly bristles that falls off when the seed is ripe and clings to animals, cars and clothes.",
+  facts: ["SAHEL GRASS", "PRICKLY BURS", "SANDY SOIL", "FAMINE GRAIN", "DRY FODDER"],
+  uses: [
+    ["FOOD", "In northern Kano State its seeds are eaten. Across the Sahel and India the grain is a famine food, eaten raw or as porridge, couscous or flat bread."],
+    ["FODDER", "It is a valuable fodder, best grazed before flowering, and in the Sahel it is sometimes the only fodder through the dry season."],
+    ["CAUTION", "Its burs stick to skin and fur, hurt people and animals, and can cause mouth ulcers in livestock that eat it after flowering. It is a noxious weed of farmland."],
+  ],
+  history: "Also called Indian sandbur, and cram-cram in French-speaking Sahel countries. It grows on sand dunes, sandy plains, fallow land and desert edges with 250-650 mm of rain a year, and cannot stand flooding.",
+  leaf: { shape: 'blade', len: 1, wid: 0.08, note: 'ROUGH' },
+  form: { type: 'grass', height: 0.6, count: 18, droop: 0.45, stems: 5, flower: { type: 'spike', size: 0.45, color: 2 }, fruit: { type: 'berry', size: 0.3, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Grassy shoot." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Rough narrow leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Tufts form." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Bristly bur heads." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Burs ripen and drop." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1858 }],
+});

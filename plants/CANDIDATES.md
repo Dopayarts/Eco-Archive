@@ -893,3 +893,9 @@ Peace can add, remove or reorder lines at any time.
 - [x] Setaria pumila
 - [ ] Aponogeton subconjugatus (skipped 2026-12-25: Nigeria confirmed, only one description found)
 - [ ] Crinum ornatum (skipped 2026-12-25: no species pages found)
+
+## Extra plants researched 2026-12-26 (added from outside the list)
+- [x] Aerva lanata
+- [x] Cenchrus biflorus
+- [ ] Tribulus terrestris (skipped 2026-12-26: Nigeria not named in sources)
+- [ ] Echinochloa colona (skipped 2026-12-26: Nigeria confirmed, description too thin)

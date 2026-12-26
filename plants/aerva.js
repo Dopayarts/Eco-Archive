@@ -1,0 +1,32 @@
+EA.addSpecies('aerva', {
+  name: "AERVA", latin: "Aerva lanata", family: "Amaranthaceae (amaranth family)",
+  origin: "Tropics and subtropics of Africa, including Nigeria, through Asia to New Guinea",
+  added: '2026-12-26',
+  kind: 'perennial',
+  summary: "A perennial herb, often woody at the base, with erect to sprawling woolly stems 30-200 cm long that sometimes scramble into other plants, and a long taproot. Small oval to round alternate leaves 0.6-2 cm long are white with cottony hairs underneath. Tiny greenish-white flowers crowd into dense woolly spikes 6-13 mm long in the leaf joints, followed by small shiny black seeds.",
+  facts: ["WOOLLY HERB", "COTTONY LEAVES", "WHITE SPIKES", "LONG TAPROOT", "STONE REMEDY"],
+  uses: [
+    ["MEDICINE", "A decoction is used as a diuretic and is one of the best known remedies for kidney and bladder stones. Leaves steeped in hot water are applied to swellings."],
+    ["MEDICINE", "The roots are used for headache, cough and worms, and the whole plant is used for wounds, ulcers, snakebite and sore throat."],
+    ["FOOD", "The leaves are cooked and eaten like spinach, young shoots go into curries in India, and farm animals eat it."],
+    ["CAUTION", "In rat studies an extract caused pregnancy failure, so it should be avoided in pregnancy."],
+  ],
+  treats: ['URINARY & KIDNEY', 'INFLAMMATION & SWELLING', 'ULCERS', 'WORMS', 'WOUNDS', 'HEADACHE', 'COUGH & COLDS', 'SNAKEBITE & STINGS'],
+  preparation: [
+    { for: ['URINARY & KIDNEY'], part: '', method: 'DECOCTION', note: 'A decoction is used as a diuretic and is one of the best known remedies for kidney and bladder stones.' },
+    { for: ['INFLAMMATION & SWELLING'], part: 'LEAF', method: '', note: 'Leaves steeped in hot water are applied to swellings.' },
+    { for: ['ULCERS', 'WOUNDS', 'SNAKEBITE & STINGS'], part: 'WHOLE PLANT', method: '', note: 'The roots are used for headache, cough and worms, and the whole plant is used for wounds, ulcers, snakebite and sore throat.' },
+    { for: ['WORMS', 'HEADACHE', 'COUGH & COLDS'], part: 'ROOT', method: '', note: 'The roots are used for headache, cough and worms, and the whole plant is used for wounds, ulcers, snakebite and sore throat.' },
+  ],
+  properties: ['DIURETIC', 'ANTHELMINTIC (EXPELS WORMS)', 'WOUND-HEALING', 'COUGH-EASING'],
+  history: "Also called mountain knotgrass. It grows on waste and disturbed ground, old farmland, open forest and coastal scrub up to about 1,490 m, and is a common weed of fields in India.",
+  leaf: { shape: 'oval', len: 0.35, wid: 0.25, note: 'WHITE COTTONY UNDERSIDE' },
+  form: { type: 'herb', height: 0.5, branches: 9, nodes: 8, arrange: 'alternate', leafSize: 0.35, droop: 0.4, flower: { type: 'spike', size: 0.3, color: 'white' }, fruit: { type: 'berry', size: 0.1, color: 2 } },
+  seasons: [
+    { id: 'vegetative', label: "LEAFY GROWTH", from: 150, to: 240, g: [0.9, 1], desc: "Woolly stems spread." },
+    { id: 'bloom', label: "IN FLOWER", from: 240, to: 330, g: [1, 1], desc: "White woolly spikes." },
+    { id: 'fruiting', label: "SEEDING", from: 330, to: 60, g: [1, 1], desc: "Tiny black seeds." },
+    { id: 'rest', label: "DRY REST", from: 60, to: 150, g: [1, 0.8], desc: "Woody base rests." },
+  ],
+  beds: [{ plantedDay: -400 }],
+});
