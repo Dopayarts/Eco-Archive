@@ -1,0 +1,25 @@
+EA.addSpecies('buffel-grass', {
+  name: "BUFFEL GRASS", short: "BUFFELGRAS", latin: "Cenchrus ciliaris", family: "Poaceae (grass family)",
+  origin: "Native to Africa, including Nigeria, Arabia, the Middle East and India",
+  local: "HAUFATO (HAUSA)",
+  added: '2026-12-27',
+  kind: 'perennial',
+  summary: "A very variable, tufted perennial grass 0.3-2 m tall with a tough root system that can reach more than 2 m deep, sometimes with short rhizomes. Its narrow green to bluish-grey leaves are 3-37 cm long. Erect or nodding bristly heads 2-15 cm long, straw-coloured, grey or purple, carry clusters of spikelets ringed by bristles 8-16 mm long.",
+  facts: ["TUFTED GRASS", "DEEP ROOTS", "BRISTLY HEADS", "DROUGHT HARDY", "PASTURE GRASS"],
+  uses: [
+    ["FODDER", "It is a very important pasture grass of dry tropical lands, grazed as permanent pasture and cut for hay or silage."],
+    ["SOIL", "Its deep roots bind soil, so it is planted against erosion in semi-arid places."],
+    ["FOOD", "In India its seeds are sometimes eaten raw or made into bread."],
+    ["CAUTION", "It holds oxalates that can cause big head disease in horses, so horses should not graze it. It is invasive, raises fire risk, and is declared noxious in parts of the Americas and Australia."],
+  ],
+  history: "Also called African foxtail grass. It thrives on light, sandy and rocky soils with 300-750 mm of rain a year, and survives on as little as 100 mm, but cannot stand long waterlogging. It is very tolerant of fire.",
+  leaf: { shape: 'blade', len: 1, wid: 0.08, note: 'BLUISH GREEN' },
+  form: { type: 'grass', height: 0.9, count: 24, droop: 0.4, stems: 6, flower: { type: 'spike', size: 0.5, color: 3 }, fruit: { type: 'berry', size: 0.3, color: 2 } },
+  seasons: [
+    { id: 'vegetative', label: "LEAFY GROWTH", from: 150, to: 240, g: [0.9, 1], desc: "Tufts green up with rain." },
+    { id: 'bloom', label: "IN FLOWER", from: 240, to: 300, g: [1, 1], desc: "Bristly heads." },
+    { id: 'fruiting', label: "SEEDING", from: 300, to: 360, g: [1, 1], desc: "Seeds shed." },
+    { id: 'rest', label: "DRY REST", from: 0, to: 150, g: [1, 0.7], desc: "Tufts dry but deep roots live." },
+  ],
+  beds: [{ plantedDay: -600 }],
+});

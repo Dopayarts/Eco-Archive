@@ -1,0 +1,33 @@
+EA.addSpecies('acalypha-ciliata', {
+  name: "ACALYPHA", latin: "Acalypha ciliata", family: "Euphorbiaceae (spurge family)",
+  origin: "Tropical Africa from Senegal and Mauritania to Ethiopia and south to Namibia, including Nigeria, and Arabia to Sri Lanka",
+  added: '2026-12-27',
+  kind: 'annual',
+  summary: "An erect, scarcely branched annual herb up to about 1 m tall with shortly hairy stems. Its spirally arranged oval leaves are 4-10 cm long with coarsely toothed edges and long stalks. Dense flower spikes up to 5 cm long grow in the leaf joints: tiny greenish male flowers above, and female flowers below, each held in a broad bract fringed with many thread-like teeth. The fruit is a tiny 3-lobed capsule.",
+  facts: ["ANNUAL HERB", "TOOTHED LEAVES", "FRINGED BRACTS", "LEAF VEGETABLE", "FIELD WEED"],
+  uses: [
+    ["FOOD", "In Senegal, Benin and Nigeria the leaves are cooked and eaten as a vegetable, sometimes with okra or cowpea leaves, though mainly by old people or in times of shortage."],
+    ["FODDER", "Cattle, sheep and goats browse it."],
+    ["MEDICINE", "A leaf decoction is drunk for female sterility, mashed leaves are dressed on sores, and a root infusion is taken for schistosomiasis."],
+  ],
+  treats: ['WOMEN\'S HEALTH', 'WOUNDS', 'URINARY & KIDNEY'],
+  preparation: [
+    { for: ['WOMEN\'S HEALTH'], part: 'LEAF', method: 'DECOCTION', note: 'A leaf decoction is drunk for female sterility.' },
+    { for: ['WOUNDS'], part: 'LEAF', method: 'POULTICE', note: 'Mashed leaves are applied as a dressing to sores.' },
+    { for: ['URINARY & KIDNEY'], part: 'ROOT', method: 'INFUSION', note: 'A root infusion is taken for schistosomiasis.' },
+  ],
+  properties: ['WOUND-HEALING'],
+  history: "It grows in grassland, bushland, rocky or damp places and flood plains up to 1650 m, and is a weed of fields and rice farms in Nigeria. Its leaf extract slowed a maize fungus and some cowpea pests in trials.",
+  leaf: { shape: 'oval', len: 0.8, wid: 0.45, serr: 0.08, note: 'COARSELY TOOTHED' },
+  form: { type: 'herb', height: 0.6, branches: 5, nodes: 8, arrange: 'spiral', leafSize: 0.6, droop: 0.3, flower: { type: 'spike', size: 0.35, color: 1 }, fruit: { type: 'berry', size: 0.1, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Toothed leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Upright stem." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Fringed flower spikes." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Tiny capsules." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1882 }],
+});

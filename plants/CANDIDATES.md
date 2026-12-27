@@ -899,3 +899,8 @@ Peace can add, remove or reorder lines at any time.
 - [x] Cenchrus biflorus
 - [ ] Tribulus terrestris (skipped 2026-12-26: Nigeria not named in sources)
 - [ ] Echinochloa colona (skipped 2026-12-26: Nigeria confirmed, description too thin)
+
+## Extra plants researched 2026-12-27 (added from outside the list)
+- [x] Acalypha ciliata
+- [x] Cenchrus ciliaris
+- [ ] Sorghum arundinaceum (skipped 2026-12-27: Nigeria confirmed, only one description found)
