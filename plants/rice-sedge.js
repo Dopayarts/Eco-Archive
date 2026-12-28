@@ -1,0 +1,25 @@
+EA.addSpecies('rice-sedge', {
+  name: "RICE SEDGE", latin: "Cyperus difformis", family: "Cyperaceae (sedge family)",
+  origin: "Native to the Old World tropics, including most of Africa; recorded as a lowland rice weed in Nigeria",
+  added: '2026-12-28',
+  kind: 'annual',
+  summary: "A tufted annual sedge, rarely short-lived perennial, 10-75 cm tall, with soft, sharply three-angled stems and a few narrow grass-like leaves at the base. Each stem ends in dense round heads 8-15 mm across, packed with up to 120 tiny brown, greenish or purplish spikelets, above two to four leaf-like bracts.",
+  facts: ["THREE-ANGLED STEM", "ROUND HEADS", "RICE FIELD WEED", "WET SOIL", "HUGE SEED CROP"],
+  uses: [
+    ["FODDER", "In Colombia it is recorded as used for animal food."],
+    ["CAUTION", "It is a serious weed of flooded rice, forming dense mats in young rice and competing for water and nutrients. One plant can make about 50,000 seeds, and some strains resist weedkillers."],
+  ],
+  history: "Also called smallflower umbrella sedge and variable flatsedge. It grows in flooded or very wet soil: paddies, pool margins, ditches, canals and swamps, from sea level to about 2,300 m, but not in deep water. Nigerian surveys list it among the weeds of lowland rice.",
+  leaf: { shape: 'blade', len: 1, wid: 0.1, note: 'NARROW BASAL LEAF' },
+  form: { type: 'grass', height: 0.55, count: 16, stems: 7, droop: 0.3, flower: { type: 'umbel', size: 0.45, color: 2 }, fruit: { type: 'berry', size: 0.1, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Grassy shoots." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Basal leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Three-angled stems rise." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Round brown heads." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Tiny seeds shed." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1906 }],
+});

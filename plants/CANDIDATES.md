@@ -904,3 +904,9 @@ Peace can add, remove or reorder lines at any time.
 - [x] Acalypha ciliata
 - [x] Cenchrus ciliaris
 - [ ] Sorghum arundinaceum (skipped 2026-12-27: Nigeria confirmed, only one description found)
+
+## Extra plants researched 2026-12-28 (added from outside the list)
+- [x] Cyperus difformis
+- [ ] Hydrolea floribunda (skipped 2026-12-28: Nigeria confirmed, no description found)
+- [ ] Ruellia praetermissa (skipped 2026-12-28: source pages blocked, Nigeria not confirmed)
+- [ ] Vallisneria spiralis (skipped 2026-12-28: only one description, Nigeria record not seen directly)
