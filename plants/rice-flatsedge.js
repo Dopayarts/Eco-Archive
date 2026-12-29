@@ -1,0 +1,25 @@
+EA.addSpecies('rice-flatsedge', {
+  name: "RICE FLATSEDGE", short: "FLATSEDGE", latin: "Cyperus iria", family: "Cyperaceae (sedge family)",
+  origin: "Native from East Africa and central Asia to China, Japan, Malaysia and Australia; recorded as a rice weed in Nigeria",
+  added: '2026-12-29',
+  kind: 'annual',
+  summary: "An erect, tufted annual (sometimes perennial) sedge 20-60 cm tall, with bunched, triangular stems and yellowish-red fibrous roots. Its shiny dark green leaves are narrow and pointed, rough near the tips. The stems end in open umbels of dense golden-brown spikes, up to 20 cm long, above 3-7 unequal leaf-like bracts.",
+  facts: ["TRIANGULAR STEMS", "GOLDEN SPIKES", "RICE FIELD WEED", "WET GROUND", "NO TUBERS"],
+  uses: [
+    ["WILDLIFE", "It is a host plant for a wide variety of insects."],
+    ["CAUTION", "It is a major weed of rice, cotton and soybean. Each plant makes 3,000-5,000 seeds that spread in mud and water, so it is pulled before it seeds."],
+  ],
+  history: "Also called ricefield flatsedge, umbrella sedge and grasshopper's cyperus. It grows in open, wet places: rice paddies, marshes, ditches, river banks and wasteland. Nigerian surveys list it as a weed of both upland and lowland rice.",
+  leaf: { shape: 'blade', len: 1, wid: 0.1, note: 'SHINY DARK GREEN' },
+  form: { type: 'grass', height: 0.6, count: 16, stems: 7, droop: 0.3, flower: { type: 'umbel', size: 0.55, color: 3 }, fruit: { type: 'berry', size: 0.1, color: 2 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Grassy shoots." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Shiny leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Triangular stems rise." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Golden-brown spikes." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Brown seeds shed." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1930 }],
+});

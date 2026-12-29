@@ -910,3 +910,8 @@ Peace can add, remove or reorder lines at any time.
 - [ ] Hydrolea floribunda (skipped 2026-12-28: Nigeria confirmed, no description found)
 - [ ] Ruellia praetermissa (skipped 2026-12-28: source pages blocked, Nigeria not confirmed)
 - [ ] Vallisneria spiralis (skipped 2026-12-28: only one description, Nigeria record not seen directly)
+
+## Extra plants researched 2026-12-29 (added from outside the list)
+- [x] Cyperus iria
+- [ ] Ludwigia hyssopifolia (skipped 2026-12-29: Nigeria confirmed, only one full description found)
+- [ ] Heliotropium ovalifolium (skipped 2026-12-29: Nigeria confirmed, only one description found)
