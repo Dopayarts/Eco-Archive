@@ -915,3 +915,8 @@ Peace can add, remove or reorder lines at any time.
 - [x] Cyperus iria
 - [ ] Ludwigia hyssopifolia (skipped 2026-12-29: Nigeria confirmed, only one full description found)
 - [ ] Heliotropium ovalifolium (skipped 2026-12-29: Nigeria confirmed, only one description found)
+
+## Extra plants researched 2026-12-30 (added from outside the list)
+- [x] Croton hirtus
+- [x] Oldenlandia corymbosa
+- [ ] Hypoxis angustifolia (skipped 2026-12-30: Nigeria confirmed, no species description found)

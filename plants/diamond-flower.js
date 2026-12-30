@@ -1,0 +1,33 @@
+EA.addSpecies('diamond-flower', {
+  name: "DIAMOND FLOWER", short: "DIAMOND FL", latin: "Oldenlandia corymbosa", family: "Rubiaceae (coffee family)",
+  origin: "Native to tropical and southern Africa, including Nigeria, India and tropical America; found across the tropics",
+  added: '2026-12-30',
+  kind: 'annual',
+  summary: "A small, slender herb, usually annual, 30-40 cm tall, with erect or sprawling four-angled stems. Narrow, almost stalkless leaves 1-3.5 cm long grow in pairs. Tiny white or faintly pinkish four-petalled flowers, about 2 mm long, sit on thin stalks in clusters of 2-8 in the leaf joints, followed by small round capsules about 2 mm across.",
+  facts: ["FOUR-ANGLED STEM", "PAIRED LEAVES", "TINY WHITE FLOWERS", "FARM WEED", "COFFEE FAMILY"],
+  uses: [
+    ["TRADITIONAL", "In Chinese and Indian medicine it is used for liver disorders, jaundice, fever, sore eyes and stomach upsets, and the roots are given against worms."],
+    ["DIGESTIVE", "It is reported to help prevent and treat stomach ache."],
+    ["CULINARY", "It is listed as a food herb."],
+  ],
+  treats: ['FEVER', 'STOMACH UPSET', 'WORMS', 'JAUNDICE & LIVER', 'EYE PROBLEMS'],
+  preparation: [
+    { for: ['FEVER', 'STOMACH UPSET', 'JAUNDICE & LIVER', 'EYE PROBLEMS'], part: '', method: '', note: 'In Chinese and Indian medicine it is used for liver disorders, jaundice, fever, sore eyes and stomach upsets.' },
+    { for: ['WORMS'], part: 'ROOT', method: '', note: 'The roots are given against worms.' },
+    { for: ['STOMACH UPSET'], part: '', method: '', note: 'It is reported to help prevent and treat stomach ache.' },
+  ],
+  properties: ['FEVER-REDUCING', 'DIGESTIVE', 'ANTHELMINTIC (EXPELS WORMS)', 'LIVER-PROTECTING'],
+  history: "Also called flat-top mille graines and old world diamond-flower. In Nigeria it grows as a weed of farms, lawns and roadsides; a 2021 study described plants from Abia State. Whole-plant extracts protected mice from liver damage in one study.",
+  leaf: { shape: 'lance', len: 0.7, wid: 0.18, note: 'NARROW, PAIRED' },
+  form: { type: 'herb', height: 0.4, branches: 6, nodes: 7, arrange: 'opposite', leafSize: 0.45, droop: 0.3, flower: { type: 'cluster', size: 0.2, color: 0 }, fruit: { type: 'berry', size: 0.12, color: 1 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Narrow paired leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Four-angled stems spread." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Tiny white flowers." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Small round capsules." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1954 }],
+});

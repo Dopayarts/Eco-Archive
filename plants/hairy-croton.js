@@ -1,0 +1,31 @@
+EA.addSpecies('hairy-croton', {
+  name: "HAIRY CROTON", short: "H. CROTON", latin: "Croton hirtus", family: "Euphorbiaceae (spurge family)",
+  origin: "Native to tropical America, from Mexico to Argentina; naturalized across the tropics and widespread in the Guinea savannah of West Africa, including Edo State, Nigeria",
+  added: '2026-12-30',
+  kind: 'annual',
+  summary: "An erect annual herb up to about 1 m tall, covered in stiff star-shaped hairs, that smells unpleasant when crushed. Its egg-shaped leaves are 2.5-7.5 cm long with finely toothed edges, alternate or in whorls of three. Short spikes up to 4 cm long carry green female flowers below and white male flowers above, followed by green three-lobed capsules about 4 mm across.",
+  facts: ["STAR-SHAPED HAIRS", "STRONG SMELL", "TOOTHED LEAVES", "THREE-LOBED PODS", "ROADSIDE WEED"],
+  uses: [
+    ["TRADITIONAL", "It is used in traditional medicine for high blood pressure, fever, inflammation and diabetes."],
+    ["INSECTICIDE", "In a Nigerian study, powdered leaves mixed with stored cowpea strongly cut egg-laying and emergence of cowpea weevils."],
+    ["CAUTION", "Its stiff hairs may irritate the skin. It is a weed of farms and orchards and is a declared weed in parts of Australia."],
+  ],
+  treats: ['FEVER', 'INFLAMMATION & SWELLING', 'DIABETES', 'HIGH BLOOD PRESSURE'],
+  preparation: [
+    { for: ['FEVER', 'INFLAMMATION & SWELLING', 'DIABETES', 'HIGH BLOOD PRESSURE'], part: '', method: '', note: 'It is used in traditional medicine for high blood pressure, fever, inflammation and diabetes.' },
+  ],
+  properties: [],
+  history: "Also called hairy croton. It grows in disturbed places such as roadsides, gardens, pastures, waste ground and farmland, in sun or light shade, from sea level to about 700 m. Ants carry its seeds, which have a small white aril.",
+  leaf: { shape: 'oval', len: 0.8, wid: 0.5, serr: 0.06, note: 'HAIRY, TOOTHED' },
+  form: { type: 'herb', height: 0.75, branches: 6, nodes: 8, arrange: 'spiral', leafSize: 0.6, droop: 0.2, flower: { type: 'spike', size: 0.35, color: 0 }, fruit: { type: 'berry', size: 0.25, color: 1 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Hairy toothed leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Branching upright stem." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Short white flower spikes." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Three-lobed green pods." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1954 }],
+});
