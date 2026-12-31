@@ -1,0 +1,25 @@
+EA.addSpecies('hyssop-spurge', {
+  name: "HYSSOP SPURGE", short: "SANDMAT", latin: "Euphorbia hyssopifolia", family: "Euphorbiaceae (spurge family)",
+  origin: "Native to the Americas; naturalized in West Africa, including Nigeria, where it grows around Ile-Ife",
+  added: '2026-12-31',
+  kind: 'annual',
+  summary: "An annual or short-lived perennial herb up to about 45 cm tall, erect to sprawling, with green, reddish or yellow stems and milky sap. Its paired, finely toothed leaves are narrow and about 1.5 cm long, often with a red or purple mark. Tiny white to pinkish flower cups sit in small clusters in the leaf joints, followed by green, red-blushed three-lobed capsules that burst to throw their seeds.",
+  facts: ["MILKY SAP", "PAIRED LEAVES", "RED LEAF MARKS", "EXPLODING PODS", "FIELD WEED"],
+  uses: [
+    ["TRADITIONAL", "It is listed as a folk medicine, and the weedy spurges of Nigeria are noted as plants of medicinal importance."],
+    ["CAUTION", "Its milky sap can cause mild to severe skin rashes, can damage the eyes, and blisters the lips and mouth if eaten. Wear gloves and keep it away from children and pets. It is also a weed of farms and lawns."],
+  ],
+  history: "Also called hyssopleaf sandmat. It grows in cultivated fields, waste ground, roadsides, lawns and along streams, in full sun on sandy or loamy soil. In Ile-Ife its flowers open between 9 and 11 in the morning.",
+  leaf: { shape: 'lance', len: 0.7, wid: 0.3, serr: 0.04, note: 'RED-MARKED' },
+  form: { type: 'herb', height: 0.45, branches: 7, nodes: 7, arrange: 'opposite', leafSize: 0.45, droop: 0.35, flower: { type: 'cluster', size: 0.2, color: 0 }, fruit: { type: 'berry', size: 0.15, color: 1 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Paired toothed leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Reddish stems branch." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "Tiny white flower cups." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Three-lobed pods burst." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 1978 }],
+});

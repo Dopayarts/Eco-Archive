@@ -920,3 +920,8 @@ Peace can add, remove or reorder lines at any time.
 - [x] Croton hirtus
 - [x] Oldenlandia corymbosa
 - [ ] Hypoxis angustifolia (skipped 2026-12-30: Nigeria confirmed, no species description found)
+
+## Extra plants researched 2026-12-31 (added from outside the list)
+- [x] Euphorbia hyssopifolia
+- [ ] Sacciolepis africana (skipped 2026-12-31: Nigeria confirmed, only one description found)
+- [ ] Celosia leptostachya (skipped 2026-12-31: Nigeria confirmed, no description found)
