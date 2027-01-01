@@ -1,0 +1,32 @@
+EA.addSpecies('ink-berry', {
+  name: "INK-BERRY", latin: "Solanum americanum", family: "Solanaceae (nightshade family)",
+  origin: "Native to the tropical Americas, Melanesia and Australia; naturalized across Africa, including Nigeria",
+  added: '2027-01-01',
+  kind: 'annual',
+  summary: "An erect, widely spreading annual or short-lived perennial herb up to 1.5 m tall, without prickles. Its ovate to lance-shaped leaves, up to 14 cm long, have smooth, wavy or toothed edges. Small star-shaped white or pale purple flowers, 5-9 mm across with a yellow centre, hang in clusters of 3-10, followed by round glossy purple-black berries 5-10 mm across.",
+  facts: ["STAR FLOWERS", "GLOSSY BLACK BERRIES", "LEAFY POT-HERB", "NO PRICKLES", "BITTER LEAVES"],
+  uses: [
+    ["CULINARY", "Young shoots and leaves are boiled as a leafy vegetable, changing the water to reduce bitterness. It is sold as a vegetable in Kenya and Cameroon."],
+    ["TRADITIONAL", "In Nigeria the fruits are soaked in water and the mixture given to chickens against worms. Elsewhere pounded leaves are put on sores, and leaf juice or poultices are used for conjunctivitis."],
+    ["CAUTION", "The whole plant contains the poison solanine, most of all in green berries: eating unripe berries has killed children. Eating large amounts of the leaves has caused diarrhoea and heart failure."],
+  ],
+  treats: ['WOUNDS', 'EYE PROBLEMS'],
+  preparation: [
+    { for: ['WOUNDS'], part: 'LEAF', method: 'POULTICE', note: 'Pounded leaves are put on sores.' },
+    { for: ['EYE PROBLEMS'], part: 'LEAF', method: 'JUICE', note: 'Leaf juice or leaf poultices are used for conjunctivitis.' },
+  ],
+  properties: [],
+  history: "Also called glossy nightshade and American black nightshade. It grows in humid, disturbed places, weedy ground, gardens and farms, in sun or light shade, and does not tolerate drought. In Africa the name black nightshade is often used for several close relatives.",
+  leaf: { shape: 'oval', len: 0.9, wid: 0.55, note: 'WAVY EDGE' },
+  form: { type: 'herb', height: 0.75, branches: 7, nodes: 8, arrange: 'alternate', leafSize: 0.9, droop: 0.25, flower: { type: 'cluster', size: 0.5, color: 3 }, fruit: { type: 'berry', size: 0.6, color: 1 } },
+  stages: [
+    { id: 'seed', label: "SEED", days: 4, g: [0, 0], desc: "Seeds sprout with the rains." },
+    { id: 'sprout', label: "SPROUT", days: 5, g: [0.05, 0.15], desc: "Two seed leaves." },
+    { id: 'seedling', label: "SEEDLING", days: 10, g: [0.15, 0.4], desc: "Soft oval leaves." },
+    { id: 'vegetative', label: "LEAFY GROWTH", days: 20, g: [0.4, 0.9], desc: "Spreading branches." },
+    { id: 'bloom', label: "IN FLOWER", days: 25, g: [0.9, 1], desc: "White star flowers." },
+    { id: 'fruiting', label: "FRUITING", days: 25, g: [1, 1], desc: "Glossy black berries." },
+    { id: 'senescence', label: "DRYING", days: 10, g: [1, 0.6], desc: "Plant dries out." },
+  ],
+  beds: [{ sowDay: 2002 }],
+});

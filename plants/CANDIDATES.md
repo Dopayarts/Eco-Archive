@@ -925,3 +925,8 @@ Peace can add, remove or reorder lines at any time.
 - [x] Euphorbia hyssopifolia
 - [ ] Sacciolepis africana (skipped 2026-12-31: Nigeria confirmed, only one description found)
 - [ ] Celosia leptostachya (skipped 2026-12-31: Nigeria confirmed, no description found)
+
+## Extra plants researched 2027-01-01 (added from outside the list)
+- [x] Solanum americanum
+- [ ] Stylosanthes erecta (skipped 2027-01-01: Nigeria confirmed, no description found)
+- [ ] Euphorbia thymifolia (skipped 2027-01-01: only one description, Nigeria not named)
